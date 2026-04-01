@@ -77,7 +77,6 @@
 </head>
 <body class="antialiased selection:bg-kreatif-500 selection:text-white">
 
-    <!-- Navigasi -->
     <nav class="fixed w-full z-50 nav-kaca transition-all duration-300">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
@@ -101,24 +100,19 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
     <section id="beranda" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
         <div class="absolute top-20 left-10 w-80 h-80 bg-kreatif-600 rounded-full mix-blend-screen filter blur-[128px] opacity-20 animate-pulse"></div>
         <div class="absolute bottom-10 right-10 w-80 h-80 bg-violet-600 rounded-full mix-blend-screen filter blur-[128px] opacity-20"></div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
-                <!-- Kolom Foto -->
                 <div class="flex-1 flex justify-center lg:justify-start relative group">
                     <div class="relative w-72 h-72 md:w-96 md:h-96 lg:w-[450px] lg:h-[450px] transition-transform duration-700 group-hover:scale-105 group-hover:rotate-2">
-                        <!-- Lingkaran dekoratif di belakang foto (Blur diperhalus) -->
                         <div class="absolute inset-0 bg-gradient-to-tr from-kreatif-500 to-violet-500 rounded-full blur-[80px] opacity-30 group-hover:opacity-50 transition-opacity duration-700 animate-pulse"></div>
-                        <!-- Foto Profil (Diproteksi) -->
                         <img src="image/foto_saya.png" alt="Foto Raihan Alzahran" draggable="false" class="relative z-10 w-full h-full object-cover rounded-full border-[6px] border-zinc-950 shadow-2xl shadow-kreatif-500/20 group-hover:shadow-kreatif-500/40 transition-shadow duration-500 select-none pointer-events-none">
                     </div>
                 </div>
 
-                <!-- Kolom Teks -->
                 <div class="flex-1 text-center lg:text-left">
                     <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-zinc-900 border border-zinc-800 text-sm text-zinc-300 mb-8">
                         <span class="w-2 h-2 rounded-full bg-kreatif-500 animate-ping"></span>
@@ -144,7 +138,11 @@
                                 <i data-lucide="message-circle" class="w-6 h-6"></i>
                             </a>
                             <a href="https://www.instagram.com/rey.hanzz31/" target="_blank" class="p-4 bg-zinc-900 hover:bg-zinc-800 text-white rounded-full transition-all border border-zinc-800" title="Instagram">
-                                <i data-lucide="instagram" class="w-6 h-6"></i>
+                                <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                                </svg>
                             </a>
                         </div>
                     </div>
@@ -153,7 +151,6 @@
         </div>
     </section>
 
-    <!-- Profil Section -->
     <section id="profil" class="py-24 bg-zinc-900/30 border-y border-zinc-800/50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
@@ -192,7 +189,6 @@
         </div>
     </section>
 
-    <!-- Keahlian Section -->
     <section id="keahlian" class="py-24 relative overflow-hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
@@ -244,7 +240,6 @@
         </div>
     </section>
 
-    <!-- Karya Section (Portofolio) -->
     <section id="karya" class="py-24 bg-zinc-900/20 border-y border-zinc-800/50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
@@ -253,14 +248,11 @@
                 <p class="text-zinc-400 max-w-2xl mx-auto text-lg">Berikut adalah beberapa hasil eksplorasi dan karya desain yang telah saya kerjakan.</p>
             </div>
 
-            <!-- Diperbarui: Penataan Masonry yang lebih bersih (menghapus space-y yang bentrok dengan columns) -->
             <div class="columns-1 md:columns-2 lg:columns-3 gap-8">
                 
-                <!-- Karya 1: Quizpy Time -->
                 <div class="break-inside-avoid mb-8 w-full inline-block">
                     <div class="group bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800 hover:border-red-500/50 hover:shadow-2xl hover:shadow-red-500/10 transition-all duration-500 hover:-translate-y-1 flex flex-col cursor-default">
                         <div class="w-full relative overflow-hidden bg-zinc-950">
-                            <!-- Gambar Diproteksi -->
                             <img src="image/Quizpy Time!.png" alt="Desain Interaktif Quizpy Time" draggable="false" class="w-full h-auto block transition-transform duration-700 group-hover:scale-105 select-none pointer-events-none">
                         </div>
                         <div class="p-6 md:p-8 relative z-20 flex-grow bg-zinc-900 flex flex-col border-t border-zinc-800/50">
@@ -274,11 +266,9 @@
                     </div>
                 </div>
 
-                <!-- Karya 2: Gofress Lite -->
                 <div class="break-inside-avoid mb-8 w-full inline-block">
                     <div class="group bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800 hover:border-blue-500/50 hover:shadow-2xl hover:shadow-blue-500/10 transition-all duration-500 hover:-translate-y-1 flex flex-col cursor-default">
                         <div class="w-full relative overflow-hidden bg-zinc-950">
-                            <!-- Gambar Diproteksi -->
                             <img src="image/Gofress Just Lite & Lit!.png" alt="Desain Promosi Gofress Lite" draggable="false" class="w-full h-auto block transition-transform duration-700 group-hover:scale-105 select-none pointer-events-none">
                         </div>
                         <div class="p-6 md:p-8 relative z-20 flex-grow bg-zinc-900 flex flex-col border-t border-zinc-800/50">
@@ -292,11 +282,9 @@
                     </div>
                 </div>
 
-                <!-- Karya 3: Gofress Confidence -->
                 <div class="break-inside-avoid mb-8 w-full inline-block">
                     <div class="group bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800 hover:border-yellow-500/50 hover:shadow-2xl hover:shadow-yellow-500/10 transition-all duration-500 hover:-translate-y-1 flex flex-col cursor-default">
                         <div class="w-full relative overflow-hidden bg-zinc-950">
-                            <!-- Gambar Diproteksi -->
                             <img src="image/DON’T FORGET TO ALWAYS CONFIDENCE.png" alt="Desain Promosi Gofress Confidence" draggable="false" class="w-full h-auto block transition-transform duration-700 group-hover:scale-105 select-none pointer-events-none">
                         </div>
                         <div class="p-6 md:p-8 relative z-20 flex-grow bg-zinc-900 flex flex-col border-t border-zinc-800/50">
@@ -310,11 +298,9 @@
                     </div>
                 </div>
 
-                <!-- Karya 4: Meet Your Pedezilla Hero! -->
                 <div class="break-inside-avoid mb-8 w-full inline-block">
                     <div class="group bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800 hover:border-emerald-500/50 hover:shadow-2xl hover:shadow-emerald-500/10 transition-all duration-500 hover:-translate-y-1 flex flex-col cursor-default">
                         <div class="w-full relative overflow-hidden bg-zinc-950">
-                            <!-- Gambar Diproteksi -->
                             <img src="image/Gofress - Meet Your Pedezilla Hero!.png" alt="Desain Promosi Gofress Pedezilla Hero" draggable="false" class="w-full h-auto block transition-transform duration-700 group-hover:scale-105 select-none pointer-events-none">
                         </div>
                         <div class="p-6 md:p-8 relative z-20 flex-grow bg-zinc-900 flex flex-col border-t border-zinc-800/50">
@@ -328,11 +314,9 @@
                     </div>
                 </div>
 
-                <!-- Karya 5: 3D Modeling Cake -->
                 <div class="break-inside-avoid mb-8 w-full inline-block">
                     <div class="group bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800 hover:border-kreatif-500/50 hover:shadow-2xl hover:shadow-kreatif-500/10 transition-all duration-500 hover:-translate-y-1 flex flex-col cursor-default">
                         <div class="w-full relative overflow-hidden bg-zinc-950">
-                            <!-- Gambar Diproteksi -->
                             <img src="image/cake.png" alt="Render 3D Modeling Cupcake" draggable="false" class="w-full h-auto block transition-transform duration-700 group-hover:scale-105 select-none pointer-events-none">
                         </div>
                         <div class="p-6 md:p-8 relative z-20 flex-grow bg-zinc-900 flex flex-col border-t border-zinc-800/50">
@@ -346,11 +330,9 @@
                     </div>
                 </div>
 
-                <!-- Karya 6: 3D Modeling Remote Epson -->
                 <div class="break-inside-avoid mb-8 w-full inline-block">
                     <div class="group bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800 hover:border-gray-500/50 hover:shadow-2xl hover:shadow-gray-500/10 transition-all duration-500 hover:-translate-y-1 flex flex-col cursor-default">
                         <div class="w-full relative overflow-hidden bg-zinc-950">
-                            <!-- Gambar Diproteksi -->
                             <img src="image/Remote Epson.png" alt="Render 3D Modeling Remote Epson" draggable="false" class="w-full h-auto block transition-transform duration-700 group-hover:scale-105 select-none pointer-events-none">
                         </div>
                         <div class="p-6 md:p-8 relative z-20 flex-grow bg-zinc-900 flex flex-col border-t border-zinc-800/50">
@@ -364,11 +346,9 @@
                     </div>
                 </div>
 
-                <!-- Karya 7: 3D Modeling Sepeda -->
                 <div class="break-inside-avoid mb-8 w-full inline-block">
                     <div class="group bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800 hover:border-orange-500/50 hover:shadow-2xl hover:shadow-orange-500/10 transition-all duration-500 hover:-translate-y-1 flex flex-col cursor-default">
                         <div class="w-full relative overflow-hidden bg-zinc-950">
-                            <!-- Gambar Diproteksi -->
                             <img src="image/sepeda.png" alt="Render 3D Modeling Sepeda" draggable="false" class="w-full h-auto block transition-transform duration-700 group-hover:scale-105 select-none pointer-events-none">
                         </div>
                         <div class="p-6 md:p-8 relative z-20 flex-grow bg-zinc-900 flex flex-col border-t border-zinc-800/50">
@@ -382,11 +362,9 @@
                     </div>
                 </div>
 
-                <!-- Karya 8: Delicyo Up Your Mood! -->
                 <div class="break-inside-avoid mb-8 w-full inline-block">
                     <div class="group bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800 hover:border-blue-500/50 hover:shadow-2xl hover:shadow-blue-500/10 transition-all duration-500 hover:-translate-y-1 flex flex-col cursor-default">
                         <div class="w-full relative overflow-hidden bg-zinc-950">
-                            <!-- Gambar Diproteksi -->
                             <img src="image/UP YOUR MOOD!.jpg" alt="Desain Promosi Delicyo Up Your Mood" draggable="false" class="w-full h-auto block transition-transform duration-700 group-hover:scale-105 select-none pointer-events-none">
                         </div>
                         <div class="p-6 md:p-8 relative z-20 flex-grow bg-zinc-900 flex flex-col border-t border-zinc-800/50">
@@ -400,11 +378,9 @@
                     </div>
                 </div>
 
-                <!-- Karya 9: Video Promosi Coyo -->
                 <div class="break-inside-avoid mb-8 w-full inline-block">
                     <div class="group bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800 hover:border-emerald-500/50 hover:shadow-2xl hover:shadow-emerald-500/10 transition-all duration-500 hover:-translate-y-1 flex flex-col cursor-default">
                         <div class="w-full relative overflow-hidden bg-zinc-950">
-                            <!-- Video Diproteksi -->
                             <video src="image/Eat Clean. Live Well..mp4" autoplay loop muted playsinline draggable="false" class="w-full h-auto block transition-transform duration-700 group-hover:scale-105 select-none pointer-events-none"></video>
                         </div>
                         <div class="p-6 md:p-8 relative z-20 flex-grow bg-zinc-900 flex flex-col border-t border-zinc-800/50">
@@ -422,7 +398,6 @@
         </div>
     </section>
 
-    <!-- Sertifikat Section -->
     <section id="sertifikat" class="py-24 bg-zinc-900/30">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
@@ -430,13 +405,10 @@
                 <p class="text-zinc-400 max-w-2xl mx-auto text-lg">Pengakuan resmi atas dedikasi dan keahlian profesional saya.</p>
             </div>
 
-            <!-- Diperbarui: Lebar container diperbesar (max-w-5xl) agar lebih proporsional -->
             <div class="grid grid-cols-1 md:grid-cols-2 max-w-5xl mx-auto gap-8">
                 
-                <!-- Sertifikat Utama: PT Rumah Karya Kreasindo (NACO) -->
                 <div class="group bg-zinc-950 rounded-3xl border-2 border-yellow-500/30 overflow-hidden hover:border-yellow-500 transition-all flex flex-col shadow-2xl shadow-yellow-500/5 hover:-translate-y-1 duration-500">
                     <div class="h-64 bg-zinc-900 relative flex items-center justify-center overflow-hidden">
-                        <!-- Gambar Diproteksi -->
                         <img src="image/SERTIFIKAT PKL NACO.jpg" alt="Sertifikat PKL NACO" draggable="false" class="w-full h-full object-contain p-6 opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500 select-none pointer-events-none">
                         <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-transparent to-transparent pointer-events-none"></div>
                     </div>
@@ -454,7 +426,7 @@
                             <li class="flex items-center gap-3"><i data-lucide="map-pin" class="w-4 h-4 text-yellow-500"></i> Jakarta, Indonesia</li>
                         </ul>
                         <div class="mt-auto">
-                            <a href="image/SERTIFIKAT PKL NACO.jpg" target="_blank" class="w-full py-3 bg-zinc-900 border border-zinc-800 rounded-xl text-xs font-bold uppercase tracking-widest text-zinc-400 hover:bg-zinc-800 hover:text-white transition-all flex items-center justify-center gap-2">
+                            <a href="image/PT. RUMAH KARYA KREASINDO (NACO)_RAIHAN ALZAHRAN_12309976_SERTIFIKAT PKL.pdf" target="_blank" class="w-full py-3 bg-zinc-900 border border-zinc-800 rounded-xl text-xs font-bold uppercase tracking-widest text-zinc-400 hover:bg-zinc-800 hover:text-white transition-all flex items-center justify-center gap-2">
                                 <i data-lucide="file-text" class="w-4 h-4"></i>
                                 Lihat Dokumen
                             </a>
@@ -462,10 +434,8 @@
                     </div>
                 </div>
 
-                <!-- Sertifikat JobReady: Wadhwani Foundation -->
                 <div class="group bg-zinc-950 rounded-3xl border-2 border-orange-500/30 overflow-hidden hover:border-orange-500 transition-all flex flex-col shadow-2xl shadow-orange-500/5 hover:-translate-y-1 duration-500">
                     <div class="h-64 bg-zinc-900 relative flex items-center justify-center overflow-hidden">
-                        <!-- Gambar Diproteksi -->
                         <img src="image/Wadhwani Foundation Certificate.jpg" alt="Sertifikat Wadhwani Foundation" draggable="false" class="w-full h-full object-contain p-6 opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500 select-none pointer-events-none">
                         <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-transparent to-transparent pointer-events-none"></div>
                     </div>
@@ -483,7 +453,7 @@
                             <li class="flex items-center gap-3"><i data-lucide="star" class="w-4 h-4 text-orange-500"></i> Tingkat Dasar (Basic Level)</li>
                         </ul>
                         <div class="mt-auto">
-                            <a href="image/Wadhwani Foundation Certificate.jpg" target="_blank" class="w-full py-3 bg-zinc-900 border border-zinc-800 rounded-xl text-xs font-bold uppercase tracking-widest text-zinc-400 hover:bg-zinc-800 hover:text-white transition-all flex items-center justify-center gap-2">
+                            <a href="image/Wadhwani Foundation Certificate.pdf" target="_blank" class="w-full py-3 bg-zinc-900 border border-zinc-800 rounded-xl text-xs font-bold uppercase tracking-widest text-zinc-400 hover:bg-zinc-800 hover:text-white transition-all flex items-center justify-center gap-2">
                                 <i data-lucide="file-text" class="w-4 h-4"></i>
                                 Lihat Dokumen
                             </a>
@@ -491,10 +461,8 @@
                     </div>
                 </div>
 
-                <!-- Sertifikat Domestika: Blender 3D -->
                 <div class="group bg-zinc-950 rounded-3xl border-2 border-kreatif-500/30 overflow-hidden hover:border-kreatif-500 transition-all flex flex-col shadow-2xl shadow-kreatif-500/5 hover:-translate-y-1 duration-500">
                     <div class="h-64 bg-zinc-900 relative flex items-center justify-center overflow-hidden">
-                        <!-- Gambar Diproteksi -->
                         <img src="image/Certificate_Fantastic 3D illustration with Blender_Raihan Alzahran.jpg" alt="Sertifikat Domestika Blender" draggable="false" class="w-full h-full object-contain p-6 opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500 select-none pointer-events-none">
                         <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-transparent to-transparent pointer-events-none"></div>
                     </div>
@@ -512,7 +480,7 @@
                             <li class="flex items-center gap-3"><i data-lucide="award" class="w-4 h-4 text-kreatif-500"></i> Certificate of Completion</li>
                         </ul>
                         <div class="mt-auto">
-                            <a href="image/Certificate_Fantastic 3D illustration with Blender_Raihan Alzahran.jpg" target="_blank" class="w-full py-3 bg-zinc-900 border border-zinc-800 rounded-xl text-xs font-bold uppercase tracking-widest text-zinc-400 hover:bg-zinc-800 hover:text-white transition-all flex items-center justify-center gap-2">
+                            <a href="image/Certificate_Fantastic 3D illustration with Blender_Raihan Alzahran.pdf" target="_blank" class="w-full py-3 bg-zinc-900 border border-zinc-800 rounded-xl text-xs font-bold uppercase tracking-widest text-zinc-400 hover:bg-zinc-800 hover:text-white transition-all flex items-center justify-center gap-2">
                                 <i data-lucide="file-text" class="w-4 h-4"></i>
                                 Lihat Dokumen
                             </a>
@@ -520,10 +488,8 @@
                     </div>
                 </div>
 
-                <!-- Sertifikat Domestika: After Effects -->
                 <div class="group bg-zinc-950 rounded-3xl border-2 border-indigo-500/30 overflow-hidden hover:border-indigo-500 transition-all flex flex-col shadow-2xl shadow-indigo-500/5 hover:-translate-y-1 duration-500">
                     <div class="h-64 bg-zinc-900 relative flex items-center justify-center overflow-hidden">
-                        <!-- Gambar Diproteksi -->
                         <img src="image/Certificate_Fundamentals of Animation in After Effects_Raihan Alzahran.jpg" alt="Sertifikat Domestika After Effects" draggable="false" class="w-full h-full object-contain p-6 opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500 select-none pointer-events-none">
                         <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-transparent to-transparent pointer-events-none"></div>
                     </div>
@@ -541,7 +507,7 @@
                             <li class="flex items-center gap-3"><i data-lucide="award" class="w-4 h-4 text-indigo-500"></i> Certificate of Completion</li>
                         </ul>
                         <div class="mt-auto">
-                            <a href="image/Certificate_Fundamentals of Animation in After Effects_Raihan Alzahran.jpg" target="_blank" class="w-full py-3 bg-zinc-900 border border-zinc-800 rounded-xl text-xs font-bold uppercase tracking-widest text-zinc-400 hover:bg-zinc-800 hover:text-white transition-all flex items-center justify-center gap-2">
+                            <a href="image/Certificate_Fundamentals of Animation in After Effects_Raihan Alzahran.pdf" target="_blank" class="w-full py-3 bg-zinc-900 border border-zinc-800 rounded-xl text-xs font-bold uppercase tracking-widest text-zinc-400 hover:bg-zinc-800 hover:text-white transition-all flex items-center justify-center gap-2">
                                 <i data-lucide="file-text" class="w-4 h-4"></i>
                                 Lihat Dokumen
                             </a>
@@ -553,7 +519,6 @@
         </div>
     </section>
 
-    <!-- Kontak Section -->
     <section id="kontak" class="py-24 relative overflow-hidden border-t border-zinc-800/50">
         <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[400px] bg-kreatif-600/10 rounded-full blur-[120px] pointer-events-none"></div>
 
@@ -572,7 +537,11 @@
                     <p class="text-sm font-medium">+62 881-6892-530</p>
                 </a>
                 <a href="https://www.instagram.com/rey.hanzz31/" target="_blank" class="p-8 bg-zinc-900 rounded-3xl border border-zinc-800 hover:border-pink-500 transition-all hover:-translate-y-1 hover:shadow-2xl duration-500">
-                    <i data-lucide="instagram" class="w-8 h-8 mx-auto mb-4 text-pink-500"></i>
+                    <svg class="w-8 h-8 mx-auto mb-4 text-pink-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                    </svg>
                     <p class="text-xs text-zinc-500 uppercase font-bold tracking-widest mb-1">Instagram</p>
                     <p class="text-sm font-medium">@rey.hanzz31</p>
                 </a>
@@ -582,7 +551,6 @@
         </div>
     </section>
 
-    <!-- Footer -->
     <footer class="py-12 bg-zinc-950 border-t border-zinc-900 text-center">
         <div class="max-w-7xl mx-auto px-4">
             <p class="text-zinc-500 text-sm">
