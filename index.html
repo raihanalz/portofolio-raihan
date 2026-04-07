@@ -30,47 +30,79 @@
     </script>
     <style>
         body {
-            /* Background gradient dengan warna deep indigo/purple yang elegan */
-            background-color: #0f0c29; 
-            background-image: 
-                /* Cahaya pendar ungu di kiri atas */
-                radial-gradient(circle at top left, rgba(139, 92, 246, 0.35), transparent 40%),
-                /* Cahaya pendar fuchsia di kanan bawah */
-                radial-gradient(circle at bottom right, rgba(217, 70, 239, 0.35), transparent 40%),
-                /* Cahaya pendar biru di tengah */
-                radial-gradient(circle at center, rgba(56, 189, 248, 0.15), transparent 60%),
-                /* Pola Grid */
-                linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
-                /* Gradasi utama gelap */
-                linear-gradient(135deg, #0f0c29 0%, #1e133c 50%, #121021 100%);
-            background-size: 100% 100%, 100% 100%, 100% 100%, 40px 40px, 40px 40px, 100% 100%;
-            background-attachment: fixed;
-            color: #fafafa;
+            color: #f8fafc;
+            background-color: #0f172a;
         }
+
+        /* --- Animasi Background Berwarna (Dynamic Gradient) --- */
+        .animated-bg {
+            /* Perpaduan warna deep blue, purple, magenta gelap, dan teal */
+            background: linear-gradient(-45deg, #1e1b4b, #312e81, #115e59, #831843, #4c1d95);
+            background-size: 400% 400%;
+            animation: gradientBG 20s ease infinite;
+        }
+
+        /* Pola grid tipis agar memberikan tekstur digital */
+        .bg-grid {
+            background-image: 
+                linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+            mask-image: radial-gradient(circle at center, black 40%, transparent 100%);
+            -webkit-mask-image: radial-gradient(circle at center, black 40%, transparent 100%);
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* --- Efek Kaca (Glassmorphism) untuk semua kartu --- */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+        }
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+        }
+
         .teks-gradasi {
-            background: linear-gradient(to right, #d946ef, #8b5cf6);
+            background: linear-gradient(to right, #38bdf8, #c084fc, #f472b6);
             -webkit-background-clip: text;
             background-clip: text;
             -webkit-text-fill-color: transparent;
         }
+
         .nav-kaca {
-            background: rgba(15, 12, 41, 0.7);
+            background: rgba(255, 255, 255, 0.02);
             backdrop-filter: blur(16px);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
         }
+        .nav-scrolled {
+            background: rgba(15, 23, 42, 0.85);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+        }
+
         .kartu-karya:hover .gambar-karya {
             transform: scale(1.05) rotate(2deg);
         }
+
         /* Custom Scrollbar */
         ::-webkit-scrollbar {
             width: 8px;
         }
         ::-webkit-scrollbar-track {
-            background: #09090b;
+            background: #0f172a;
         }
         ::-webkit-scrollbar-thumb {
-            background: #3b2759;
+            background: #4c1d95;
             border-radius: 10px;
         }
         ::-webkit-scrollbar-thumb:hover {
@@ -92,6 +124,11 @@
 </head>
 <body class="antialiased selection:bg-kreatif-500 selection:text-white">
 
+    <!-- Latar Belakang Tetap (Fixed) -->
+    <div class="fixed inset-0 z-[-2] animated-bg"></div>
+    <div class="fixed inset-0 z-[-1] bg-grid"></div>
+
+    <!-- Navigasi -->
     <nav class="fixed w-full z-50 nav-kaca transition-all duration-300">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
@@ -99,15 +136,15 @@
                     <a href="#beranda" class="text-2xl font-extrabold tracking-tighter">Raihan<span class="text-kreatif-500">.</span></a>
                 </div>
                 <div id="nav-menu" class="hidden md:flex space-x-8">
-                    <a href="#beranda" class="text-zinc-300 hover:text-white transition-colors text-sm font-medium">Beranda</a>
-                    <a href="#profil" class="text-zinc-300 hover:text-white transition-colors text-sm font-medium">Tentang</a>
-                    <a href="#keahlian" class="text-zinc-300 hover:text-white transition-colors text-sm font-medium">Keahlian</a>
-                    <a href="#karya" class="text-zinc-300 hover:text-white transition-colors text-sm font-medium">Karya</a>
-                    <a href="#sertifikat" class="text-zinc-300 hover:text-white transition-colors text-sm font-medium">Sertifikat</a>
-                    <a href="#kontak" class="text-zinc-300 hover:text-white transition-colors text-sm font-medium">Kontak</a>
+                    <a href="#beranda" class="text-white/70 hover:text-white transition-colors text-sm font-medium">Beranda</a>
+                    <a href="#profil" class="text-white/70 hover:text-white transition-colors text-sm font-medium">Tentang</a>
+                    <a href="#keahlian" class="text-white/70 hover:text-white transition-colors text-sm font-medium">Keahlian</a>
+                    <a href="#karya" class="text-white/70 hover:text-white transition-colors text-sm font-medium">Karya</a>
+                    <a href="#sertifikat" class="text-white/70 hover:text-white transition-colors text-sm font-medium">Sertifikat</a>
+                    <a href="#kontak" class="text-white/70 hover:text-white transition-colors text-sm font-medium">Kontak</a>
                 </div>
                 <div class="md:hidden flex items-center">
-                    <button class="text-zinc-300 hover:text-white" id="mobile-menu-btn">
+                    <button class="text-white/80 hover:text-white" id="mobile-menu-btn">
                         <i data-lucide="menu" class="w-6 h-6"></i>
                     </button>
                 </div>
@@ -115,44 +152,49 @@
         </div>
     </nav>
 
+    <!-- Hero Section -->
     <section id="beranda" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
-        <div class="absolute top-20 left-10 w-80 h-80 bg-kreatif-600 rounded-full mix-blend-screen filter blur-[128px] opacity-20 animate-pulse"></div>
-        <div class="absolute bottom-10 right-10 w-80 h-80 bg-violet-600 rounded-full mix-blend-screen filter blur-[128px] opacity-20"></div>
+        <!-- Cahaya Pendar Tambahan -->
+        <div class="absolute top-20 left-10 w-80 h-80 bg-kreatif-500 rounded-full mix-blend-screen filter blur-[128px] opacity-30 animate-pulse"></div>
+        <div class="absolute bottom-10 right-10 w-80 h-80 bg-sky-500 rounded-full mix-blend-screen filter blur-[128px] opacity-20"></div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                <!-- Kolom Foto -->
                 <div class="flex-1 flex justify-center lg:justify-start relative group">
                     <div class="relative w-72 h-72 md:w-96 md:h-96 lg:w-[450px] lg:h-[450px] transition-transform duration-700 group-hover:scale-105 group-hover:rotate-2">
-                        <div class="absolute inset-0 bg-gradient-to-tr from-kreatif-500 to-violet-500 rounded-full blur-[80px] opacity-30 group-hover:opacity-50 transition-opacity duration-700 animate-pulse"></div>
-                        <img src="image/foto_saya.png" alt="Foto Raihan Alzahran" draggable="false" class="relative z-10 w-full h-full object-cover rounded-full border-[6px] border-zinc-900/50 shadow-2xl shadow-kreatif-500/20 group-hover:shadow-kreatif-500/40 transition-shadow duration-500 select-none pointer-events-none">
+                        <div class="absolute inset-0 bg-gradient-to-tr from-kreatif-500 to-sky-400 rounded-full blur-[80px] opacity-40 group-hover:opacity-60 transition-opacity duration-700 animate-pulse"></div>
+                        <!-- Foto Profil -->
+                        <img src="image/foto_saya.png" alt="Foto Raihan Alzahran" draggable="false" class="relative z-10 w-full h-full object-cover rounded-full border-[6px] border-white/20 shadow-2xl shadow-kreatif-500/30 group-hover:shadow-kreatif-500/50 transition-shadow duration-500 select-none pointer-events-none">
                     </div>
                 </div>
 
+                <!-- Kolom Teks -->
                 <div class="flex-1 text-center lg:text-left">
-                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 backdrop-blur-sm text-sm text-zinc-200 mb-8">
-                        <span class="w-2 h-2 rounded-full bg-kreatif-500 animate-ping"></span>
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card text-sm text-white/90 mb-8">
+                        <span class="w-2 h-2 rounded-full bg-kreatif-400 animate-ping"></span>
                         Desainer & Kreator Visual
                     </div>
                 
-                    <h1 class="text-5xl md:text-7xl font-black tracking-tight mb-6 leading-tight">
+                    <h1 class="text-5xl md:text-7xl font-black tracking-tight mb-6 leading-tight text-white">
                         Hai, Saya <br/>
                         <span class="teks-gradasi">Raihan Alzahran</span>
                     </h1>
                 
-                    <p class="text-xl md:text-2xl text-zinc-300 mb-10 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                    <p class="text-xl md:text-2xl text-white/70 mb-10 leading-relaxed max-w-2xl mx-auto lg:mx-0">
                         Seorang kreator visual yang berfokus pada solusi <span class="text-white font-semibold">Desain Komunikasi Visual</span>, karya desain modern, animasi, dan pemodelan 3D.
                     </p>
                 
                     <div class="flex flex-col sm:flex-row justify-center lg:justify-start items-center gap-4 w-full">
-                        <a href="#karya" class="w-full sm:w-auto px-8 py-4 bg-kreatif-600 hover:bg-kreatif-500 text-white rounded-full font-bold transition-all shadow-lg shadow-kreatif-500/25 flex items-center justify-center gap-2">
+                        <a href="#karya" class="w-full sm:w-auto px-8 py-4 bg-white/10 hover:bg-white/20 border border-white/20 backdrop-blur-md text-white rounded-full font-bold transition-all shadow-lg flex items-center justify-center gap-2">
                             Lihat Portofolio
                             <i data-lucide="arrow-right" class="w-5 h-5"></i>
                         </a>
                         <div class="flex gap-4">
-                            <a href="http://wa.me/+628816892530" target="_blank" class="p-4 bg-white/5 hover:bg-white/10 backdrop-blur-sm text-white rounded-full transition-all border border-white/10" title="WhatsApp">
+                            <a href="http://wa.me/+628816892530" target="_blank" class="p-4 glass-card text-white rounded-full transition-all hover:scale-110" title="WhatsApp">
                                 <i data-lucide="message-circle" class="w-6 h-6"></i>
                             </a>
-                            <a href="https://www.instagram.com/rey.hanzz31/" target="_blank" class="p-4 bg-white/5 hover:bg-white/10 backdrop-blur-sm text-white rounded-full transition-all border border-white/10" title="Instagram">
+                            <a href="https://www.instagram.com/rey.hanzz31/" target="_blank" class="p-4 glass-card text-white rounded-full transition-all hover:scale-110" title="Instagram">
                                 <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                     <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
                                     <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
@@ -166,245 +208,251 @@
         </div>
     </section>
 
-    <section id="profil" class="py-24 bg-white/5 border-y border-white/10 backdrop-blur-sm">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Profil Section -->
+    <section id="profil" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                 <div>
                     <div class="flex items-center gap-3 mb-6">
-                        <i data-lucide="user" class="w-8 h-8 text-kreatif-500"></i>
-                        <h2 class="text-3xl md:text-4xl font-bold">Tentang <span class="text-kreatif-500">Saya</span></h2>
+                        <i data-lucide="user" class="w-8 h-8 text-kreatif-400"></i>
+                        <h2 class="text-3xl md:text-4xl font-bold text-white">Tentang <span class="text-kreatif-400">Saya</span></h2>
                     </div>
-                    <p class="text-zinc-300 leading-relaxed text-lg mb-6">
+                    <p class="text-white/70 leading-relaxed text-lg mb-6">
                         Halo! Saya Raihan Alzahran, seorang desainer grafis dan kreator visual yang berfokus pada bidang <span class="text-white font-medium">Desain Komunikasi Visual</span>. Saya memiliki antusiasme tinggi dalam mengeksplorasi dunia digital kreatif, mulai dari pengolahan citra hingga produksi aset multimedia.
                     </p>
-                    <p class="text-zinc-300 leading-relaxed text-lg">
+                    <p class="text-white/70 leading-relaxed text-lg">
                         Pengalaman dan pembelajaran yang saya jalani membekali saya dengan kedisiplinan serta kemampuan teknis untuk menghasilkan karya visual yang profesional, menarik, dan solutif.
                     </p>
                 </div>
 
                 <div class="grid grid-cols-2 gap-4">
-                    <div class="p-6 bg-zinc-950/80 rounded-2xl border border-white/10 text-center hover:bg-zinc-900/90 hover:border-kreatif-500/50 transition-all duration-300 shadow-xl">
-                        <h4 class="text-kreatif-400 font-bold text-lg mb-1">Profesi</h4>
-                        <p class="text-sm text-zinc-400">Desainer Grafis</p>
+                    <div class="p-6 glass-card rounded-2xl text-center hover:border-kreatif-400/50 transition-all duration-300 group">
+                        <h4 class="text-kreatif-300 font-bold text-lg mb-1 group-hover:scale-105 transition-transform">Profesi</h4>
+                        <p class="text-sm text-white/60">Desainer Grafis</p>
                     </div>
-                    <div class="p-6 bg-zinc-950/80 rounded-2xl border border-white/10 text-center hover:bg-zinc-900/90 hover:border-blue-500/50 transition-all duration-300 shadow-xl">
-                        <h4 class="text-blue-400 font-bold text-lg mb-1">Spesialisasi</h4>
-                        <p class="text-sm text-zinc-400">Desain Komunikasi Visual</p>
+                    <div class="p-6 glass-card rounded-2xl text-center hover:border-sky-400/50 transition-all duration-300 group">
+                        <h4 class="text-sky-300 font-bold text-lg mb-1 group-hover:scale-105 transition-transform">Spesialisasi</h4>
+                        <p class="text-sm text-white/60">Desain Komunikasi Visual</p>
                     </div>
-                    <div class="p-6 bg-zinc-950/80 rounded-2xl border border-white/10 text-center hover:bg-zinc-900/90 hover:border-orange-500/50 transition-all duration-300 shadow-xl">
-                        <h4 class="text-orange-400 font-bold text-lg mb-1">Status</h4>
-                        <p class="text-sm text-zinc-400">Aktif Berkarya</p>
+                    <div class="p-6 glass-card rounded-2xl text-center hover:border-orange-400/50 transition-all duration-300 group">
+                        <h4 class="text-orange-300 font-bold text-lg mb-1 group-hover:scale-105 transition-transform">Status</h4>
+                        <p class="text-sm text-white/60">Aktif Berkarya</p>
                     </div>
-                    <div class="p-6 bg-zinc-950/80 rounded-2xl border border-white/10 text-center hover:bg-zinc-900/90 hover:border-emerald-500/50 transition-all duration-300 shadow-xl">
-                        <h4 class="text-emerald-400 font-bold text-lg mb-1">Lokasi</h4>
-                        <p class="text-sm text-zinc-400">Bogor, Indonesia</p>
+                    <div class="p-6 glass-card rounded-2xl text-center hover:border-emerald-400/50 transition-all duration-300 group">
+                        <h4 class="text-emerald-300 font-bold text-lg mb-1 group-hover:scale-105 transition-transform">Lokasi</h4>
+                        <p class="text-sm text-white/60">Bogor, Indonesia</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="keahlian" class="py-24 relative overflow-hidden">
+    <!-- Keahlian Section -->
+    <section id="keahlian" class="py-24 relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-5xl font-black mb-4">Kemampuan <span class="text-zinc-400">Software</span></h2>
-                <p class="text-zinc-300 max-w-2xl mx-auto text-lg">Perangkat lunak yang saya gunakan untuk mewujudkan ide-ide kreatif menjadi karya nyata.</p>
+                <h2 class="text-3xl md:text-5xl font-black mb-4 text-white">Kemampuan <span class="text-white/60">Software</span></h2>
+                <p class="text-white/70 max-w-2xl mx-auto text-lg">Perangkat lunak yang saya gunakan untuk mewujudkan ide-ide kreatif menjadi karya nyata.</p>
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                <div class="p-8 bg-zinc-950/60 backdrop-blur-md rounded-3xl border border-white/10 hover:border-orange-500/50 transition-all group hover:-translate-y-1 hover:shadow-2xl hover:shadow-orange-500/10 duration-500 cursor-default">
-                    <div class="w-14 h-14 bg-orange-500/10 flex items-center justify-center rounded-2xl mb-6 group-hover:scale-110 transition-transform">
-                        <i data-lucide="box" class="w-8 h-8 text-orange-500"></i>
+                <div class="p-8 glass-card rounded-3xl hover:border-orange-400/60 transition-all group hover:-translate-y-2 hover:shadow-2xl hover:shadow-orange-500/20 duration-500 cursor-default">
+                    <div class="w-14 h-14 bg-orange-500/20 flex items-center justify-center rounded-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="box" class="w-8 h-8 text-orange-400"></i>
                     </div>
-                    <h3 class="text-xl font-bold mb-2 text-white group-hover:text-orange-400 transition-colors">3D Blender</h3>
-                    <p class="text-zinc-400 text-sm leading-relaxed">Pemodelan objek 3D, rendering, dan pengaturan environment.</p>
+                    <h3 class="text-xl font-bold mb-2 text-white group-hover:text-orange-300 transition-colors">3D Blender</h3>
+                    <p class="text-white/60 text-sm leading-relaxed">Pemodelan objek 3D, rendering, dan pengaturan environment.</p>
                 </div>
 
-                <div class="p-8 bg-zinc-950/60 backdrop-blur-md rounded-3xl border border-white/10 hover:border-blue-500/50 transition-all group hover:-translate-y-1 hover:shadow-2xl hover:shadow-blue-500/10 duration-500 cursor-default">
-                    <div class="w-14 h-14 bg-blue-500/10 flex items-center justify-center rounded-2xl mb-6 group-hover:scale-110 transition-transform">
-                        <i data-lucide="image" class="w-8 h-8 text-blue-500"></i>
+                <div class="p-8 glass-card rounded-3xl hover:border-sky-400/60 transition-all group hover:-translate-y-2 hover:shadow-2xl hover:shadow-sky-500/20 duration-500 cursor-default">
+                    <div class="w-14 h-14 bg-sky-500/20 flex items-center justify-center rounded-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="image" class="w-8 h-8 text-sky-400"></i>
                     </div>
-                    <h3 class="text-xl font-bold mb-2 text-white group-hover:text-blue-400 transition-colors">Adobe Photoshop</h3>
-                    <p class="text-zinc-400 text-sm leading-relaxed">Manipulasi foto, digital painting, dan desain aset raster.</p>
+                    <h3 class="text-xl font-bold mb-2 text-white group-hover:text-sky-300 transition-colors">Adobe Photoshop</h3>
+                    <p class="text-white/60 text-sm leading-relaxed">Manipulasi foto, digital painting, dan desain aset raster.</p>
                 </div>
 
-                <div class="p-8 bg-zinc-950/60 backdrop-blur-md rounded-3xl border border-white/10 hover:border-orange-600/50 transition-all group hover:-translate-y-1 hover:shadow-2xl hover:shadow-orange-600/10 duration-500 cursor-default">
-                    <div class="w-14 h-14 bg-orange-600/10 flex items-center justify-center rounded-2xl mb-6 group-hover:scale-110 transition-transform">
-                        <i data-lucide="pen-tool" class="w-8 h-8 text-orange-600"></i>
+                <div class="p-8 glass-card rounded-3xl hover:border-orange-500/60 transition-all group hover:-translate-y-2 hover:shadow-2xl hover:shadow-orange-600/20 duration-500 cursor-default">
+                    <div class="w-14 h-14 bg-orange-600/20 flex items-center justify-center rounded-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="pen-tool" class="w-8 h-8 text-orange-400"></i>
                     </div>
-                    <h3 class="text-xl font-bold mb-2 text-white group-hover:text-orange-600 transition-colors">Adobe Illustrator</h3>
-                    <p class="text-zinc-400 text-sm leading-relaxed">Pembuatan logo, ilustrasi vektor, dan desain publikasi.</p>
+                    <h3 class="text-xl font-bold mb-2 text-white group-hover:text-orange-400 transition-colors">Adobe Illustrator</h3>
+                    <p class="text-white/60 text-sm leading-relaxed">Pembuatan logo, ilustrasi vektor, dan desain publikasi.</p>
                 </div>
 
-                <div class="p-8 bg-zinc-950/60 backdrop-blur-md rounded-3xl border border-white/10 hover:border-indigo-500/50 transition-all group hover:-translate-y-1 hover:shadow-2xl hover:shadow-indigo-500/10 duration-500 cursor-default">
-                    <div class="w-14 h-14 bg-indigo-500/10 flex items-center justify-center rounded-2xl mb-6 group-hover:scale-110 transition-transform">
-                        <i data-lucide="layers" class="w-8 h-8 text-indigo-500"></i>
+                <div class="p-8 glass-card rounded-3xl hover:border-indigo-400/60 transition-all group hover:-translate-y-2 hover:shadow-2xl hover:shadow-indigo-500/20 duration-500 cursor-default">
+                    <div class="w-14 h-14 bg-indigo-500/20 flex items-center justify-center rounded-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="layers" class="w-8 h-8 text-indigo-400"></i>
                     </div>
-                    <h3 class="text-xl font-bold mb-2 text-white group-hover:text-indigo-400 transition-colors">After Effects</h3>
-                    <p class="text-zinc-400 text-sm leading-relaxed">Pembuatan motion graphics dan efek visual animasi.</p>
+                    <h3 class="text-xl font-bold mb-2 text-white group-hover:text-indigo-300 transition-colors">After Effects</h3>
+                    <p class="text-white/60 text-sm leading-relaxed">Pembuatan motion graphics dan efek visual animasi.</p>
                 </div>
 
-                <div class="p-8 bg-zinc-950/60 backdrop-blur-md rounded-3xl border border-white/10 hover:border-fuchsia-500/50 transition-all group hover:-translate-y-1 hover:shadow-2xl hover:shadow-fuchsia-500/10 duration-500 cursor-default">
-                    <div class="w-14 h-14 bg-fuchsia-500/10 flex items-center justify-center rounded-2xl mb-6 group-hover:scale-110 transition-transform">
-                        <i data-lucide="video" class="w-8 h-8 text-fuchsia-500"></i>
+                <div class="p-8 glass-card rounded-3xl hover:border-fuchsia-400/60 transition-all group hover:-translate-y-2 hover:shadow-2xl hover:shadow-fuchsia-500/20 duration-500 cursor-default">
+                    <div class="w-14 h-14 bg-fuchsia-500/20 flex items-center justify-center rounded-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="video" class="w-8 h-8 text-fuchsia-400"></i>
                     </div>
-                    <h3 class="text-xl font-bold mb-2 text-white group-hover:text-fuchsia-400 transition-colors">Premiere Pro</h3>
-                    <p class="text-zinc-400 text-sm leading-relaxed">Penyuntingan video profesional dan pasca produksi multimedia.</p>
+                    <h3 class="text-xl font-bold mb-2 text-white group-hover:text-fuchsia-300 transition-colors">Premiere Pro</h3>
+                    <p class="text-white/60 text-sm leading-relaxed">Penyuntingan video profesional dan pasca produksi multimedia.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="karya" class="py-24 bg-white/5 border-y border-white/10 backdrop-blur-sm">
+    <!-- Karya Section -->
+    <section id="karya" class="py-24 relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
-                <span class="text-kreatif-500 font-semibold tracking-wider uppercase text-sm mb-3 block">Portofolio</span>
-                <h2 class="text-3xl md:text-5xl font-black mb-4">Karya <span class="text-zinc-400">Pilihan</span></h2>
-                <p class="text-zinc-300 max-w-2xl mx-auto text-lg">Berikut adalah beberapa hasil eksplorasi dan karya desain yang telah saya kerjakan.</p>
+                <span class="text-kreatif-400 font-bold tracking-wider uppercase text-sm mb-3 block">Portofolio</span>
+                <h2 class="text-3xl md:text-5xl font-black mb-4 text-white">Karya <span class="text-white/60">Pilihan</span></h2>
+                <p class="text-white/70 max-w-2xl mx-auto text-lg">Berikut adalah beberapa hasil eksplorasi dan karya desain yang telah saya kerjakan.</p>
             </div>
 
+            <!-- Penataan Masonry -->
             <div class="columns-1 md:columns-2 lg:columns-3 gap-8">
                 
                 <div class="break-inside-avoid mb-8 w-full inline-block">
-                    <div class="group bg-zinc-950/80 rounded-3xl overflow-hidden border border-white/10 hover:border-red-500/50 hover:shadow-2xl hover:shadow-red-500/20 transition-all duration-500 hover:-translate-y-1 flex flex-col cursor-default">
-                        <div class="w-full relative overflow-hidden bg-zinc-950">
+                    <div class="glass-card group rounded-3xl overflow-hidden hover:border-red-400/60 hover:shadow-2xl hover:shadow-red-500/20 transition-all duration-500 hover:-translate-y-2 flex flex-col cursor-default">
+                        <div class="w-full relative overflow-hidden bg-black/30">
+                            <!-- Gambar Diproteksi -->
                             <img src="image/Quizpy Time!.png" alt="Desain Interaktif Quizpy Time" draggable="false" class="w-full h-auto block transition-transform duration-700 group-hover:scale-105 select-none pointer-events-none">
                         </div>
-                        <div class="p-6 md:p-8 relative z-20 flex-grow flex flex-col border-t border-white/5">
+                        <div class="p-6 md:p-8 relative z-20 flex-grow flex flex-col border-t border-white/10">
                             <div class="flex flex-wrap gap-2 mb-4">
-                                <span class="px-3 py-1 text-xs font-bold bg-blue-500/20 text-blue-400 rounded-full shadow-sm">Adobe Photoshop</span>
-                                <span class="px-3 py-1 text-xs font-bold bg-red-500/20 text-red-400 rounded-full shadow-sm">Media Sosial</span>
+                                <span class="px-3 py-1 text-xs font-bold bg-sky-500/20 text-sky-300 rounded-full shadow-sm">Adobe Photoshop</span>
+                                <span class="px-3 py-1 text-xs font-bold bg-red-500/20 text-red-300 rounded-full shadow-sm">Media Sosial</span>
                             </div>
-                            <h3 class="text-xl font-bold mb-3 group-hover:text-red-400 transition-colors">Konten Interaktif: Quizpy Time!</h3>
-                            <p class="text-zinc-400 text-sm leading-relaxed">Desain visual bergaya gamifikasi (tebak potongan gambar) untuk meningkatkan interaksi audiens promosi produk Delicyo.</p>
+                            <h3 class="text-xl font-bold mb-3 text-white group-hover:text-red-300 transition-colors">Konten Interaktif: Quizpy Time!</h3>
+                            <p class="text-white/60 text-sm leading-relaxed">Desain visual bergaya gamifikasi (tebak potongan gambar) untuk meningkatkan interaksi audiens promosi produk Delicyo.</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="break-inside-avoid mb-8 w-full inline-block">
-                    <div class="group bg-zinc-950/80 rounded-3xl overflow-hidden border border-white/10 hover:border-blue-500/50 hover:shadow-2xl hover:shadow-blue-500/20 transition-all duration-500 hover:-translate-y-1 flex flex-col cursor-default">
-                        <div class="w-full relative overflow-hidden bg-zinc-950">
+                    <div class="glass-card group rounded-3xl overflow-hidden hover:border-sky-400/60 hover:shadow-2xl hover:shadow-sky-500/20 transition-all duration-500 hover:-translate-y-2 flex flex-col cursor-default">
+                        <div class="w-full relative overflow-hidden bg-black/30">
                             <img src="image/Gofress Just Lite & Lit!.png" alt="Desain Promosi Gofress Lite" draggable="false" class="w-full h-auto block transition-transform duration-700 group-hover:scale-105 select-none pointer-events-none">
                         </div>
-                        <div class="p-6 md:p-8 relative z-20 flex-grow flex flex-col border-t border-white/5">
+                        <div class="p-6 md:p-8 relative z-20 flex-grow flex flex-col border-t border-white/10">
                             <div class="flex flex-wrap gap-2 mb-4">
-                                <span class="px-3 py-1 text-xs font-bold bg-blue-500/20 text-blue-400 rounded-full shadow-sm">Adobe Photoshop</span>
-                                <span class="px-3 py-1 text-xs font-bold bg-yellow-500/20 text-yellow-400 rounded-full shadow-sm">Ilustrasi</span>
+                                <span class="px-3 py-1 text-xs font-bold bg-sky-500/20 text-sky-300 rounded-full shadow-sm">Adobe Photoshop</span>
+                                <span class="px-3 py-1 text-xs font-bold bg-yellow-500/20 text-yellow-300 rounded-full shadow-sm">Ilustrasi</span>
                             </div>
-                            <h3 class="text-xl font-bold mb-3 group-hover:text-blue-400 transition-colors">Ilustrasi Promosi: Gofress Lite</h3>
-                            <p class="text-zinc-400 text-sm leading-relaxed">Desain visual dan ilustrasi karakter bergaya trendi dan muda untuk materi promosi digital produk Gofress Just Lite & Lit!.</p>
+                            <h3 class="text-xl font-bold mb-3 text-white group-hover:text-sky-300 transition-colors">Ilustrasi Promosi: Gofress Lite</h3>
+                            <p class="text-white/60 text-sm leading-relaxed">Desain visual dan ilustrasi karakter bergaya trendi dan muda untuk materi promosi digital produk Gofress Just Lite & Lit!.</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="break-inside-avoid mb-8 w-full inline-block">
-                    <div class="group bg-zinc-950/80 rounded-3xl overflow-hidden border border-white/10 hover:border-yellow-500/50 hover:shadow-2xl hover:shadow-yellow-500/20 transition-all duration-500 hover:-translate-y-1 flex flex-col cursor-default">
-                        <div class="w-full relative overflow-hidden bg-zinc-950">
+                    <div class="glass-card group rounded-3xl overflow-hidden hover:border-yellow-400/60 hover:shadow-2xl hover:shadow-yellow-500/20 transition-all duration-500 hover:-translate-y-2 flex flex-col cursor-default">
+                        <div class="w-full relative overflow-hidden bg-black/30">
                             <img src="image/DON’T FORGET TO ALWAYS CONFIDENCE.png" alt="Desain Promosi Gofress Confidence" draggable="false" class="w-full h-auto block transition-transform duration-700 group-hover:scale-105 select-none pointer-events-none">
                         </div>
-                        <div class="p-6 md:p-8 relative z-20 flex-grow flex flex-col border-t border-white/5">
+                        <div class="p-6 md:p-8 relative z-20 flex-grow flex flex-col border-t border-white/10">
                             <div class="flex flex-wrap gap-2 mb-4">
-                                <span class="px-3 py-1 text-xs font-bold bg-blue-500/20 text-blue-400 rounded-full shadow-sm">Adobe Photoshop</span>
-                                <span class="px-3 py-1 text-xs font-bold bg-yellow-500/20 text-yellow-400 rounded-full shadow-sm">Media Sosial</span>
+                                <span class="px-3 py-1 text-xs font-bold bg-sky-500/20 text-sky-300 rounded-full shadow-sm">Adobe Photoshop</span>
+                                <span class="px-3 py-1 text-xs font-bold bg-yellow-500/20 text-yellow-300 rounded-full shadow-sm">Media Sosial</span>
                             </div>
-                            <h3 class="text-xl font-bold mb-3 group-hover:text-yellow-400 transition-colors">Konten Medsos: Gofress</h3>
-                            <p class="text-zinc-400 text-sm leading-relaxed">Desain visual konten interaktif dan relatable untuk media sosial Gofress yang mengusung tema self-confidence.</p>
+                            <h3 class="text-xl font-bold mb-3 text-white group-hover:text-yellow-300 transition-colors">Konten Medsos: Gofress</h3>
+                            <p class="text-white/60 text-sm leading-relaxed">Desain visual konten interaktif dan relatable untuk media sosial Gofress yang mengusung tema self-confidence.</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="break-inside-avoid mb-8 w-full inline-block">
-                    <div class="group bg-zinc-950/80 rounded-3xl overflow-hidden border border-white/10 hover:border-emerald-500/50 hover:shadow-2xl hover:shadow-emerald-500/20 transition-all duration-500 hover:-translate-y-1 flex flex-col cursor-default">
-                        <div class="w-full relative overflow-hidden bg-zinc-950">
+                    <div class="glass-card group rounded-3xl overflow-hidden hover:border-emerald-400/60 hover:shadow-2xl hover:shadow-emerald-500/20 transition-all duration-500 hover:-translate-y-2 flex flex-col cursor-default">
+                        <div class="w-full relative overflow-hidden bg-black/30">
                             <img src="image/Gofress - Meet Your Pedezilla Hero!.png" alt="Desain Promosi Gofress Pedezilla Hero" draggable="false" class="w-full h-auto block transition-transform duration-700 group-hover:scale-105 select-none pointer-events-none">
                         </div>
-                        <div class="p-6 md:p-8 relative z-20 flex-grow flex flex-col border-t border-white/5">
+                        <div class="p-6 md:p-8 relative z-20 flex-grow flex flex-col border-t border-white/10">
                             <div class="flex flex-wrap gap-2 mb-4">
-                                <span class="px-3 py-1 text-xs font-bold bg-blue-500/20 text-blue-400 rounded-full shadow-sm">Adobe Photoshop</span>
-                                <span class="px-3 py-1 text-xs font-bold bg-emerald-500/20 text-emerald-400 rounded-full shadow-sm">Promosi</span>
+                                <span class="px-3 py-1 text-xs font-bold bg-sky-500/20 text-sky-300 rounded-full shadow-sm">Adobe Photoshop</span>
+                                <span class="px-3 py-1 text-xs font-bold bg-emerald-500/20 text-emerald-300 rounded-full shadow-sm">Promosi</span>
                             </div>
-                            <h3 class="text-xl font-bold mb-3 group-hover:text-emerald-400 transition-colors">Katalog Produk: Pedezilla Hero</h3>
-                            <p class="text-zinc-400 text-sm leading-relaxed">Desain katalog produk Gofress Lite yang menampilkan varian rasa (Mangga, Melon, Peach) dengan pendekatan visual yang ceria.</p>
+                            <h3 class="text-xl font-bold mb-3 text-white group-hover:text-emerald-300 transition-colors">Katalog Produk: Pedezilla Hero</h3>
+                            <p class="text-white/60 text-sm leading-relaxed">Desain katalog produk Gofress Lite yang menampilkan varian rasa (Mangga, Melon, Peach) dengan pendekatan visual yang ceria.</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="break-inside-avoid mb-8 w-full inline-block">
-                    <div class="group bg-zinc-950/80 rounded-3xl overflow-hidden border border-white/10 hover:border-kreatif-500/50 hover:shadow-2xl hover:shadow-kreatif-500/20 transition-all duration-500 hover:-translate-y-1 flex flex-col cursor-default">
-                        <div class="w-full relative overflow-hidden bg-zinc-950">
+                    <div class="glass-card group rounded-3xl overflow-hidden hover:border-kreatif-400/60 hover:shadow-2xl hover:shadow-kreatif-500/20 transition-all duration-500 hover:-translate-y-2 flex flex-col cursor-default">
+                        <div class="w-full relative overflow-hidden bg-black/30">
                             <img src="image/cake.png" alt="Render 3D Modeling Cupcake" draggable="false" class="w-full h-auto block transition-transform duration-700 group-hover:scale-105 select-none pointer-events-none">
                         </div>
-                        <div class="p-6 md:p-8 relative z-20 flex-grow flex flex-col border-t border-white/5">
+                        <div class="p-6 md:p-8 relative z-20 flex-grow flex flex-col border-t border-white/10">
                             <div class="flex flex-wrap gap-2 mb-4">
-                                <span class="px-3 py-1 text-xs font-bold bg-orange-500/20 text-orange-400 rounded-full shadow-sm">3D Blender</span>
-                                <span class="px-3 py-1 text-xs font-bold bg-kreatif-500/20 text-kreatif-400 rounded-full shadow-sm">3D Modeling</span>
+                                <span class="px-3 py-1 text-xs font-bold bg-orange-500/20 text-orange-300 rounded-full shadow-sm">3D Blender</span>
+                                <span class="px-3 py-1 text-xs font-bold bg-kreatif-500/20 text-kreatif-300 rounded-full shadow-sm">3D Modeling</span>
                             </div>
-                            <h3 class="text-xl font-bold mb-3 group-hover:text-kreatif-400 transition-colors">Eksplorasi 3D: Cupcake</h3>
-                            <p class="text-zinc-400 text-sm leading-relaxed">Pembuatan model objek 3D, pengaturan material (texturing), pencahayaan (lighting), dan proses rendering objek produk.</p>
+                            <h3 class="text-xl font-bold mb-3 text-white group-hover:text-kreatif-300 transition-colors">Eksplorasi 3D: Cupcake</h3>
+                            <p class="text-white/60 text-sm leading-relaxed">Pembuatan model objek 3D, pengaturan material (texturing), pencahayaan (lighting), dan proses rendering objek produk.</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="break-inside-avoid mb-8 w-full inline-block">
-                    <div class="group bg-zinc-950/80 rounded-3xl overflow-hidden border border-white/10 hover:border-gray-500/50 hover:shadow-2xl hover:shadow-gray-500/20 transition-all duration-500 hover:-translate-y-1 flex flex-col cursor-default">
-                        <div class="w-full relative overflow-hidden bg-zinc-950">
+                    <div class="glass-card group rounded-3xl overflow-hidden hover:border-gray-400/60 hover:shadow-2xl hover:shadow-gray-500/20 transition-all duration-500 hover:-translate-y-2 flex flex-col cursor-default">
+                        <div class="w-full relative overflow-hidden bg-black/30">
                             <img src="image/Remote Epson.png" alt="Render 3D Modeling Remote Epson" draggable="false" class="w-full h-auto block transition-transform duration-700 group-hover:scale-105 select-none pointer-events-none">
                         </div>
-                        <div class="p-6 md:p-8 relative z-20 flex-grow flex flex-col border-t border-white/5">
+                        <div class="p-6 md:p-8 relative z-20 flex-grow flex flex-col border-t border-white/10">
                             <div class="flex flex-wrap gap-2 mb-4">
-                                <span class="px-3 py-1 text-xs font-bold bg-orange-500/20 text-orange-400 rounded-full shadow-sm">3D Blender</span>
-                                <span class="px-3 py-1 text-xs font-bold bg-gray-500/20 text-gray-400 rounded-full shadow-sm">3D Modeling</span>
+                                <span class="px-3 py-1 text-xs font-bold bg-orange-500/20 text-orange-300 rounded-full shadow-sm">3D Blender</span>
+                                <span class="px-3 py-1 text-xs font-bold bg-gray-500/20 text-gray-300 rounded-full shadow-sm">3D Modeling</span>
                             </div>
-                            <h3 class="text-xl font-bold mb-3 group-hover:text-gray-400 transition-colors">Eksplorasi 3D: Remote Epson</h3>
-                            <p class="text-zinc-400 text-sm leading-relaxed">Pembuatan model objek 3D untuk produk elektronik dengan fokus pada detail bentuk geometri tombol dan material plastik.</p>
+                            <h3 class="text-xl font-bold mb-3 text-white group-hover:text-gray-300 transition-colors">Eksplorasi 3D: Remote Epson</h3>
+                            <p class="text-white/60 text-sm leading-relaxed">Pembuatan model objek 3D untuk produk elektronik dengan fokus pada detail bentuk geometri tombol dan material plastik.</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="break-inside-avoid mb-8 w-full inline-block">
-                    <div class="group bg-zinc-950/80 rounded-3xl overflow-hidden border border-white/10 hover:border-orange-500/50 hover:shadow-2xl hover:shadow-orange-500/20 transition-all duration-500 hover:-translate-y-1 flex flex-col cursor-default">
-                        <div class="w-full relative overflow-hidden bg-zinc-950">
+                    <div class="glass-card group rounded-3xl overflow-hidden hover:border-orange-400/60 hover:shadow-2xl hover:shadow-orange-500/20 transition-all duration-500 hover:-translate-y-2 flex flex-col cursor-default">
+                        <div class="w-full relative overflow-hidden bg-black/30">
                             <img src="image/sepeda.png" alt="Render 3D Modeling Sepeda" draggable="false" class="w-full h-auto block transition-transform duration-700 group-hover:scale-105 select-none pointer-events-none">
                         </div>
-                        <div class="p-6 md:p-8 relative z-20 flex-grow flex flex-col border-t border-white/5">
+                        <div class="p-6 md:p-8 relative z-20 flex-grow flex flex-col border-t border-white/10">
                             <div class="flex flex-wrap gap-2 mb-4">
-                                <span class="px-3 py-1 text-xs font-bold bg-orange-500/20 text-orange-400 rounded-full shadow-sm">3D Blender</span>
-                                <span class="px-3 py-1 text-xs font-bold bg-orange-500/20 text-orange-400 rounded-full shadow-sm">3D Modeling</span>
+                                <span class="px-3 py-1 text-xs font-bold bg-orange-500/20 text-orange-300 rounded-full shadow-sm">3D Blender</span>
+                                <span class="px-3 py-1 text-xs font-bold bg-orange-500/20 text-orange-300 rounded-full shadow-sm">3D Modeling</span>
                             </div>
-                            <h3 class="text-xl font-bold mb-3 group-hover:text-orange-400 transition-colors">Eksplorasi 3D: Sepeda</h3>
-                            <p class="text-zinc-400 text-sm leading-relaxed">Pemodelan 3D hard-surface berupa sepeda lengkap dengan environment aspal jalan raya. Dibuat dan di-render menggunakan Blender.</p>
+                            <h3 class="text-xl font-bold mb-3 text-white group-hover:text-orange-300 transition-colors">Eksplorasi 3D: Sepeda</h3>
+                            <p class="text-white/60 text-sm leading-relaxed">Pemodelan 3D hard-surface berupa sepeda lengkap dengan environment aspal jalan raya. Dibuat dan di-render menggunakan Blender.</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="break-inside-avoid mb-8 w-full inline-block">
-                    <div class="group bg-zinc-950/80 rounded-3xl overflow-hidden border border-white/10 hover:border-blue-500/50 hover:shadow-2xl hover:shadow-blue-500/20 transition-all duration-500 hover:-translate-y-1 flex flex-col cursor-default">
-                        <div class="w-full relative overflow-hidden bg-zinc-950">
+                    <div class="glass-card group rounded-3xl overflow-hidden hover:border-blue-400/60 hover:shadow-2xl hover:shadow-blue-500/20 transition-all duration-500 hover:-translate-y-2 flex flex-col cursor-default">
+                        <div class="w-full relative overflow-hidden bg-black/30">
                             <img src="image/UP YOUR MOOD!.jpg" alt="Desain Promosi Delicyo Up Your Mood" draggable="false" class="w-full h-auto block transition-transform duration-700 group-hover:scale-105 select-none pointer-events-none">
                         </div>
-                        <div class="p-6 md:p-8 relative z-20 flex-grow flex flex-col border-t border-white/5">
+                        <div class="p-6 md:p-8 relative z-20 flex-grow flex flex-col border-t border-white/10">
                             <div class="flex flex-wrap gap-2 mb-4">
-                                <span class="px-3 py-1 text-xs font-bold bg-blue-500/20 text-blue-400 rounded-full shadow-sm">Adobe Photoshop</span>
-                                <span class="px-3 py-1 text-xs font-bold bg-yellow-500/20 text-yellow-400 rounded-full shadow-sm">Media Sosial</span>
+                                <span class="px-3 py-1 text-xs font-bold bg-sky-500/20 text-sky-300 rounded-full shadow-sm">Adobe Photoshop</span>
+                                <span class="px-3 py-1 text-xs font-bold bg-yellow-500/20 text-yellow-300 rounded-full shadow-sm">Media Sosial</span>
                             </div>
-                            <h3 class="text-xl font-bold mb-3 group-hover:text-blue-400 transition-colors">Promosi Digital: Delicyo</h3>
-                            <p class="text-zinc-400 text-sm leading-relaxed">Desain visual poster promosi produk makanan ringan Delicyo French Fries dengan komposisi layout dan elemen grafis bertema kreatif.</p>
+                            <h3 class="text-xl font-bold mb-3 text-white group-hover:text-sky-300 transition-colors">Promosi Digital: Delicyo</h3>
+                            <p class="text-white/60 text-sm leading-relaxed">Desain visual poster promosi produk makanan ringan Delicyo French Fries dengan komposisi layout dan elemen grafis bertema kreatif.</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="break-inside-avoid mb-8 w-full inline-block">
-                    <div class="group bg-zinc-950/80 rounded-3xl overflow-hidden border border-white/10 hover:border-emerald-500/50 hover:shadow-2xl hover:shadow-emerald-500/20 transition-all duration-500 hover:-translate-y-1 flex flex-col cursor-default">
-                        <div class="w-full relative overflow-hidden bg-zinc-950">
+                    <div class="glass-card group rounded-3xl overflow-hidden hover:border-emerald-400/60 hover:shadow-2xl hover:shadow-emerald-500/20 transition-all duration-500 hover:-translate-y-2 flex flex-col cursor-default">
+                        <div class="w-full relative overflow-hidden bg-black/30">
+                            <!-- Video Diproteksi -->
                             <video src="image/Eat Clean. Live Well..mp4" autoplay loop muted playsinline draggable="false" class="w-full h-auto block transition-transform duration-700 group-hover:scale-105 select-none pointer-events-none"></video>
                         </div>
-                        <div class="p-6 md:p-8 relative z-20 flex-grow flex flex-col border-t border-white/5">
+                        <div class="p-6 md:p-8 relative z-20 flex-grow flex flex-col border-t border-white/10">
                             <div class="flex flex-wrap gap-2 mb-4">
-                                <span class="px-3 py-1 text-xs font-bold bg-fuchsia-500/20 text-fuchsia-400 rounded-full shadow-sm">After Effects</span>
-                                <span class="px-3 py-1 text-xs font-bold bg-emerald-500/20 text-emerald-400 rounded-full shadow-sm">Video Editing</span>
+                                <span class="px-3 py-1 text-xs font-bold bg-fuchsia-500/20 text-fuchsia-300 rounded-full shadow-sm">After Effects</span>
+                                <span class="px-3 py-1 text-xs font-bold bg-emerald-500/20 text-emerald-300 rounded-full shadow-sm">Video Editing</span>
                             </div>
-                            <h3 class="text-xl font-bold mb-3 group-hover:text-emerald-400 transition-colors">Motion Graphics: Coyo Dessert</h3>
-                            <p class="text-zinc-400 text-sm leading-relaxed">Pembuatan motion graphics dan penyuntingan video promosi vertikal untuk produk Coyo Coconut Dessert dengan pesan "Eat Clean. Live Well.".</p>
+                            <h3 class="text-xl font-bold mb-3 text-white group-hover:text-emerald-300 transition-colors">Motion Graphics: Coyo Dessert</h3>
+                            <p class="text-white/60 text-sm leading-relaxed">Pembuatan motion graphics dan penyuntingan video promosi vertikal untuk produk Coyo Coconut Dessert dengan pesan "Eat Clean. Live Well.".</p>
                         </div>
                     </div>
                 </div>
@@ -413,35 +461,34 @@
         </div>
     </section>
 
-    <section id="sertifikat" class="py-24 relative overflow-hidden">
+    <section id="sertifikat" class="py-24 relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-5xl font-black mb-4">Sertifikat & <span class="text-zinc-400">Penghargaan</span></h2>
-                <p class="text-zinc-300 max-w-2xl mx-auto text-lg">Pengakuan resmi atas dedikasi dan keahlian profesional saya.</p>
+                <h2 class="text-3xl md:text-5xl font-black mb-4 text-white">Sertifikat & <span class="text-white/60">Penghargaan</span></h2>
+                <p class="text-white/70 max-w-2xl mx-auto text-lg">Pengakuan resmi atas dedikasi dan keahlian profesional saya.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 max-w-5xl mx-auto gap-8">
                 
-                <div class="group bg-zinc-950/80 backdrop-blur-sm rounded-3xl border border-white/10 overflow-hidden hover:border-yellow-500/50 transition-all flex flex-col shadow-xl hover:-translate-y-1 duration-500">
-                    <div class="h-64 bg-zinc-950 relative flex items-center justify-center overflow-hidden">
-                        <img src="image/SERTIFIKAT PKL NACO.jpg" alt="Sertifikat PKL NACO" draggable="false" class="w-full h-full object-contain p-6 opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500 select-none pointer-events-none">
-                        <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-transparent to-transparent pointer-events-none"></div>
+                <div class="glass-card group rounded-3xl overflow-hidden hover:border-yellow-400/60 transition-all flex flex-col hover:shadow-2xl hover:shadow-yellow-500/20 hover:-translate-y-2 duration-500">
+                    <div class="h-64 bg-black/40 relative flex items-center justify-center overflow-hidden">
+                        <img src="image/SERTIFIKAT PKL NACO.jpg" alt="Sertifikat PKL NACO" draggable="false" class="w-full h-full object-contain p-6 opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500 select-none pointer-events-none">
                     </div>
-                    <div class="p-8 flex-grow flex flex-col border-t border-white/5">
+                    <div class="p-8 flex-grow flex flex-col border-t border-white/10">
                         <div class="mb-4">
                             <div class="flex items-center gap-2 mb-3">
-                                <span class="text-[10px] bg-yellow-500/10 text-yellow-400 px-3 py-1 rounded-full font-bold uppercase tracking-wider">Lulus PKL 6 Bulan</span>
+                                <span class="text-[10px] bg-yellow-500/20 text-yellow-300 px-3 py-1 rounded-full font-bold uppercase tracking-wider">Lulus PKL 6 Bulan</span>
                             </div>
                             <h4 class="font-bold text-white text-xl leading-tight">Praktek Kerja Lapangan (PKL)</h4>
-                            <p class="text-sm text-yellow-400 font-semibold mt-1">PT Rumah Karya Kreasindo (NACO)</p>
+                            <p class="text-sm text-yellow-300 font-semibold mt-1">PT Rumah Karya Kreasindo (NACO)</p>
                         </div>
-                        <ul class="text-zinc-400 text-sm space-y-2 mb-8">
-                            <li class="flex items-center gap-3"><i data-lucide="calendar" class="w-4 h-4 text-yellow-500"></i> Desember 2025</li>
-                            <li class="flex items-center gap-3"><i data-lucide="award" class="w-4 h-4 text-yellow-500"></i> Yudhistira Bima Arjuna (Director)</li>
-                            <li class="flex items-center gap-3"><i data-lucide="map-pin" class="w-4 h-4 text-yellow-500"></i> Jakarta, Indonesia</li>
+                        <ul class="text-white/70 text-sm space-y-2 mb-8">
+                            <li class="flex items-center gap-3"><i data-lucide="calendar" class="w-4 h-4 text-yellow-400"></i> Desember 2025</li>
+                            <li class="flex items-center gap-3"><i data-lucide="award" class="w-4 h-4 text-yellow-400"></i> Yudhistira Bima Arjuna (Director)</li>
+                            <li class="flex items-center gap-3"><i data-lucide="map-pin" class="w-4 h-4 text-yellow-400"></i> Jakarta, Indonesia</li>
                         </ul>
                         <div class="mt-auto">
-                            <a href="image/PT. RUMAH KARYA KREASINDO (NACO)_RAIHAN ALZAHRAN_12309976_SERTIFIKAT PKL.pdf" target="_blank" class="w-full py-3 bg-white/5 border border-white/10 rounded-xl text-xs font-bold uppercase tracking-widest text-zinc-300 hover:bg-white/10 hover:text-white transition-all flex items-center justify-center gap-2">
+                            <a href="image/PT. RUMAH KARYA KREASINDO (NACO)_RAIHAN ALZAHRAN_12309976_SERTIFIKAT PKL.pdf" target="_blank" class="w-full py-3 glass-card rounded-xl text-xs font-bold uppercase tracking-widest text-white/80 hover:bg-white/10 hover:text-white transition-all flex items-center justify-center gap-2">
                                 <i data-lucide="file-text" class="w-4 h-4"></i>
                                 Lihat Dokumen
                             </a>
@@ -449,26 +496,25 @@
                     </div>
                 </div>
 
-                <div class="group bg-zinc-950/80 backdrop-blur-sm rounded-3xl border border-white/10 overflow-hidden hover:border-orange-500/50 transition-all flex flex-col shadow-xl hover:-translate-y-1 duration-500">
-                    <div class="h-64 bg-zinc-950 relative flex items-center justify-center overflow-hidden">
-                        <img src="image/Wadhwani Foundation Certificate.jpg" alt="Sertifikat Wadhwani Foundation" draggable="false" class="w-full h-full object-contain p-6 opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500 select-none pointer-events-none">
-                        <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-transparent to-transparent pointer-events-none"></div>
+                <div class="glass-card group rounded-3xl overflow-hidden hover:border-orange-400/60 transition-all flex flex-col hover:shadow-2xl hover:shadow-orange-500/20 hover:-translate-y-2 duration-500">
+                    <div class="h-64 bg-black/40 relative flex items-center justify-center overflow-hidden">
+                        <img src="image/Wadhwani Foundation Certificate.jpg" alt="Sertifikat Wadhwani Foundation" draggable="false" class="w-full h-full object-contain p-6 opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500 select-none pointer-events-none">
                     </div>
-                    <div class="p-8 flex-grow flex flex-col border-t border-white/5">
+                    <div class="p-8 flex-grow flex flex-col border-t border-white/10">
                         <div class="mb-4">
                             <div class="flex items-center gap-2 mb-3">
-                                <span class="text-[10px] bg-orange-500/10 text-orange-400 px-3 py-1 rounded-full font-bold uppercase tracking-wider">79 Jam Pelatihan</span>
+                                <span class="text-[10px] bg-orange-500/20 text-orange-300 px-3 py-1 rounded-full font-bold uppercase tracking-wider">79 Jam Pelatihan</span>
                             </div>
                             <h4 class="font-bold text-white text-xl leading-tight">JobReady: Employability Skills</h4>
-                            <p class="text-sm text-orange-400 font-semibold mt-1">Wadhwani Foundation</p>
+                            <p class="text-sm text-orange-300 font-semibold mt-1">Wadhwani Foundation</p>
                         </div>
-                        <ul class="text-zinc-400 text-sm space-y-2 mb-8">
-                            <li class="flex items-center gap-3"><i data-lucide="calendar" class="w-4 h-4 text-orange-500"></i> 30 Januari 2026</li>
-                            <li class="flex items-center gap-3"><i data-lucide="user" class="w-4 h-4 text-orange-500"></i> Ajay Kela (CEO)</li>
-                            <li class="flex items-center gap-3"><i data-lucide="star" class="w-4 h-4 text-orange-500"></i> Tingkat Dasar (Basic Level)</li>
+                        <ul class="text-white/70 text-sm space-y-2 mb-8">
+                            <li class="flex items-center gap-3"><i data-lucide="calendar" class="w-4 h-4 text-orange-400"></i> 30 Januari 2026</li>
+                            <li class="flex items-center gap-3"><i data-lucide="user" class="w-4 h-4 text-orange-400"></i> Ajay Kela (CEO)</li>
+                            <li class="flex items-center gap-3"><i data-lucide="star" class="w-4 h-4 text-orange-400"></i> Tingkat Dasar (Basic Level)</li>
                         </ul>
                         <div class="mt-auto">
-                            <a href="image/Wadhwani Foundation Certificate.pdf" target="_blank" class="w-full py-3 bg-white/5 border border-white/10 rounded-xl text-xs font-bold uppercase tracking-widest text-zinc-300 hover:bg-white/10 hover:text-white transition-all flex items-center justify-center gap-2">
+                            <a href="image/Wadhwani Foundation Certificate.pdf" target="_blank" class="w-full py-3 glass-card rounded-xl text-xs font-bold uppercase tracking-widest text-white/80 hover:bg-white/10 hover:text-white transition-all flex items-center justify-center gap-2">
                                 <i data-lucide="file-text" class="w-4 h-4"></i>
                                 Lihat Dokumen
                             </a>
@@ -476,26 +522,25 @@
                     </div>
                 </div>
 
-                <div class="group bg-zinc-950/80 backdrop-blur-sm rounded-3xl border border-white/10 overflow-hidden hover:border-kreatif-500/50 transition-all flex flex-col shadow-xl hover:-translate-y-1 duration-500">
-                    <div class="h-64 bg-zinc-950 relative flex items-center justify-center overflow-hidden">
-                        <img src="image/Certificate_Fantastic 3D illustration with Blender_Raihan Alzahran.jpg" alt="Sertifikat Domestika Blender" draggable="false" class="w-full h-full object-contain p-6 opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500 select-none pointer-events-none">
-                        <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-transparent to-transparent pointer-events-none"></div>
+                <div class="glass-card group rounded-3xl overflow-hidden hover:border-kreatif-400/60 transition-all flex flex-col hover:shadow-2xl hover:shadow-kreatif-500/20 hover:-translate-y-2 duration-500">
+                    <div class="h-64 bg-black/40 relative flex items-center justify-center overflow-hidden">
+                        <img src="image/Certificate_Fantastic 3D illustration with Blender_Raihan Alzahran.jpg" alt="Sertifikat Domestika Blender" draggable="false" class="w-full h-full object-contain p-6 opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500 select-none pointer-events-none">
                     </div>
-                    <div class="p-8 flex-grow flex flex-col border-t border-white/5">
+                    <div class="p-8 flex-grow flex flex-col border-t border-white/10">
                         <div class="mb-4">
                             <div class="flex items-center gap-2 mb-3">
-                                <span class="text-[10px] bg-kreatif-500/10 text-kreatif-400 px-3 py-1 rounded-full font-bold uppercase tracking-wider">Online Course</span>
+                                <span class="text-[10px] bg-kreatif-500/20 text-kreatif-300 px-3 py-1 rounded-full font-bold uppercase tracking-wider">Online Course</span>
                             </div>
                             <h4 class="font-bold text-white text-xl leading-tight">Fantastic 3D illustration with Blender</h4>
-                            <p class="text-sm text-kreatif-400 font-semibold mt-1">Domestika</p>
+                            <p class="text-sm text-kreatif-300 font-semibold mt-1">Domestika</p>
                         </div>
-                        <ul class="text-zinc-400 text-sm space-y-2 mb-8">
-                            <li class="flex items-center gap-3"><i data-lucide="calendar" class="w-4 h-4 text-kreatif-500"></i> 17 Maret 2026</li>
-                            <li class="flex items-center gap-3"><i data-lucide="user" class="w-4 h-4 text-kreatif-500"></i> Matías Vivanco Brellenthin</li>
-                            <li class="flex items-center gap-3"><i data-lucide="award" class="w-4 h-4 text-kreatif-500"></i> Certificate of Completion</li>
+                        <ul class="text-white/70 text-sm space-y-2 mb-8">
+                            <li class="flex items-center gap-3"><i data-lucide="calendar" class="w-4 h-4 text-kreatif-400"></i> 17 Maret 2026</li>
+                            <li class="flex items-center gap-3"><i data-lucide="user" class="w-4 h-4 text-kreatif-400"></i> Matías Vivanco Brellenthin</li>
+                            <li class="flex items-center gap-3"><i data-lucide="award" class="w-4 h-4 text-kreatif-400"></i> Certificate of Completion</li>
                         </ul>
                         <div class="mt-auto">
-                            <a href="image/Certificate_Fantastic 3D illustration with Blender_Raihan Alzahran.pdf" target="_blank" class="w-full py-3 bg-white/5 border border-white/10 rounded-xl text-xs font-bold uppercase tracking-widest text-zinc-300 hover:bg-white/10 hover:text-white transition-all flex items-center justify-center gap-2">
+                            <a href="image/Certificate_Fantastic 3D illustration with Blender_Raihan Alzahran.pdf" target="_blank" class="w-full py-3 glass-card rounded-xl text-xs font-bold uppercase tracking-widest text-white/80 hover:bg-white/10 hover:text-white transition-all flex items-center justify-center gap-2">
                                 <i data-lucide="file-text" class="w-4 h-4"></i>
                                 Lihat Dokumen
                             </a>
@@ -503,26 +548,25 @@
                     </div>
                 </div>
 
-                <div class="group bg-zinc-950/80 backdrop-blur-sm rounded-3xl border border-white/10 overflow-hidden hover:border-indigo-500/50 transition-all flex flex-col shadow-xl hover:-translate-y-1 duration-500">
-                    <div class="h-64 bg-zinc-950 relative flex items-center justify-center overflow-hidden">
-                        <img src="image/Certificate_Fundamentals of Animation in After Effects_Raihan Alzahran.jpg" alt="Sertifikat Domestika After Effects" draggable="false" class="w-full h-full object-contain p-6 opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500 select-none pointer-events-none">
-                        <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-transparent to-transparent pointer-events-none"></div>
+                <div class="glass-card group rounded-3xl overflow-hidden hover:border-indigo-400/60 transition-all flex flex-col hover:shadow-2xl hover:shadow-indigo-500/20 hover:-translate-y-2 duration-500">
+                    <div class="h-64 bg-black/40 relative flex items-center justify-center overflow-hidden">
+                        <img src="image/Certificate_Fundamentals of Animation in After Effects_Raihan Alzahran.jpg" alt="Sertifikat Domestika After Effects" draggable="false" class="w-full h-full object-contain p-6 opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500 select-none pointer-events-none">
                     </div>
-                    <div class="p-8 flex-grow flex flex-col border-t border-white/5">
+                    <div class="p-8 flex-grow flex flex-col border-t border-white/10">
                         <div class="mb-4">
                             <div class="flex items-center gap-2 mb-3">
-                                <span class="text-[10px] bg-indigo-500/10 text-indigo-400 px-3 py-1 rounded-full font-bold uppercase tracking-wider">Online Course</span>
+                                <span class="text-[10px] bg-indigo-500/20 text-indigo-300 px-3 py-1 rounded-full font-bold uppercase tracking-wider">Online Course</span>
                             </div>
                             <h4 class="font-bold text-white text-xl leading-tight">Fundamentals of Animation in After Effects</h4>
-                            <p class="text-sm text-indigo-400 font-semibold mt-1">Domestika</p>
+                            <p class="text-sm text-indigo-300 font-semibold mt-1">Domestika</p>
                         </div>
-                        <ul class="text-zinc-400 text-sm space-y-2 mb-8">
-                            <li class="flex items-center gap-3"><i data-lucide="calendar" class="w-4 h-4 text-indigo-500"></i> 17 Maret 2026</li>
-                            <li class="flex items-center gap-3"><i data-lucide="user" class="w-4 h-4 text-indigo-500"></i> Michael Tierney</li>
-                            <li class="flex items-center gap-3"><i data-lucide="award" class="w-4 h-4 text-indigo-500"></i> Certificate of Completion</li>
+                        <ul class="text-white/70 text-sm space-y-2 mb-8">
+                            <li class="flex items-center gap-3"><i data-lucide="calendar" class="w-4 h-4 text-indigo-400"></i> 17 Maret 2026</li>
+                            <li class="flex items-center gap-3"><i data-lucide="user" class="w-4 h-4 text-indigo-400"></i> Michael Tierney</li>
+                            <li class="flex items-center gap-3"><i data-lucide="award" class="w-4 h-4 text-indigo-400"></i> Certificate of Completion</li>
                         </ul>
                         <div class="mt-auto">
-                            <a href="image/Certificate_Fundamentals of Animation in After Effects_Raihan Alzahran.pdf" target="_blank" class="w-full py-3 bg-white/5 border border-white/10 rounded-xl text-xs font-bold uppercase tracking-widest text-zinc-300 hover:bg-white/10 hover:text-white transition-all flex items-center justify-center gap-2">
+                            <a href="image/Certificate_Fundamentals of Animation in After Effects_Raihan Alzahran.pdf" target="_blank" class="w-full py-3 glass-card rounded-xl text-xs font-bold uppercase tracking-widest text-white/80 hover:bg-white/10 hover:text-white transition-all flex items-center justify-center gap-2">
                                 <i data-lucide="file-text" class="w-4 h-4"></i>
                                 Lihat Dokumen
                             </a>
@@ -534,42 +578,40 @@
         </div>
     </section>
 
-    <section id="kontak" class="py-24 relative overflow-hidden border-t border-white/10 bg-white/5 backdrop-blur-sm">
-        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[400px] bg-kreatif-600/10 rounded-full blur-[120px] pointer-events-none"></div>
-
+    <section id="kontak" class="py-24 relative">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-            <h2 class="text-4xl md:text-5xl font-black mb-8">Hubungi <span class="teks-gradasi">Saya</span></h2>
+            <h2 class="text-4xl md:text-5xl font-black mb-8 text-white">Hubungi <span class="teks-gradasi">Saya</span></h2>
             
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-12">
-                <a href="mailto:raihanalzahran02@gmail.com" class="p-8 bg-zinc-950/80 rounded-3xl border border-white/10 hover:border-white/50 transition-all hover:-translate-y-1 hover:shadow-2xl duration-500">
-                    <i data-lucide="mail" class="w-8 h-8 mx-auto mb-4 text-white"></i>
-                    <p class="text-xs text-zinc-400 uppercase font-bold tracking-widest mb-1">Email</p>
-                    <p class="text-sm font-medium truncate text-zinc-200">raihanalzahran02@gmail.com</p>
+                <a href="mailto:raihanalzahran02@gmail.com" class="p-8 glass-card rounded-3xl hover:border-sky-400/50 transition-all hover:-translate-y-2 hover:shadow-2xl hover:shadow-sky-500/20 duration-500 group">
+                    <i data-lucide="mail" class="w-8 h-8 mx-auto mb-4 text-sky-300 group-hover:scale-110 transition-transform"></i>
+                    <p class="text-xs text-white/60 uppercase font-bold tracking-widest mb-1">Email</p>
+                    <p class="text-sm font-medium truncate text-white/90">raihanalzahran02@gmail.com</p>
                 </a>
-                <a href="http://wa.me/+628816892530" target="_blank" class="p-8 bg-zinc-950/80 rounded-3xl border border-white/10 hover:border-emerald-500/50 transition-all hover:-translate-y-1 hover:shadow-2xl duration-500">
-                    <i data-lucide="message-circle" class="w-8 h-8 mx-auto mb-4 text-emerald-500"></i>
-                    <p class="text-xs text-zinc-400 uppercase font-bold tracking-widest mb-1">WhatsApp</p>
-                    <p class="text-sm font-medium text-zinc-200">+62 881-6892-530</p>
+                <a href="http://wa.me/+628816892530" target="_blank" class="p-8 glass-card rounded-3xl hover:border-emerald-400/50 transition-all hover:-translate-y-2 hover:shadow-2xl hover:shadow-emerald-500/20 duration-500 group">
+                    <i data-lucide="message-circle" class="w-8 h-8 mx-auto mb-4 text-emerald-300 group-hover:scale-110 transition-transform"></i>
+                    <p class="text-xs text-white/60 uppercase font-bold tracking-widest mb-1">WhatsApp</p>
+                    <p class="text-sm font-medium text-white/90">+62 881-6892-530</p>
                 </a>
-                <a href="https://www.instagram.com/rey.hanzz31/" target="_blank" class="p-8 bg-zinc-950/80 rounded-3xl border border-white/10 hover:border-pink-500/50 transition-all hover:-translate-y-1 hover:shadow-2xl duration-500">
-                    <svg class="w-8 h-8 mx-auto mb-4 text-pink-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <a href="https://www.instagram.com/rey.hanzz31/" target="_blank" class="p-8 glass-card rounded-3xl hover:border-pink-400/50 transition-all hover:-translate-y-2 hover:shadow-2xl hover:shadow-pink-500/20 duration-500 group">
+                    <svg class="w-8 h-8 mx-auto mb-4 text-pink-300 group-hover:scale-110 transition-transform" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
                         <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
                         <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
                     </svg>
-                    <p class="text-xs text-zinc-400 uppercase font-bold tracking-widest mb-1">Instagram</p>
-                    <p class="text-sm font-medium text-zinc-200">@rey.hanzz31</p>
+                    <p class="text-xs text-white/60 uppercase font-bold tracking-widest mb-1">Instagram</p>
+                    <p class="text-sm font-medium text-white/90">@rey.hanzz31</p>
                 </a>
             </div>
 
-            <p class="text-zinc-400 italic">"Selalu siap untuk diskusi project dan kolaborasi kreatif."</p>
+            <p class="text-white/60 italic">"Selalu siap untuk diskusi project dan kolaborasi kreatif."</p>
         </div>
     </section>
 
-    <footer class="py-12 bg-[#0f0c29] border-t border-white/10 text-center">
+    <footer class="py-12 bg-black/30 backdrop-blur-lg border-t border-white/10 text-center relative z-10">
         <div class="max-w-7xl mx-auto px-4">
-            <p class="text-zinc-500 text-sm">
-                &copy; 2026 <span class="text-zinc-300 font-bold">Raihan Alzahran</span>. Dibuat dengan penuh dedikasi.
+            <p class="text-white/60 text-sm">
+                &copy; 2026 <span class="text-white/90 font-bold">Raihan Alzahran</span>. Dibuat dengan penuh dedikasi.
             </p>
         </div>
     </footer>
@@ -582,15 +624,15 @@
         window.addEventListener('scroll', () => {
             const nav = document.querySelector('nav');
             if (window.scrollY > 50) {
-                nav.classList.add('bg-[#0f0c29]/90', 'shadow-2xl');
+                nav.classList.add('nav-scrolled');
                 nav.classList.remove('nav-kaca');
             } else {
-                nav.classList.remove('bg-[#0f0c29]/90', 'shadow-2xl');
+                nav.classList.remove('nav-scrolled');
                 nav.classList.add('nav-kaca');
             }
         });
 
-        // Mobile Menu Logic (Diperbarui)
+        // Mobile Menu Logic
         const menuBtn = document.getElementById('mobile-menu-btn');
         const navMenu = document.getElementById('nav-menu');
 
@@ -602,7 +644,7 @@
             navMenu.classList.toggle('top-20');
             navMenu.classList.toggle('left-0');
             navMenu.classList.toggle('w-full');
-            navMenu.classList.toggle('bg-[#0f0c29]');
+            navMenu.classList.toggle('glass-card'); 
             navMenu.classList.toggle('p-6');
             navMenu.classList.toggle('border-b');
             navMenu.classList.toggle('border-white/10');
@@ -613,7 +655,7 @@
             link.addEventListener('click', () => {
                 if (window.innerWidth < 768) {
                     navMenu.classList.add('hidden');
-                    navMenu.classList.remove('flex', 'flex-col', 'absolute', 'top-20', 'left-0', 'w-full', 'bg-[#0f0c29]', 'p-6', 'border-b', 'border-white/10');
+                    navMenu.classList.remove('flex', 'flex-col', 'absolute', 'top-20', 'left-0', 'w-full', 'glass-card', 'p-6', 'border-b', 'border-white/10');
                 }
             });
         });
