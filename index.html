@@ -83,7 +83,8 @@
                 <div class="flex-shrink-0">
                     <a href="#beranda" class="text-2xl font-extrabold tracking-tighter">Raihan<span class="text-kreatif-500">.</span></a>
                 </div>
-                <div class="hidden md:flex space-x-8">
+                <!-- Menambahkan id="nav-menu" disini -->
+                <div id="nav-menu" class="hidden md:flex space-x-8">
                     <a href="#beranda" class="text-zinc-400 hover:text-white transition-colors text-sm font-medium">Beranda</a>
                     <a href="#profil" class="text-zinc-400 hover:text-white transition-colors text-sm font-medium">Tentang</a>
                     <a href="#keahlian" class="text-zinc-400 hover:text-white transition-colors text-sm font-medium">Keahlian</a>
@@ -365,7 +366,7 @@
                 <div class="break-inside-avoid mb-8 w-full inline-block">
                     <div class="group bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800 hover:border-blue-500/50 hover:shadow-2xl hover:shadow-blue-500/10 transition-all duration-500 hover:-translate-y-1 flex flex-col cursor-default">
                         <div class="w-full relative overflow-hidden bg-zinc-950">
-                            <img src="image/UP YOUR MOOD!.png" alt="Desain Promosi Delicyo Up Your Mood" draggable="false" class="w-full h-auto block transition-transform duration-700 group-hover:scale-105 select-none pointer-events-none">
+                            <img src="image/UP YOUR MOOD!.jpg" alt="Desain Promosi Delicyo Up Your Mood" draggable="false" class="w-full h-auto block transition-transform duration-700 group-hover:scale-105 select-none pointer-events-none">
                         </div>
                         <div class="p-6 md:p-8 relative z-20 flex-grow bg-zinc-900 flex flex-col border-t border-zinc-800/50">
                             <div class="flex flex-wrap gap-2 mb-4">
@@ -426,7 +427,7 @@
                             <li class="flex items-center gap-3"><i data-lucide="map-pin" class="w-4 h-4 text-yellow-500"></i> Jakarta, Indonesia</li>
                         </ul>
                         <div class="mt-auto">
-                            <a href="image/SERTIFIKAT PKL NACO.jpg" target="_blank" class="w-full py-3 bg-zinc-900 border border-zinc-800 rounded-xl text-xs font-bold uppercase tracking-widest text-zinc-400 hover:bg-zinc-800 hover:text-white transition-all flex items-center justify-center gap-2">
+                            <a href="image/PT. RUMAH KARYA KREASINDO (NACO)_RAIHAN ALZAHRAN_12309976_SERTIFIKAT PKL.pdf" target="_blank" class="w-full py-3 bg-zinc-900 border border-zinc-800 rounded-xl text-xs font-bold uppercase tracking-widest text-zinc-400 hover:bg-zinc-800 hover:text-white transition-all flex items-center justify-center gap-2">
                                 <i data-lucide="file-text" class="w-4 h-4"></i>
                                 Lihat Dokumen
                             </a>
@@ -453,7 +454,7 @@
                             <li class="flex items-center gap-3"><i data-lucide="star" class="w-4 h-4 text-orange-500"></i> Tingkat Dasar (Basic Level)</li>
                         </ul>
                         <div class="mt-auto">
-                            <a href="image/Wadhwani Foundation Certificate.jpg" target="_blank" class="w-full py-3 bg-zinc-900 border border-zinc-800 rounded-xl text-xs font-bold uppercase tracking-widest text-zinc-400 hover:bg-zinc-800 hover:text-white transition-all flex items-center justify-center gap-2">
+                            <a href="image/Wadhwani Foundation Certificate.pdf" target="_blank" class="w-full py-3 bg-zinc-900 border border-zinc-800 rounded-xl text-xs font-bold uppercase tracking-widest text-zinc-400 hover:bg-zinc-800 hover:text-white transition-all flex items-center justify-center gap-2">
                                 <i data-lucide="file-text" class="w-4 h-4"></i>
                                 Lihat Dokumen
                             </a>
@@ -480,7 +481,7 @@
                             <li class="flex items-center gap-3"><i data-lucide="award" class="w-4 h-4 text-kreatif-500"></i> Certificate of Completion</li>
                         </ul>
                         <div class="mt-auto">
-                            <a href="image/Certificate_Fantastic 3D illustration with Blender_Raihan Alzahran.jpg" target="_blank" class="w-full py-3 bg-zinc-900 border border-zinc-800 rounded-xl text-xs font-bold uppercase tracking-widest text-zinc-400 hover:bg-zinc-800 hover:text-white transition-all flex items-center justify-center gap-2">
+                            <a href="image/Certificate_Fantastic 3D illustration with Blender_Raihan Alzahran.pdf" target="_blank" class="w-full py-3 bg-zinc-900 border border-zinc-800 rounded-xl text-xs font-bold uppercase tracking-widest text-zinc-400 hover:bg-zinc-800 hover:text-white transition-all flex items-center justify-center gap-2">
                                 <i data-lucide="file-text" class="w-4 h-4"></i>
                                 Lihat Dokumen
                             </a>
@@ -507,7 +508,7 @@
                             <li class="flex items-center gap-3"><i data-lucide="award" class="w-4 h-4 text-indigo-500"></i> Certificate of Completion</li>
                         </ul>
                         <div class="mt-auto">
-                            <a href="image/Certificate_Fundamentals of Animation in After Effects_Raihan Alzahran.jpg" target="_blank" class="w-full py-3 bg-zinc-900 border border-zinc-800 rounded-xl text-xs font-bold uppercase tracking-widest text-zinc-400 hover:bg-zinc-800 hover:text-white transition-all flex items-center justify-center gap-2">
+                            <a href="image/Certificate_Fundamentals of Animation in After Effects_Raihan Alzahran.pdf" target="_blank" class="w-full py-3 bg-zinc-900 border border-zinc-800 rounded-xl text-xs font-bold uppercase tracking-widest text-zinc-400 hover:bg-zinc-800 hover:text-white transition-all flex items-center justify-center gap-2">
                                 <i data-lucide="file-text" class="w-4 h-4"></i>
                                 Lihat Dokumen
                             </a>
@@ -575,20 +576,32 @@
             }
         });
 
-        // Mobile Menu Logic
-        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
-            const menu = document.querySelector('nav .hidden.md\\:flex');
-            menu.classList.toggle('hidden');
-            menu.classList.toggle('flex');
-            menu.classList.toggle('flex-col');
-            menu.classList.toggle('absolute');
-            menu.classList.toggle('top-20');
-            menu.classList.toggle('left-0');
-            menu.classList.toggle('w-full');
-            menu.classList.toggle('bg-zinc-950');
-            menu.classList.toggle('p-6');
-            menu.classList.toggle('border-b');
-            menu.classList.toggle('border-zinc-800');
+        // Mobile Menu Logic (Diperbarui)
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const navMenu = document.getElementById('nav-menu');
+
+        menuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('hidden');
+            navMenu.classList.toggle('flex');
+            navMenu.classList.toggle('flex-col');
+            navMenu.classList.toggle('absolute');
+            navMenu.classList.toggle('top-20');
+            navMenu.classList.toggle('left-0');
+            navMenu.classList.toggle('w-full');
+            navMenu.classList.toggle('bg-zinc-950');
+            navMenu.classList.toggle('p-6');
+            navMenu.classList.toggle('border-b');
+            navMenu.classList.toggle('border-zinc-800');
+        });
+
+        // Tutup menu otomatis saat link diklik (khusus mobile)
+        document.querySelectorAll('#nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                if (window.innerWidth < 768) {
+                    navMenu.classList.add('hidden');
+                    navMenu.classList.remove('flex', 'flex-col', 'absolute', 'top-20', 'left-0', 'w-full', 'bg-zinc-950', 'p-6', 'border-b', 'border-zinc-800');
+                }
+            });
         });
 
         // Proteksi Tambahan: Mencegah Klik Kanan dan Drag via JavaScript
