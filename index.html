@@ -31,22 +31,22 @@
     <style>
         body {
             color: #f8fafc;
-            background-color: #0f172a;
+            background-color: #020617; /* Dasar Slate 950 (Sangat gelap tapi bukan hitam polos) */
         }
 
-        /* --- Animasi Background Berwarna (Dynamic Gradient) --- */
+        /* --- Animasi Background Berwarna (Nyaman di mata) --- */
         .animated-bg {
-            /* Perpaduan warna deep blue, purple, magenta gelap, dan teal */
-            background: linear-gradient(-45deg, #1e1b4b, #312e81, #115e59, #831843, #4c1d95);
+            /* Perpaduan warna kalem: Biru dongker, indigo, dan ungu gelap */
+            background: linear-gradient(-45deg, #020617, #1e1b4b, #0f172a, #2e1065);
             background-size: 400% 400%;
-            animation: gradientBG 20s ease infinite;
+            animation: gradientBG 18s ease infinite;
         }
 
-        /* Pola grid tipis agar memberikan tekstur digital */
+        /* Pola grid tipis diperhalus agar tidak mendistraksi */
         .bg-grid {
             background-image: 
-                linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+                linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
             background-size: 40px 40px;
             mask-image: radial-gradient(circle at center, black 40%, transparent 100%);
             -webkit-mask-image: radial-gradient(circle at center, black 40%, transparent 100%);
@@ -58,17 +58,17 @@
             100% { background-position: 0% 50%; }
         }
 
-        /* --- Efek Kaca (Glassmorphism) untuk semua kartu --- */
+        /* --- Efek Kaca (Glassmorphism) diperhalus --- */
         .glass-card {
-            background: rgba(255, 255, 255, 0.03);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
         }
         .glass-card:hover {
-            background: rgba(255, 255, 255, 0.08);
-            border: 1px solid rgba(255, 255, 255, 0.25);
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.15);
         }
 
         .teks-gradasi {
@@ -79,15 +79,15 @@
         }
 
         .nav-kaca {
-            background: rgba(255, 255, 255, 0.02);
+            background: rgba(2, 6, 23, 0.2);
             backdrop-filter: blur(16px);
             border-bottom: 1px solid rgba(255, 255, 255, 0.05);
         }
         .nav-scrolled {
-            background: rgba(15, 23, 42, 0.85);
+            background: rgba(2, 6, 23, 0.85);
             backdrop-filter: blur(20px);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
-            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
         }
 
         .kartu-karya:hover .gambar-karya {
@@ -99,14 +99,14 @@
             width: 8px;
         }
         ::-webkit-scrollbar-track {
-            background: #0f172a;
+            background: #020617;
         }
         ::-webkit-scrollbar-thumb {
-            background: #4c1d95;
+            background: #312e81;
             border-radius: 10px;
         }
         ::-webkit-scrollbar-thumb:hover {
-            background: #d946ef;
+            background: #6b21a8;
         }
         
         /* Proteksi Ekstra Mencegah Gambar Diseret/Diseleksi */
@@ -154,18 +154,18 @@
 
     <!-- Hero Section -->
     <section id="beranda" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
-        <!-- Cahaya Pendar Tambahan -->
-        <div class="absolute top-20 left-10 w-80 h-80 bg-kreatif-500 rounded-full mix-blend-screen filter blur-[128px] opacity-30 animate-pulse"></div>
-        <div class="absolute bottom-10 right-10 w-80 h-80 bg-sky-500 rounded-full mix-blend-screen filter blur-[128px] opacity-20"></div>
+        <!-- Cahaya Pendar Tambahan (Diperhalus blur-nya agar tidak mencolok) -->
+        <div class="absolute top-20 left-10 w-96 h-96 bg-indigo-600 rounded-full mix-blend-screen filter blur-[150px] opacity-20 animate-pulse"></div>
+        <div class="absolute bottom-10 right-10 w-96 h-96 bg-fuchsia-600 rounded-full mix-blend-screen filter blur-[150px] opacity-20"></div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
                 <!-- Kolom Foto -->
                 <div class="flex-1 flex justify-center lg:justify-start relative group">
                     <div class="relative w-72 h-72 md:w-96 md:h-96 lg:w-[450px] lg:h-[450px] transition-transform duration-700 group-hover:scale-105 group-hover:rotate-2">
-                        <div class="absolute inset-0 bg-gradient-to-tr from-kreatif-500 to-sky-400 rounded-full blur-[80px] opacity-40 group-hover:opacity-60 transition-opacity duration-700 animate-pulse"></div>
+                        <div class="absolute inset-0 bg-gradient-to-tr from-indigo-500 to-purple-500 rounded-full blur-[80px] opacity-30 group-hover:opacity-50 transition-opacity duration-700 animate-pulse"></div>
                         <!-- Foto Profil -->
-                        <img src="image/foto_saya.png" alt="Foto Raihan Alzahran" draggable="false" class="relative z-10 w-full h-full object-cover rounded-full border-[6px] border-white/20 shadow-2xl shadow-kreatif-500/30 group-hover:shadow-kreatif-500/50 transition-shadow duration-500 select-none pointer-events-none">
+                        <img src="image/foto_saya.png" alt="Foto Raihan Alzahran" draggable="false" class="relative z-10 w-full h-full object-cover rounded-full border-[6px] border-white/10 shadow-2xl shadow-indigo-500/20 group-hover:shadow-indigo-500/40 transition-shadow duration-500 select-none pointer-events-none">
                     </div>
                 </div>
 
@@ -427,7 +427,7 @@
                 <div class="break-inside-avoid mb-8 w-full inline-block">
                     <div class="glass-card group rounded-3xl overflow-hidden hover:border-blue-400/60 hover:shadow-2xl hover:shadow-blue-500/20 transition-all duration-500 hover:-translate-y-2 flex flex-col cursor-default">
                         <div class="w-full relative overflow-hidden bg-black/30">
-                            <img src="image/UP YOUR MOOD!.png" alt="Desain Promosi Delicyo Up Your Mood" draggable="false" class="w-full h-auto block transition-transform duration-700 group-hover:scale-105 select-none pointer-events-none">
+                            <img src="image/UP YOUR MOOD!.jpg" alt="Desain Promosi Delicyo Up Your Mood" draggable="false" class="w-full h-auto block transition-transform duration-700 group-hover:scale-105 select-none pointer-events-none">
                         </div>
                         <div class="p-6 md:p-8 relative z-20 flex-grow flex flex-col border-t border-white/10">
                             <div class="flex flex-wrap gap-2 mb-4">
@@ -488,7 +488,7 @@
                             <li class="flex items-center gap-3"><i data-lucide="map-pin" class="w-4 h-4 text-yellow-400"></i> Jakarta, Indonesia</li>
                         </ul>
                         <div class="mt-auto">
-                            <a href="image/SERTIFIKAT PKL NACO.jpg" target="_blank" class="w-full py-3 glass-card rounded-xl text-xs font-bold uppercase tracking-widest text-white/80 hover:bg-white/10 hover:text-white transition-all flex items-center justify-center gap-2">
+                            <a href="image/PT. RUMAH KARYA KREASINDO (NACO)_RAIHAN ALZAHRAN_12309976_SERTIFIKAT PKL.pdf" target="_blank" class="w-full py-3 glass-card rounded-xl text-xs font-bold uppercase tracking-widest text-white/80 hover:bg-white/10 hover:text-white transition-all flex items-center justify-center gap-2">
                                 <i data-lucide="file-text" class="w-4 h-4"></i>
                                 Lihat Dokumen
                             </a>
@@ -514,7 +514,7 @@
                             <li class="flex items-center gap-3"><i data-lucide="star" class="w-4 h-4 text-orange-400"></i> Tingkat Dasar (Basic Level)</li>
                         </ul>
                         <div class="mt-auto">
-                            <a href="image/Wadhwani Foundation Certificate.jpg" target="_blank" class="w-full py-3 glass-card rounded-xl text-xs font-bold uppercase tracking-widest text-white/80 hover:bg-white/10 hover:text-white transition-all flex items-center justify-center gap-2">
+                            <a href="image/Wadhwani Foundation Certificate - 697c141a46fe33deea9788e9.pdf" target="_blank" class="w-full py-3 glass-card rounded-xl text-xs font-bold uppercase tracking-widest text-white/80 hover:bg-white/10 hover:text-white transition-all flex items-center justify-center gap-2">
                                 <i data-lucide="file-text" class="w-4 h-4"></i>
                                 Lihat Dokumen
                             </a>
@@ -540,7 +540,7 @@
                             <li class="flex items-center gap-3"><i data-lucide="award" class="w-4 h-4 text-kreatif-400"></i> Certificate of Completion</li>
                         </ul>
                         <div class="mt-auto">
-                            <a href="image/Certificate_Fantastic 3D illustration with Blender_Raihan Alzahran.jpg" target="_blank" class="w-full py-3 glass-card rounded-xl text-xs font-bold uppercase tracking-widest text-white/80 hover:bg-white/10 hover:text-white transition-all flex items-center justify-center gap-2">
+                            <a href="image/Certificate_Fantastic 3D illustration with Blender_Raihan Alzahran.pdf" target="_blank" class="w-full py-3 glass-card rounded-xl text-xs font-bold uppercase tracking-widest text-white/80 hover:bg-white/10 hover:text-white transition-all flex items-center justify-center gap-2">
                                 <i data-lucide="file-text" class="w-4 h-4"></i>
                                 Lihat Dokumen
                             </a>
@@ -566,7 +566,7 @@
                             <li class="flex items-center gap-3"><i data-lucide="award" class="w-4 h-4 text-indigo-400"></i> Certificate of Completion</li>
                         </ul>
                         <div class="mt-auto">
-                            <a href="image/Certificate_Fundamentals of Animation in After Effects_Raihan Alzahran.jpg" target="_blank" class="w-full py-3 glass-card rounded-xl text-xs font-bold uppercase tracking-widest text-white/80 hover:bg-white/10 hover:text-white transition-all flex items-center justify-center gap-2">
+                            <a href="image/Certificate_Fundamentals of Animation in After Effects_Raihan Alzahran.pdf" target="_blank" class="w-full py-3 glass-card rounded-xl text-xs font-bold uppercase tracking-widest text-white/80 hover:bg-white/10 hover:text-white transition-all flex items-center justify-center gap-2">
                                 <i data-lucide="file-text" class="w-4 h-4"></i>
                                 Lihat Dokumen
                             </a>
