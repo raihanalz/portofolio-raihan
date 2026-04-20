@@ -6,6 +6,10 @@
     <title>Portofolio | Raihan Alzahran</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Tambahkan CSS AOS (Animate On Scroll) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <script>
         tailwind.config = {
@@ -670,6 +674,52 @@
             if (e.target.tagName === 'IMG' || e.target.tagName === 'VIDEO') {
                 e.preventDefault();
             }
+        });
+
+        // --- Menambahkan Atribut Animasi Scroll (AOS) Secara Dinamis ---
+        document.querySelector('#beranda .flex-1:first-child').setAttribute('data-aos', 'fade-right');
+        document.querySelector('#beranda .flex-1:last-child').setAttribute('data-aos', 'fade-left');
+        
+        document.querySelector('#profil > div > div > div:first-child').setAttribute('data-aos', 'fade-right');
+        document.querySelectorAll('#profil .glass-card').forEach((card, index) => {
+            card.setAttribute('data-aos', 'fade-left');
+            card.setAttribute('data-aos-delay', (index * 150).toString());
+        });
+        
+        document.querySelectorAll('section .text-center.mb-16').forEach(header => {
+            header.setAttribute('data-aos', 'fade-down');
+        });
+        
+        document.querySelectorAll('#keahlian .glass-card').forEach((card, index) => {
+            card.setAttribute('data-aos', 'fade-up');
+            card.setAttribute('data-aos-delay', (index * 100).toString());
+        });
+        
+        document.querySelectorAll('#karya .break-inside-avoid').forEach((card, index) => {
+            card.setAttribute('data-aos', 'zoom-in-up');
+            card.setAttribute('data-aos-delay', ((index % 3) * 150).toString());
+        });
+        
+        document.querySelectorAll('#sertifikat .grid > div').forEach((card, index) => {
+            card.setAttribute('data-aos', 'flip-up');
+            card.setAttribute('data-aos-delay', (index * 200).toString());
+        });
+        
+        document.querySelectorAll('#kontak .glass-card').forEach((card, index) => {
+            card.setAttribute('data-aos', 'zoom-in');
+            card.setAttribute('data-aos-delay', (index * 150).toString());
+        });
+    </script>
+
+    <!-- Library JS AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Inisialisasi AOS
+        AOS.init({
+            once: true,       // Animasi hanya berjalan satu kali saat discroll
+            offset: 80,       // Jarak trigger animasi dari bawah layar
+            duration: 1000,   // Durasi animasi (1 detik)
+            easing: 'ease-out-cubic'
         });
     </script>
 </body>
