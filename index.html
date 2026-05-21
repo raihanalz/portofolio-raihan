@@ -53,34 +53,53 @@
             background-size: 24px 24px;
         }
 
-        /* --- Kelas Dasar Neobrutalism --- */
+        /* --- Kelas Dasar Neobrutalism (Diperhalus Jadi Bouncy) --- */
         .neo-card {
             background-color: #ffffff;
             border: 4px solid #000000;
             box-shadow: 6px 6px 0px 0px #000000;
-            transition: all 0.2s ease-in-out;
+            /* Transisi cubic-bezier untuk efek pegas/pantulan */
+            transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
         }
         .neo-card:hover {
-            transform: translate(4px, 4px);
-            box-shadow: 2px 2px 0px 0px #000000;
+            transform: translate(-4px, -4px) rotate(-1deg);
+            box-shadow: 10px 10px 0px 0px #000000;
         }
 
+        /* Bouncy Image dalam Neo Card */
+        .neo-card img, .neo-card video {
+            transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+        }
+        .neo-card:hover img, .neo-card:hover video {
+            transform: scale(1.05) rotate(2deg) !important;
+        }
+
+        /* Tombol Neo (Efek tekan yang empuk) */
         .neo-btn {
             border: 3px solid #000000;
             box-shadow: 4px 4px 0px 0px #000000;
             font-weight: 800;
             color: #000000;
-            transition: all 0.2s;
+            transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
         }
         .neo-btn:hover {
-            transform: translate(2px, 2px);
-            box-shadow: 2px 2px 0px 0px #000000;
+            transform: translate(4px, 4px);
+            box-shadow: 0px 0px 0px 0px #000000;
         }
 
         /* Navbar tebal */
         .nav-neo {
             background-color: #ffffff;
             border-bottom: 4px solid #000000;
+        }
+
+        /* --- Animasi Mengambang Interaktif --- */
+        @keyframes float-bounce {
+            0%, 100% { transform: translateY(0) rotate(-1deg); }
+            50% { transform: translateY(-12px) rotate(2deg); }
+        }
+        .hero-float {
+            animation: float-bounce 5s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
         }
 
         /* Custom Scrollbar */
@@ -122,7 +141,7 @@
                     <a href="#kontak" class="text-black hover:text-neo-orange transition-colors text-base font-bold uppercase border-b-4 border-transparent hover:border-black">Kontak</a>
                 </div>
                 <div class="md:hidden flex items-center">
-                    <button class="text-black bg-neo-yellow border-2 border-black p-1 shadow-[2px_2px_0_0_#000] hover:translate-y-0.5 hover:translate-x-0.5 hover:shadow-none" id="mobile-menu-btn">
+                    <button class="text-black bg-neo-yellow border-2 border-black p-1 shadow-[2px_2px_0_0_#000] transition-transform active:translate-y-0.5 active:translate-x-0.5 active:shadow-none" id="mobile-menu-btn">
                         <i data-lucide="menu" class="w-6 h-6"></i>
                     </button>
                 </div>
@@ -134,9 +153,9 @@
     <section id="beranda" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
-                <!-- Kolom Foto -->
+                <!-- Kolom Foto (Sekarang ada animasi hero-float) -->
                 <div class="flex-1 flex justify-center lg:justify-start relative group">
-                    <div class="relative w-72 h-72 md:w-96 md:h-96 lg:w-[450px] lg:h-[450px]">
+                    <div class="relative w-72 h-72 md:w-96 md:h-96 lg:w-[450px] lg:h-[450px] hero-float">
                         <!-- Background kotak tumpuk -->
                         <div class="absolute inset-0 bg-neo-cyan border-4 border-black translate-x-4 translate-y-4"></div>
                         <div class="absolute inset-0 bg-neo-pink border-4 border-black -translate-x-4 -translate-y-4"></div>
@@ -147,14 +166,14 @@
 
                 <!-- Kolom Teks -->
                 <div class="flex-1 text-center lg:text-left">
-                    <div class="inline-flex items-center gap-2 px-4 py-2 bg-neo-green border-2 border-black text-sm font-bold text-black mb-8 shadow-[4px_4px_0_0_#000] -rotate-2">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 bg-neo-green border-2 border-black text-sm font-bold text-black mb-8 shadow-[4px_4px_0_0_#000] -rotate-2 hover:rotate-0 transition-transform duration-300 cursor-default">
                         <i data-lucide="sparkles" class="w-4 h-4"></i>
                         Desainer & Kreator Visual
                     </div>
                 
                     <h1 class="text-5xl md:text-7xl font-black tracking-tight mb-6 leading-tight uppercase">
                         Hai, Saya <br/>
-                        <span class="bg-neo-yellow px-4 py-1 border-4 border-black inline-block mt-2 shadow-neo -rotate-1">Raihan Alzahran</span>
+                        <span class="bg-neo-yellow px-4 py-1 border-4 border-black inline-block mt-2 shadow-neo -rotate-1 hover:rotate-1 transition-transform duration-300 cursor-default">Raihan Alzahran</span>
                     </h1>
                 
                     <p class="text-xl md:text-2xl text-black font-semibold mb-10 leading-relaxed max-w-2xl mx-auto lg:mx-0 bg-white p-4 border-4 border-black shadow-neo">
@@ -188,35 +207,35 @@
     <section id="profil" class="py-24 relative bg-white border-y-4 border-black">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-                <div class="bg-neo-purple p-8 border-4 border-black shadow-neo">
+                <div class="bg-neo-purple p-8 border-4 border-black shadow-neo hover:-translate-y-2 transition-transform duration-500">
                     <div class="flex items-center gap-3 mb-6">
                         <div class="bg-white p-2 border-2 border-black">
                             <i data-lucide="user" class="w-8 h-8 text-black"></i>
                         </div>
                         <h2 class="text-3xl md:text-5xl font-black uppercase">Tentang Saya</h2>
                     </div>
-                    <p class="text-black font-semibold leading-relaxed text-lg mb-6 bg-white p-4 border-2 border-black">
+                    <p class="text-black font-semibold leading-relaxed text-lg mb-6 bg-white p-4 border-2 border-black shadow-[4px_4px_0_0_#000]">
                         Halo! Saya Raihan Alzahran, seorang desainer grafis dan kreator visual yang berfokus pada bidang <span class="bg-neo-yellow px-1 border border-black">Desain Komunikasi Visual</span>. Saya memiliki antusiasme tinggi dalam mengeksplorasi dunia digital kreatif, mulai dari pengolahan citra hingga produksi aset multimedia.
                     </p>
-                    <p class="text-black font-semibold leading-relaxed text-lg bg-white p-4 border-2 border-black">
+                    <p class="text-black font-semibold leading-relaxed text-lg bg-white p-4 border-2 border-black shadow-[4px_4px_0_0_#000]">
                         Pengalaman dan pembelajaran yang saya jalani membekali saya dengan kedisiplinan serta kemampuan teknis untuk menghasilkan karya visual yang profesional, menarik, dan solutif.
                     </p>
                 </div>
 
                 <div class="grid grid-cols-2 gap-4">
-                    <div class="p-6 bg-neo-yellow neo-card text-center">
+                    <div class="p-6 bg-neo-yellow neo-card text-center cursor-default">
                         <h4 class="text-black font-black uppercase text-xl mb-1 border-b-2 border-black pb-2">Profesi</h4>
                         <p class="text-lg font-bold mt-2">Desainer Grafis</p>
                     </div>
-                    <div class="p-6 bg-neo-cyan neo-card text-center">
+                    <div class="p-6 bg-neo-cyan neo-card text-center cursor-default">
                         <h4 class="text-black font-black uppercase text-xl mb-1 border-b-2 border-black pb-2">Spesialisasi</h4>
                         <p class="text-lg font-bold mt-2">Desain K.V.</p>
                     </div>
-                    <div class="p-6 bg-neo-pink neo-card text-center">
+                    <div class="p-6 bg-neo-pink neo-card text-center cursor-default">
                         <h4 class="text-black font-black uppercase text-xl mb-1 border-b-2 border-black pb-2">Status</h4>
                         <p class="text-lg font-bold mt-2">Aktif Berkarya</p>
                     </div>
-                    <div class="p-6 bg-neo-green neo-card text-center">
+                    <div class="p-6 bg-neo-green neo-card text-center cursor-default">
                         <h4 class="text-black font-black uppercase text-xl mb-1 border-b-2 border-black pb-2">Lokasi</h4>
                         <p class="text-lg font-bold mt-2">Bogor, ID</p>
                     </div>
@@ -234,44 +253,44 @@
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-                <div class="p-8 bg-neo-orange neo-card flex flex-col">
+                <div class="p-8 bg-neo-orange neo-card flex flex-col cursor-default">
                     <div class="w-16 h-16 bg-white border-4 border-black flex items-center justify-center mb-6 shadow-[4px_4px_0_0_#000]">
                         <i data-lucide="box" class="w-8 h-8 text-black"></i>
                     </div>
                     <h3 class="text-2xl font-black mb-2 uppercase">3D Blender</h3>
-                    <p class="text-black font-semibold leading-relaxed bg-white p-3 border-2 border-black mt-auto">Pemodelan objek 3D, rendering, dan pengaturan environment.</p>
+                    <p class="text-black font-semibold leading-relaxed bg-white p-3 border-2 border-black mt-auto shadow-[2px_2px_0_0_#000]">Pemodelan objek 3D, rendering, dan pengaturan environment.</p>
                 </div>
 
-                <div class="p-8 bg-neo-cyan neo-card flex flex-col">
+                <div class="p-8 bg-neo-cyan neo-card flex flex-col cursor-default">
                     <div class="w-16 h-16 bg-white border-4 border-black flex items-center justify-center mb-6 shadow-[4px_4px_0_0_#000]">
                         <i data-lucide="image" class="w-8 h-8 text-black"></i>
                     </div>
                     <h3 class="text-2xl font-black mb-2 uppercase">Photoshop</h3>
-                    <p class="text-black font-semibold leading-relaxed bg-white p-3 border-2 border-black mt-auto">Manipulasi foto, digital painting, dan desain aset raster.</p>
+                    <p class="text-black font-semibold leading-relaxed bg-white p-3 border-2 border-black mt-auto shadow-[2px_2px_0_0_#000]">Manipulasi foto, digital painting, dan desain aset raster.</p>
                 </div>
 
-                <div class="p-8 bg-neo-pink neo-card flex flex-col">
+                <div class="p-8 bg-neo-pink neo-card flex flex-col cursor-default">
                     <div class="w-16 h-16 bg-white border-4 border-black flex items-center justify-center mb-6 shadow-[4px_4px_0_0_#000]">
                         <i data-lucide="pen-tool" class="w-8 h-8 text-black"></i>
                     </div>
                     <h3 class="text-2xl font-black mb-2 uppercase">Illustrator</h3>
-                    <p class="text-black font-semibold leading-relaxed bg-white p-3 border-2 border-black mt-auto">Pembuatan logo, ilustrasi vektor, dan desain publikasi.</p>
+                    <p class="text-black font-semibold leading-relaxed bg-white p-3 border-2 border-black mt-auto shadow-[2px_2px_0_0_#000]">Pembuatan logo, ilustrasi vektor, dan desain publikasi.</p>
                 </div>
 
-                <div class="p-8 bg-neo-purple neo-card flex flex-col">
+                <div class="p-8 bg-neo-purple neo-card flex flex-col cursor-default">
                     <div class="w-16 h-16 bg-white border-4 border-black flex items-center justify-center mb-6 shadow-[4px_4px_0_0_#000]">
                         <i data-lucide="layers" class="w-8 h-8 text-black"></i>
                     </div>
                     <h3 class="text-2xl font-black mb-2 uppercase">After Effects</h3>
-                    <p class="text-black font-semibold leading-relaxed bg-white p-3 border-2 border-black mt-auto">Pembuatan motion graphics dan efek visual animasi.</p>
+                    <p class="text-black font-semibold leading-relaxed bg-white p-3 border-2 border-black mt-auto shadow-[2px_2px_0_0_#000]">Pembuatan motion graphics dan efek visual animasi.</p>
                 </div>
 
-                <div class="p-8 bg-neo-green neo-card flex flex-col">
+                <div class="p-8 bg-neo-green neo-card flex flex-col cursor-default">
                     <div class="w-16 h-16 bg-white border-4 border-black flex items-center justify-center mb-6 shadow-[4px_4px_0_0_#000]">
                         <i data-lucide="video" class="w-8 h-8 text-black"></i>
                     </div>
                     <h3 class="text-2xl font-black mb-2 uppercase">Premiere Pro</h3>
-                    <p class="text-black font-semibold leading-relaxed bg-white p-3 border-2 border-black mt-auto">Penyuntingan video profesional dan pasca produksi multimedia.</p>
+                    <p class="text-black font-semibold leading-relaxed bg-white p-3 border-2 border-black mt-auto shadow-[2px_2px_0_0_#000]">Penyuntingan video profesional dan pasca produksi multimedia.</p>
                 </div>
             </div>
         </div>
@@ -294,7 +313,7 @@
                 <div class="break-inside-avoid mb-8 w-full inline-block p-1">
                     <div class="neo-card flex flex-col">
                         <div class="w-full relative overflow-hidden bg-white border-b-4 border-black zoom-cursor portfolio-item group">
-                            <img src="image/Quizpy Time!.png" alt="Desain Interaktif Quizpy Time" draggable="false" class="w-full h-auto block select-none pointer-events-none group-hover:scale-105 transition-transform duration-300">
+                            <img src="image/Quizpy Time!.png" alt="Desain Interaktif Quizpy Time" draggable="false" class="w-full h-auto block select-none pointer-events-none">
                         </div>
                         <div class="p-6 flex-grow flex flex-col bg-neo-pink">
                             <div class="flex flex-wrap gap-2 mb-4">
@@ -311,7 +330,7 @@
                 <div class="break-inside-avoid mb-8 w-full inline-block p-1">
                     <div class="neo-card flex flex-col">
                         <div class="w-full relative overflow-hidden bg-white border-b-4 border-black zoom-cursor portfolio-item group">
-                            <img src="image/Gofress Just Lite & Lit!.png" alt="Desain Promosi Gofress Lite" draggable="false" class="w-full h-auto block select-none pointer-events-none group-hover:scale-105 transition-transform duration-300">
+                            <img src="image/Gofress Just Lite & Lit!.png" alt="Desain Promosi Gofress Lite" draggable="false" class="w-full h-auto block select-none pointer-events-none">
                         </div>
                         <div class="p-6 flex-grow flex flex-col bg-neo-cyan">
                             <div class="flex flex-wrap gap-2 mb-4">
@@ -328,7 +347,7 @@
                 <div class="break-inside-avoid mb-8 w-full inline-block p-1">
                     <div class="neo-card flex flex-col">
                         <div class="w-full relative overflow-hidden bg-white border-b-4 border-black zoom-cursor portfolio-item group">
-                            <img src="image/DON’T FORGET TO ALWAYS CONFIDENCE.png" alt="Desain Promosi Gofress Confidence" draggable="false" class="w-full h-auto block select-none pointer-events-none group-hover:scale-105 transition-transform duration-300">
+                            <img src="image/DON’T FORGET TO ALWAYS CONFIDENCE.png" alt="Desain Promosi Gofress Confidence" draggable="false" class="w-full h-auto block select-none pointer-events-none">
                         </div>
                         <div class="p-6 flex-grow flex flex-col bg-neo-green">
                             <div class="flex flex-wrap gap-2 mb-4">
@@ -345,7 +364,7 @@
                 <div class="break-inside-avoid mb-8 w-full inline-block p-1">
                     <div class="neo-card flex flex-col">
                         <div class="w-full relative overflow-hidden bg-white border-b-4 border-black zoom-cursor portfolio-item group">
-                            <img src="image/Gofress - Meet Your Pedezilla Hero!.png" alt="Desain Promosi Gofress Pedezilla Hero" draggable="false" class="w-full h-auto block select-none pointer-events-none group-hover:scale-105 transition-transform duration-300">
+                            <img src="image/Gofress - Meet Your Pedezilla Hero!.png" alt="Desain Promosi Gofress Pedezilla Hero" draggable="false" class="w-full h-auto block select-none pointer-events-none">
                         </div>
                         <div class="p-6 flex-grow flex flex-col bg-neo-purple">
                             <div class="flex flex-wrap gap-2 mb-4">
@@ -362,7 +381,7 @@
                 <div class="break-inside-avoid mb-8 w-full inline-block p-1">
                     <div class="neo-card flex flex-col">
                         <div class="w-full relative overflow-hidden bg-white border-b-4 border-black zoom-cursor portfolio-item group">
-                            <img src="image/cake.png" alt="Render 3D Modeling Cupcake" draggable="false" class="w-full h-auto block select-none pointer-events-none group-hover:scale-105 transition-transform duration-300">
+                            <img src="image/cake.png" alt="Render 3D Modeling Cupcake" draggable="false" class="w-full h-auto block select-none pointer-events-none">
                         </div>
                         <div class="p-6 flex-grow flex flex-col bg-white">
                             <div class="flex flex-wrap gap-2 mb-4">
@@ -379,7 +398,7 @@
                 <div class="break-inside-avoid mb-8 w-full inline-block p-1">
                     <div class="neo-card flex flex-col">
                         <div class="w-full relative overflow-hidden bg-white border-b-4 border-black zoom-cursor portfolio-item group">
-                            <img src="image/Remote Epson.png" alt="Render 3D Modeling Remote Epson" draggable="false" class="w-full h-auto block select-none pointer-events-none group-hover:scale-105 transition-transform duration-300">
+                            <img src="image/Remote Epson.png" alt="Render 3D Modeling Remote Epson" draggable="false" class="w-full h-auto block select-none pointer-events-none">
                         </div>
                         <div class="p-6 flex-grow flex flex-col bg-gray-200">
                             <div class="flex flex-wrap gap-2 mb-4">
@@ -396,7 +415,7 @@
                 <div class="break-inside-avoid mb-8 w-full inline-block p-1">
                     <div class="neo-card flex flex-col">
                         <div class="w-full relative overflow-hidden bg-white border-b-4 border-black zoom-cursor portfolio-item group">
-                            <img src="image/sepeda.png" alt="Render 3D Modeling Sepeda" draggable="false" class="w-full h-auto block select-none pointer-events-none group-hover:scale-105 transition-transform duration-300">
+                            <img src="image/sepeda.png" alt="Render 3D Modeling Sepeda" draggable="false" class="w-full h-auto block select-none pointer-events-none">
                         </div>
                         <div class="p-6 flex-grow flex flex-col bg-neo-orange">
                             <div class="flex flex-wrap gap-2 mb-4">
@@ -413,7 +432,7 @@
                 <div class="break-inside-avoid mb-8 w-full inline-block p-1">
                     <div class="neo-card flex flex-col">
                         <div class="w-full relative overflow-hidden bg-white border-b-4 border-black zoom-cursor portfolio-item group">
-                            <img src="image/UP YOUR MOOD!.png" alt="Desain Promosi Delicyo Up Your Mood" draggable="false" class="w-full h-auto block select-none pointer-events-none group-hover:scale-105 transition-transform duration-300">
+                            <img src="image/UP YOUR MOOD!.jpg" alt="Desain Promosi Delicyo Up Your Mood" draggable="false" class="w-full h-auto block select-none pointer-events-none">
                         </div>
                         <div class="p-6 flex-grow flex flex-col bg-neo-yellow">
                             <div class="flex flex-wrap gap-2 mb-4">
@@ -479,18 +498,18 @@
     </section>
 
     <!-- Sertifikat Section -->
-    <section id="sertifikat" class="py-24 relative bg-white">
+    <section id="sertifikat" class="py-24 relative bg-white border-b-4 border-black">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
-                <h2 class="text-4xl md:text-6xl font-black mb-4 uppercase bg-neo-pink inline-block px-6 py-2 border-4 border-black shadow-neo">Sertifikat</h2>
-                <p class="text-black font-bold max-w-2xl mx-auto text-lg mt-6 bg-neo-bg px-4 py-2 border-2 border-black shadow-[4px_4px_0_0_#000]">Pengakuan resmi atas dedikasi dan keahlian profesional saya.</p>
+                <h2 class="text-4xl md:text-6xl font-black mb-4 uppercase bg-neo-pink inline-block px-6 py-2 border-4 border-black shadow-neo -rotate-1">Sertifikat</h2>
+                <p class="text-black font-bold max-w-2xl mx-auto text-lg mt-6 bg-neo-bg px-4 py-2 border-2 border-black shadow-[4px_4px_0_0_#000] rotate-1">Pengakuan resmi atas dedikasi dan keahlian profesional saya.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 max-w-5xl mx-auto gap-8">
                 
                 <div class="neo-card flex flex-col cursor-default">
                     <div class="h-64 bg-neo-bg border-b-4 border-black relative flex items-center justify-center overflow-hidden zoom-cursor portfolio-item group">
-                        <img src="image/SERTIFIKAT PKL NACO.jpg" alt="Sertifikat PKL NACO" draggable="false" class="w-full h-full object-contain p-4 group-hover:scale-105 transition-all duration-300 select-none pointer-events-none">
+                        <img src="image/SERTIFIKAT PKL NACO.jpg" alt="Sertifikat PKL NACO" draggable="false" class="w-full h-full object-contain p-4 select-none pointer-events-none">
                     </div>
                     <div class="p-8 flex-grow flex flex-col bg-neo-yellow">
                         <div class="mb-4">
@@ -498,7 +517,7 @@
                             <h4 class="font-black text-2xl uppercase">PKL Lapangan</h4>
                             <p class="text-lg font-bold mt-1">PT Rumah Karya Kreasindo (NACO)</p>
                         </div>
-                        <div class="bg-white p-4 border-2 border-black font-semibold mt-auto">
+                        <div class="bg-white p-4 border-2 border-black font-semibold mt-auto shadow-[4px_4px_0_0_#000]">
                             <p class="flex items-center gap-2 mb-1"><i data-lucide="calendar" class="w-4 h-4"></i> Desember 2025</p>
                             <p class="flex items-center gap-2"><i data-lucide="map-pin" class="w-4 h-4"></i> Jakarta, Indonesia</p>
                         </div>
@@ -507,7 +526,7 @@
 
                 <div class="neo-card flex flex-col cursor-default">
                     <div class="h-64 bg-neo-bg border-b-4 border-black relative flex items-center justify-center overflow-hidden zoom-cursor portfolio-item group">
-                        <img src="image/Wadhwani Foundation Certificate.jpg" alt="Sertifikat Wadhwani Foundation" draggable="false" class="w-full h-full object-contain p-4 group-hover:scale-105 transition-all duration-300 select-none pointer-events-none">
+                        <img src="image/Wadhwani Foundation Certificate.jpg" alt="Sertifikat Wadhwani Foundation" draggable="false" class="w-full h-full object-contain p-4 select-none pointer-events-none">
                     </div>
                     <div class="p-8 flex-grow flex flex-col bg-neo-cyan">
                         <div class="mb-4">
@@ -515,7 +534,7 @@
                             <h4 class="font-black text-2xl uppercase">JobReady Skills</h4>
                             <p class="text-lg font-bold mt-1">Wadhwani Foundation</p>
                         </div>
-                        <div class="bg-white p-4 border-2 border-black font-semibold mt-auto">
+                        <div class="bg-white p-4 border-2 border-black font-semibold mt-auto shadow-[4px_4px_0_0_#000]">
                             <p class="flex items-center gap-2 mb-1"><i data-lucide="calendar" class="w-4 h-4"></i> 30 Januari 2026</p>
                             <p class="flex items-center gap-2"><i data-lucide="star" class="w-4 h-4"></i> Tingkat Dasar</p>
                         </div>
@@ -524,7 +543,7 @@
 
                 <div class="neo-card flex flex-col cursor-default">
                     <div class="h-64 bg-neo-bg border-b-4 border-black relative flex items-center justify-center overflow-hidden zoom-cursor portfolio-item group">
-                        <img src="image/Certificate_Fantastic 3D illustration with Blender_Raihan Alzahran.jpg" alt="Sertifikat Domestika Blender" draggable="false" class="w-full h-full object-contain p-4 group-hover:scale-105 transition-all duration-300 select-none pointer-events-none">
+                        <img src="image/Certificate_Fantastic 3D illustration with Blender_Raihan Alzahran.jpg" alt="Sertifikat Domestika Blender" draggable="false" class="w-full h-full object-contain p-4 select-none pointer-events-none">
                     </div>
                     <div class="p-8 flex-grow flex flex-col bg-neo-purple">
                         <div class="mb-4">
@@ -532,7 +551,7 @@
                             <h4 class="font-black text-2xl uppercase leading-tight">3D Illustration with Blender</h4>
                             <p class="text-lg font-bold mt-2">Domestika</p>
                         </div>
-                        <div class="bg-white p-4 border-2 border-black font-semibold mt-auto">
+                        <div class="bg-white p-4 border-2 border-black font-semibold mt-auto shadow-[4px_4px_0_0_#000]">
                             <p class="flex items-center gap-2 mb-1"><i data-lucide="calendar" class="w-4 h-4"></i> 17 Maret 2026</p>
                             <p class="flex items-center gap-2"><i data-lucide="award" class="w-4 h-4"></i> Completed</p>
                         </div>
@@ -541,7 +560,7 @@
 
                 <div class="neo-card flex flex-col cursor-default">
                     <div class="h-64 bg-neo-bg border-b-4 border-black relative flex items-center justify-center overflow-hidden zoom-cursor portfolio-item group">
-                        <img src="image/Certificate_Fundamentals of Animation in After Effects_Raihan Alzahran.jpg" alt="Sertifikat Domestika After Effects" draggable="false" class="w-full h-full object-contain p-4 group-hover:scale-105 transition-all duration-300 select-none pointer-events-none">
+                        <img src="image/Certificate_Fundamentals of Animation in After Effects_Raihan Alzahran.jpg" alt="Sertifikat Domestika After Effects" draggable="false" class="w-full h-full object-contain p-4 select-none pointer-events-none">
                     </div>
                     <div class="p-8 flex-grow flex flex-col bg-neo-green">
                         <div class="mb-4">
@@ -549,7 +568,7 @@
                             <h4 class="font-black text-2xl uppercase leading-tight">Animation in After Effects</h4>
                             <p class="text-lg font-bold mt-2">Domestika</p>
                         </div>
-                        <div class="bg-white p-4 border-2 border-black font-semibold mt-auto">
+                        <div class="bg-white p-4 border-2 border-black font-semibold mt-auto shadow-[4px_4px_0_0_#000]">
                             <p class="flex items-center gap-2 mb-1"><i data-lucide="calendar" class="w-4 h-4"></i> 17 Maret 2026</p>
                             <p class="flex items-center gap-2"><i data-lucide="award" class="w-4 h-4"></i> Completed</p>
                         </div>
@@ -561,7 +580,7 @@
     </section>
 
     <!-- Kontak Section -->
-    <section id="kontak" class="py-24 relative border-y-4 border-black bg-neo-cyan">
+    <section id="kontak" class="py-24 relative bg-neo-cyan">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
             <h2 class="text-4xl md:text-6xl font-black mb-12 uppercase bg-white inline-block px-6 py-2 border-4 border-black shadow-neo rotate-1">Hubungi Saya</h2>
             
@@ -598,7 +617,7 @@
     </section>
 
     <!-- Footer -->
-    <footer class="py-12 bg-white text-center">
+    <footer class="py-12 bg-white border-t-4 border-black text-center">
         <div class="max-w-7xl mx-auto px-4">
             <p class="text-black font-black text-sm uppercase">
                 &copy; 2026 RAIHAN ALZAHRAN. DIBUAT DENGAN PENUH DEDIKASI.
@@ -608,7 +627,7 @@
 
     <!-- STRUKTUR LIGHTBOX -->
     <div id="lightbox" class="fixed inset-0 z-[100] hidden bg-[#000000e6] flex items-center justify-center p-4 transition-opacity duration-300 opacity-0">
-        <button id="lightbox-close" class="absolute top-6 right-6 lg:top-10 lg:right-10 bg-neo-yellow text-black border-4 border-black p-2 hover:bg-neo-pink hover:scale-110 shadow-[4px_4px_0_0_#000] transition-all z-[110]">
+        <button id="lightbox-close" class="absolute top-6 right-6 lg:top-10 lg:right-10 bg-neo-yellow text-black border-4 border-black p-2 hover:bg-neo-pink hover:-translate-y-1 shadow-[4px_4px_0_0_#000] transition-all z-[110]">
             <i data-lucide="x" class="w-8 h-8 stroke-[3]"></i>
         </button>
         <div id="lightbox-content" class="relative max-w-6xl w-full h-full max-h-[90vh] flex items-center justify-center">
@@ -762,8 +781,8 @@
         AOS.init({
             once: true,       
             offset: 80,       
-            duration: 600,  /* Dipercepat karena neobrutalism butuh snappy feel */
-            easing: 'ease-out-cubic'
+            duration: 800,  /* Diperlama sedikit agar bounce terlihat jelas */
+            easing: 'ease-out-back' /* Ini kunci agar animasi scroll mantul/tidak kaku */
         });
     </script>
 </body>
