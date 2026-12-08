@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Raihan Alzahran — Portofolio Desainer Grafis, 3D Blender &amp; Kreator Video</title>
-  <meta name="description" content="Portofolio visual Raihan Alzahran, desainer grafis, 3D Blender artist, dan kreator video asal Bogor dengan pengalaman PKL 6 bulan di PT Rumah Karya Kreasindo (NACO Jakarta).">
+  <meta name="description" content="Portofolio visual Raihan Alzahran, desainer grafis, 3D Blender artist, dan kreator video asal Bogor dengan proyek 3D interaktif 360° dan pengalaman PKL 6 bulan di PT Rumah Karya Kreasindo (NACO Jakarta).">
 
   <meta property="og:title" content="Raihan Alzahran — Desainer Grafis, 3D &amp; Kreator Video">
-  <meta property="og:description" content="Karya desain kampanye media sosial, pemodelan 3D Blender, motion graphics, dan penyuntingan dokumenter oleh Raihan Alzahran.">
+  <meta property="og:description" content="Karya desain kampanye media sosial, model 3D Blender interaktif 360°, motion graphics, dan penyuntingan dokumenter oleh Raihan Alzahran.">
   <meta property="og:url" content="https://portofolio.reyhanzz.xyz">
   <meta property="og:image" content="https://portofolio.reyhanzz.xyz/image/share-preview.jpg">
   <meta property="og:image:alt" content="Pratinjau portofolio Studio Spec Binder Raihan Alzahran">
@@ -17,6 +17,15 @@
 
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="styles.css">
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.182.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.182.0/examples/jsm/"
+    }
+  }
+  </script>
 </head>
 <body id="top">
   <a href="#utama" class="skip-link">Langsung ke isi utama</a>
@@ -44,6 +53,7 @@
             <div class="masthead-nav-group">
               <nav class="masthead-nav" aria-label="Navigasi utama">
                 <a href="#karya" aria-current="location">Karya</a>
+                <a href="#studio-3d">Studio 3D</a>
                 <a href="#sertifikat">Sertifikat</a>
                 <a href="#tentang">Tentang</a>
                 <a href="#kontak">Kontak</a>
@@ -84,7 +94,8 @@
         <!-- Mobile Flush Navigation Drawer -->
         <div id="mobile-drawer" class="mobile-drawer">
           <nav class="mobile-drawer-links" aria-label="Navigasi seluler">
-            <a href="#karya">Karya Pilihan <span>10</span></a>
+            <a href="#karya">Karya Pilihan <span>16</span></a>
+            <a href="#studio-3d">Studio 3D Interaktif <span>06</span></a>
             <a href="#sertifikat">Sertifikat &amp; Pelatihan <span>04</span></a>
             <a href="#tentang">Tentang &amp; Keahlian <span>05</span></a>
             <a href="#kontak">Kontak &amp; Kolaborasi <span>03</span></a>
@@ -119,7 +130,7 @@
       </header>
 
       <main id="utama">
-        <!-- Opening First-Viewport Specimen Shelf (Aspect-Proportional Uncropped Row) -->
+        <!-- Opening First-Viewport Specimen Shelf (Grafis + Interactive 3D + Video) -->
         <section class="featured-shelf" aria-label="Sorotan karya pilihan">
           <div class="binder-inner">
             <div class="mobile-shelf-bar">
@@ -160,29 +171,37 @@
                 </div>
               </button>
 
-              <button type="button" class="specimen-lead" data-open-work="cupcake-3d" aria-label="Buka detail karya Cupcake 3D">
+              <button type="button" class="specimen-lead" data-open-work="temple-workshop" aria-label="Putar model 3D interaktif Temple Workshop">
                 <div class="specimen-media">
-                  <span class="specimen-index">3D-02</span>
-                  <img src="assets/media/cupcake-3d.webp" width="1280" height="720" alt="Render 3D Blender objek cupcake merah muda di atas meja ungu" fetchpriority="high" decoding="sync">
+                  <span class="specimen-index">3D-01</span>
+                  <img src="assets/media/3d-temple-workshop.webp" width="800" height="450" alt="Model 3D Blender Temple Workshop 2 lantai dengan balkon dan helipad" fetchpriority="high" decoding="sync">
+                  <span class="media-badge-3d">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg>
+                    3D · 360°
+                  </span>
                 </div>
-                <span class="specimen-title">Cupcake 3D</span>
+                <span class="specimen-title">Temple Workshop</span>
                 <div class="spec-ledger">
-                  <div class="spec-row"><span class="spec-key">Medium</span><span class="spec-val">3D Render</span></div>
-                  <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Blender</span></div>
-                  <div class="spec-row"><span class="spec-key">Konteks</span><span class="spec-val">Produk 3D</span></div>
+                  <div class="spec-row"><span class="spec-key">Medium</span><span class="spec-val">Arsitektur 3D</span></div>
+                  <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Blender 5.3</span></div>
+                  <div class="spec-row"><span class="spec-key">Interaksi</span><span class="spec-val">Putar 360°</span></div>
                 </div>
               </button>
 
-              <button type="button" class="specimen-lead" data-open-work="sepeda-kota" aria-label="Buka detail karya Sepeda Kota">
-                <div class="specimen-media specimen-media--bike">
-                  <span class="specimen-index">3D-03</span>
-                  <img src="assets/media/sepeda-kota.webp" width="1280" height="720" alt="Render 3D Blender sepeda gunung merah di jalan raya aspal" fetchpriority="high" decoding="sync">
+              <button type="button" class="specimen-lead" data-open-work="lspd-vinewood" aria-label="Putar model 3D interaktif LSPD Vinewood HQ">
+                <div class="specimen-media">
+                  <span class="specimen-index">3D-02</span>
+                  <img src="assets/media/3d-lspd-vinewood.webp" width="1280" height="720" alt="Model 3D Blender gedung Los Santos Police Department Vinewood" fetchpriority="high" decoding="sync">
+                  <span class="media-badge-3d">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg>
+                    3D · 360°
+                  </span>
                 </div>
-                <span class="specimen-title">Sepeda Kota</span>
+                <span class="specimen-title">LSPD Vinewood HQ</span>
                 <div class="spec-ledger">
-                  <div class="spec-row"><span class="spec-key">Medium</span><span class="spec-val">Hard Surface</span></div>
-                  <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Blender</span></div>
-                  <div class="spec-row"><span class="spec-key">Konteks</span><span class="spec-val">Produk 3D</span></div>
+                  <div class="spec-row"><span class="spec-key">Medium</span><span class="spec-val">Arsitektur 3D</span></div>
+                  <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Blender 5.3</span></div>
+                  <div class="spec-row"><span class="spec-key">Interaksi</span><span class="spec-val">Putar 360°</span></div>
                 </div>
               </button>
 
@@ -206,7 +225,7 @@
           </div>
         </section>
 
-        <!-- Full 10-Work Filterable Archive (Sequential 01..10, Hairline Spec Ledgers) -->
+        <!-- Full 16-Work Filterable Archive (Sequential 01..16) -->
         <section id="karya" class="binder-section" aria-labelledby="heading-karya">
           <div class="binder-inner">
             <div class="section-bar">
@@ -216,7 +235,7 @@
                 <div class="filter-group" role="group" aria-label="Filter disiplin karya">
                   <button type="button" class="filter-btn" data-filter="semua" aria-pressed="true">
                     <span class="filter-hole" aria-hidden="true"></span>
-                    Semua <span class="filter-count">10</span>
+                    Semua <span class="filter-count">16</span>
                   </button>
                   <button type="button" class="filter-btn" data-filter="grafis" aria-pressed="false">
                     <span class="filter-hole" aria-hidden="true"></span>
@@ -224,7 +243,7 @@
                   </button>
                   <button type="button" class="filter-btn" data-filter="3d" aria-pressed="false">
                     <span class="filter-hole" aria-hidden="true"></span>
-                    3D Blender <span class="filter-count">03</span>
+                    3D Blender <span class="filter-count">09</span>
                   </button>
                   <button type="button" class="filter-btn" data-filter="video" aria-pressed="false">
                     <span class="filter-hole" aria-hidden="true"></span>
@@ -233,14 +252,14 @@
                 </div>
 
                 <div class="credential-strip">
+                  <a href="#studio-3d" class="credential-tag">Studio 3D Interaktif · 6 Model</a>
                   <a href="#sertifikat" class="credential-tag">PKL 6 Bulan · NACO Indonesia</a>
-                  <a href="#sertifikat" class="credential-tag">Domestika 3D &amp; After Effects</a>
                 </div>
               </div>
             </div>
 
             <p id="archive-status" class="archive-status" aria-live="polite">
-              Menampilkan seluruh 10 karya lintas disiplin
+              Menampilkan seluruh 16 karya lintas disiplin (termasuk 6 model 3D interaktif)
             </p>
 
             <div class="works-grid" data-filter-view="semua">
@@ -252,7 +271,7 @@
                 <h3 class="work-title">Delicyo Banner</h3>
                 <p class="work-desc">Desain poster promosi makanan ringan Delicyo French Fries Cheddar Cheese bergaya playful untuk kanal e-commerce.</p>
                 <div class="spec-ledger work-ledger">
-                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">01 / 10 · GR-01</span></div>
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">01 / 16 · GR-01</span></div>
                   <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Photoshop · Promosi</span></div>
                 </div>
                 <button type="button" class="work-open-link" data-open-work="delicyo-banner">Lihat detail</button>
@@ -266,7 +285,7 @@
                 <h3 class="work-title">Gofress Confidence</h3>
                 <p class="work-desc">Desain visual konten interaktif untuk media sosial Gofress yang mengusung tema percaya diri dalam keseharian.</p>
                 <div class="spec-ledger work-ledger">
-                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">02 / 10 · GR-02</span></div>
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">02 / 16 · GR-02</span></div>
                   <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Photoshop · Medsos</span></div>
                 </div>
                 <button type="button" class="work-open-link" data-open-work="gofress-confidence">Lihat detail</button>
@@ -284,29 +303,65 @@
                 <h3 class="work-title">Coyo Dessert</h3>
                 <p class="work-desc">Motion graphics dan penyuntingan video promosi vertikal bertajuk 'Eat Clean. Live Well.' untuk produk Coyo Coconut Dessert.</p>
                 <div class="spec-ledger work-ledger">
-                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">03 / 10 · VD-01</span></div>
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">03 / 16 · VD-01</span></div>
                   <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">After Effects · Motion 9:16</span></div>
                 </div>
                 <button type="button" class="work-open-link" data-open-work="coyo-dessert">Putar video</button>
               </article>
 
-              <!-- 04 -->
+              <!-- 04 (3D Interactive) -->
+              <article class="work-plate work-plate--wide" data-category="3d">
+                <button type="button" class="work-trigger" data-open-work="temple-workshop" aria-label="Putar model 3D interaktif 04 Temple Workshop">
+                  <img src="assets/media/3d-temple-workshop.webp" width="800" height="450" alt="Model 3D Blender bangunan Temple Workshop 2 lantai dengan balkon kaca dan helipad" decoding="sync">
+                  <span class="media-badge-3d">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg>
+                    3D · Putar 360°
+                  </span>
+                </button>
+                <h3 class="work-title">Temple Workshop</h3>
+                <p class="work-desc">Pemodelan arsitektur 3D bengkel 2 lantai lengkap dengan area garasi, balkon, lounge bar lantai dua, serta helipad atap.</p>
+                <div class="spec-ledger work-ledger">
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">04 / 16 · 3D-01</span></div>
+                  <div class="spec-row"><span class="spec-key">Spesifikasi</span><span class="spec-val">Blender · 12.552 poly</span></div>
+                </div>
+                <button type="button" class="work-open-link" data-open-work="temple-workshop">Putar 3D interaktif</button>
+              </article>
+
+              <!-- 05 (3D Interactive) -->
+              <article class="work-plate work-plate--wide" data-category="3d">
+                <button type="button" class="work-trigger" data-open-work="lspd-vinewood" aria-label="Putar model 3D interaktif 05 LSPD Vinewood HQ">
+                  <img src="assets/media/3d-lspd-vinewood.webp" width="1280" height="720" alt="Model 3D Blender gedung Los Santos Police Department Vinewood dengan menara jam" decoding="sync">
+                  <span class="media-badge-3d">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg>
+                    3D · Putar 360°
+                  </span>
+                </button>
+                <h3 class="work-title">LSPD Vinewood HQ</h3>
+                <p class="work-desc">Pemodelan arsitektur gedung markas kepolisian bergaya bata klasik lengkap dengan menara jam, menara radio, dan area motor pool.</p>
+                <div class="spec-ledger work-ledger">
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">05 / 16 · 3D-02</span></div>
+                  <div class="spec-row"><span class="spec-key">Spesifikasi</span><span class="spec-val">Blender · 13.072 poly</span></div>
+                </div>
+                <button type="button" class="work-open-link" data-open-work="lspd-vinewood">Putar 3D interaktif</button>
+              </article>
+
+              <!-- 06 -->
               <article class="work-plate work-plate--wide" data-category="grafis">
-                <button type="button" class="work-trigger" data-open-work="pedezilla-hero" aria-label="Perbesar karya 04 Pedezilla Hero">
+                <button type="button" class="work-trigger" data-open-work="pedezilla-hero" aria-label="Perbesar karya 06 Pedezilla Hero">
                   <img src="assets/media/pedezilla-hero.webp" width="1280" height="720" alt="Desain katalog varian rasa Gofress Lite Meet Your Pedezilla Hero" decoding="sync">
                 </button>
                 <h3 class="work-title">Pedezilla Hero</h3>
                 <p class="work-desc">Desain katalog produk Gofress Lite yang menampilkan tiga varian rasa dengan pendekatan visual yang ceria.</p>
                 <div class="spec-ledger work-ledger">
-                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">04 / 10 · GR-03</span></div>
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">06 / 16 · GR-03</span></div>
                   <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Photoshop · Katalog</span></div>
                 </div>
                 <button type="button" class="work-open-link" data-open-work="pedezilla-hero">Lihat detail</button>
               </article>
 
-              <!-- 05 -->
+              <!-- 07 -->
               <article class="work-plate work-plate--wide" data-category="video">
-                <button type="button" class="work-trigger" data-open-work="surya-kencana" aria-label="Putar video dokumenter 05 Doc: Surya Kencana">
+                <button type="button" class="work-trigger" data-open-work="surya-kencana" aria-label="Putar video dokumenter 07 Doc: Surya Kencana">
                   <img src="assets/media/poster-surya-kencana.webp" width="1280" height="720" alt="Judul film dokumenter Gema Merah di Jantung Kota kawasan Surya Kencana" decoding="sync">
                   <span class="media-badge-play">
                     <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
@@ -316,81 +371,266 @@
                 <h3 class="work-title">Doc: Surya Kencana</h3>
                 <p class="work-desc">Penyuntingan video dokumenter berjudul 'Gema Merah di Jantung Kota' yang menyorot kekayaan budaya kawasan Surya Kencana.</p>
                 <div class="spec-ledger work-ledger">
-                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">05 / 10 · VD-02</span></div>
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">07 / 16 · VD-02</span></div>
                   <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Premiere Pro · Dokumenter</span></div>
                 </div>
                 <button type="button" class="work-open-link" data-open-work="surya-kencana">Putar video</button>
               </article>
 
-              <!-- 06 -->
+              <!-- 08 -->
               <article class="work-plate" data-category="grafis">
-                <button type="button" class="work-trigger" data-open-work="gofress-lite" aria-label="Perbesar karya 06 Gofress Just Lite &amp; Lit!">
+                <button type="button" class="work-trigger" data-open-work="gofress-lite" aria-label="Perbesar karya 08 Gofress Just Lite &amp; Lit!">
                   <img src="assets/media/gofress-lite.webp" width="1080" height="1350" alt="Desain ilustrasi karakter dan promosi Gofress Just Lite &amp; Lit!" decoding="sync">
                 </button>
                 <h3 class="work-title">Gofress Just Lite &amp; Lit!</h3>
                 <p class="work-desc">Desain visual dan ilustrasi karakter bergaya trendi untuk materi promosi produk Gofress Just Lite &amp; Lit!.</p>
                 <div class="spec-ledger work-ledger">
-                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">06 / 10 · GR-04</span></div>
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">08 / 16 · GR-04</span></div>
                   <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Photoshop · Ilustrasi</span></div>
                 </div>
                 <button type="button" class="work-open-link" data-open-work="gofress-lite">Lihat detail</button>
               </article>
 
-              <!-- 07 -->
+              <!-- 09 -->
               <article class="work-plate" data-category="grafis">
-                <button type="button" class="work-trigger" data-open-work="quizpy-time" aria-label="Perbesar karya 07 Quizpy Time!">
+                <button type="button" class="work-trigger" data-open-work="quizpy-time" aria-label="Perbesar karya 09 Quizpy Time!">
                   <img src="assets/media/quizpy-time.webp" width="1080" height="1350" alt="Desain interaktif tebak gambar Quizpy Time untuk Delicyo Gurizpy" decoding="sync">
                 </button>
                 <h3 class="work-title">Quizpy Time!</h3>
                 <p class="work-desc">Desain visual bergaya gamifikasi tebak potongan gambar untuk interaksi audiens promosi produk Delicyo Gurizpy.</p>
                 <div class="spec-ledger work-ledger">
-                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">07 / 10 · GR-05</span></div>
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">09 / 16 · GR-05</span></div>
                   <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Photoshop · Medsos</span></div>
                 </div>
                 <button type="button" class="work-open-link" data-open-work="quizpy-time">Lihat detail</button>
               </article>
 
-              <!-- 08 -->
+              <!-- 10 (3D Interactive Portrait) -->
               <article class="work-plate" data-category="3d">
-                <button type="button" class="work-trigger work-trigger--remote" data-open-work="remote-epson" aria-label="Perbesar karya 08 Remote Epson">
-                  <img src="assets/media/remote-epson.webp" width="1080" height="1080" alt="Render 3D Blender produk remote proyektor Epson" decoding="sync">
+                <button type="button" class="work-trigger work-trigger--ped" data-open-work="street-ped" aria-label="Putar model 3D interaktif 10 Street Ped Character">
+                  <img src="assets/media/3d-street-ped.webp" width="480" height="600" alt="Model karakter 3D low-poly bergaya streetwear hoodie hijau dan sneakers" decoding="sync">
+                  <span class="media-badge-3d">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg>
+                    3D · Putar 360°
+                  </span>
                 </button>
-                <h3 class="work-title">Remote Epson</h3>
-                <p class="work-desc">Model 3D produk elektronik dengan fokus pada presisi geometri tombol, proporsi bodi, dan material plastik matte.</p>
+                <h3 class="work-title">Street Ped Character</h3>
+                <p class="work-desc">Pemodelan karakter 3D game-ready bergaya streetwear lengkap dengan topi, kacamata, hoodie hijau, celana kargo, dan sneakers.</p>
                 <div class="spec-ledger work-ledger">
-                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">08 / 10 · 3D-01</span></div>
-                  <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Blender · Produk 3D</span></div>
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">10 / 16 · 3D-03</span></div>
+                  <div class="spec-row"><span class="spec-key">Spesifikasi</span><span class="spec-val">Blender · 2.712 poly</span></div>
                 </div>
-                <button type="button" class="work-open-link" data-open-work="remote-epson">Lihat detail</button>
+                <button type="button" class="work-open-link" data-open-work="street-ped">Putar 3D interaktif</button>
               </article>
 
-              <!-- 09 -->
+              <!-- 11 (3D Interactive Interior) -->
               <article class="work-plate work-plate--wide" data-category="3d">
-                <button type="button" class="work-trigger" data-open-work="cupcake-3d" aria-label="Perbesar karya 09 Cupcake 3D">
-                  <img src="assets/media/cupcake-3d.webp" width="1280" height="720" alt="Render 3D Blender objek cupcake merah muda di atas meja ungu" decoding="sync">
+                <button type="button" class="work-trigger" data-open-work="corporate-hq" aria-label="Putar model 3D interaktif 11 Corporate HQ Atrium">
+                  <img src="assets/media/3d-corporate-hq.webp" width="1280" height="720" alt="Model 3D Blender interior Corporate HQ atrium marmer dan kayu walnut" decoding="sync">
+                  <span class="media-badge-3d">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg>
+                    3D · Putar 360°
+                  </span>
                 </button>
-                <h3 class="work-title">Cupcake 3D</h3>
-                <p class="work-desc">Pembuatan model objek 3D, texturing, pengaturan lighting studio, dan proses rendering produk makanan manis.</p>
+                <h3 class="work-title">Corporate HQ Atrium</h3>
+                <p class="work-desc">Interior kantor korporat 2 lantai dengan lantai marmer, panel kisi walnut, aksen kuningan, meja resepsionis, dan mezzanine.</p>
                 <div class="spec-ledger work-ledger">
-                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">09 / 10 · 3D-02</span></div>
-                  <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Blender · 3D Render</span></div>
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">11 / 16 · 3D-04</span></div>
+                  <div class="spec-row"><span class="spec-key">Spesifikasi</span><span class="spec-val">Blender · 14.208 poly</span></div>
                 </div>
-                <button type="button" class="work-open-link" data-open-work="cupcake-3d">Lihat detail</button>
+                <button type="button" class="work-open-link" data-open-work="corporate-hq">Putar 3D interaktif</button>
               </article>
 
-              <!-- 10 -->
+              <!-- 12 (3D Interactive Interior) -->
               <article class="work-plate work-plate--wide" data-category="3d">
-                <button type="button" class="work-trigger" data-open-work="sepeda-kota" aria-label="Perbesar karya 10 Sepeda Kota">
+                <button type="button" class="work-trigger" data-open-work="city-hall" aria-label="Putar model 3D interaktif 12 Los Santos City Hall">
+                  <img src="assets/media/3d-city-hall.webp" width="1280" height="720" alt="Model 3D Blender interior Los Santos City Hall dengan pilar marmer dan karpet merah" decoding="sync">
+                  <span class="media-badge-3d">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg>
+                    3D · Putar 360°
+                  </span>
+                </button>
+                <h3 class="work-title">Los Santos City Hall</h3>
+                <p class="work-desc">Interior balai kota klasik berkonsep atrium dua lantai dengan pilar marmer, kayu mahoni, tangga karpet merah, dan lambang kota.</p>
+                <div class="spec-ledger work-ledger">
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">12 / 16 · 3D-05</span></div>
+                  <div class="spec-row"><span class="spec-key">Spesifikasi</span><span class="spec-val">Blender · 13.848 poly</span></div>
+                </div>
+                <button type="button" class="work-open-link" data-open-work="city-hall">Putar 3D interaktif</button>
+              </article>
+
+              <!-- 13 (3D Interactive Product) -->
+              <article class="work-plate work-plate--wide" data-category="3d">
+                <button type="button" class="work-trigger" data-open-work="takeaway-bags" aria-label="Putar model 3D interaktif 13 Takeaway Packaging Bags">
+                  <img src="assets/media/3d-takeaway-bags.webp" width="1200" height="800" alt="Model 3D Blender sepasang kemasan kantong makanan takeaway merah dan hitam" decoding="sync">
+                  <span class="media-badge-3d">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg>
+                    3D · Putar 360°
+                  </span>
+                </button>
+                <h3 class="work-title">Takeaway Packaging Bags</h3>
+                <p class="work-desc">Pemodelan dan UV texturing sepasang kemasan kertas makanan F&amp;B (Takeaway Express &amp; Signature Meal) lengkap dengan segel dan struk.</p>
+                <div class="spec-ledger work-ledger">
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">13 / 16 · 3D-06</span></div>
+                  <div class="spec-row"><span class="spec-key">Spesifikasi</span><span class="spec-val">Blender · 928 poly</span></div>
+                </div>
+                <button type="button" class="work-open-link" data-open-work="takeaway-bags">Putar 3D interaktif</button>
+              </article>
+
+              <!-- 14 -->
+              <article class="work-plate work-plate--wide" data-category="3d">
+                <button type="button" class="work-trigger" data-open-work="sepeda-kota" aria-label="Perbesar karya 14 Sepeda Kota">
                   <img src="assets/media/sepeda-kota.webp" width="1280" height="720" alt="Render 3D Blender sepeda gunung merah di atas jalan aspal" decoding="sync">
                 </button>
                 <h3 class="work-title">Sepeda Kota</h3>
                 <p class="work-desc">Pemodelan 3D hard-surface berupa sepeda gunung lengkap dengan detail komponen mekanis dan environment aspal.</p>
                 <div class="spec-ledger work-ledger">
-                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">10 / 10 · 3D-03</span></div>
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">14 / 16 · 3D-07</span></div>
                   <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Blender · Hard Surface</span></div>
                 </div>
                 <button type="button" class="work-open-link" data-open-work="sepeda-kota">Lihat detail</button>
               </article>
+
+              <!-- 15 -->
+              <article class="work-plate work-plate--wide" data-category="3d">
+                <button type="button" class="work-trigger" data-open-work="cupcake-3d" aria-label="Perbesar karya 15 Cupcake 3D">
+                  <img src="assets/media/cupcake-3d.webp" width="1280" height="720" alt="Render 3D Blender objek cupcake merah muda di atas meja ungu" decoding="sync">
+                </button>
+                <h3 class="work-title">Cupcake 3D</h3>
+                <p class="work-desc">Pembuatan model objek 3D, texturing, pengaturan lighting studio, dan proses rendering produk makanan manis.</p>
+                <div class="spec-ledger work-ledger">
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">15 / 16 · 3D-08</span></div>
+                  <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Blender · 3D Render</span></div>
+                </div>
+                <button type="button" class="work-open-link" data-open-work="cupcake-3d">Lihat detail</button>
+              </article>
+
+              <!-- 16 -->
+              <article class="work-plate work-plate--wide" data-category="3d">
+                <button type="button" class="work-trigger work-trigger--remote" data-open-work="remote-epson" aria-label="Perbesar karya 16 Remote Epson">
+                  <img src="assets/media/remote-epson.webp" width="1080" height="1080" alt="Render 3D Blender produk remote proyektor Epson" decoding="sync">
+                </button>
+                <h3 class="work-title">Remote Epson</h3>
+                <p class="work-desc">Model 3D produk elektronik dengan fokus pada presisi geometri tombol, proporsi bodi, dan material plastik matte.</p>
+                <div class="spec-ledger work-ledger">
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">16 / 16 · 3D-09</span></div>
+                  <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Blender · Produk 3D</span></div>
+                </div>
+                <button type="button" class="work-open-link" data-open-work="remote-epson">Lihat detail</button>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Interactive 3D Studio Turntable Workbench (Spectral Tab: Binder Grass #3B7E3A) -->
+        <section id="studio-3d" class="binder-section" aria-labelledby="heading-studio-3d">
+          <div class="binder-inner">
+            <div class="section-bar">
+              <h2 id="heading-studio-3d" class="section-heading">Studio 3D Interaktif</h2>
+              <p class="studio3d-hint-meta">6 Model GLB · Blender 5.3 · Putar 360°, Zoom &amp; Wireframe</p>
+            </div>
+
+            <div class="studio3d-grid">
+              <div class="studio3d-viewport-wrap">
+                <div id="studio3d-stage" class="studio3d-stage">
+                  <img id="studio3d-poster" class="viewer3d-poster" src="assets/media/3d-temple-workshop.webp" width="800" height="450" alt="Pratinjau 3D Blender Temple Workshop" decoding="sync">
+                  <div id="studio3d-overlay" class="viewer3d-overlay">
+                    <button type="button" id="studio3d-activate-btn" class="btn-primary">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg>
+                      Muat Viewport 3D
+                    </button>
+                    <span id="studio3d-status-text" class="viewer3d-status-text" hidden>Memuat model 3D...</span>
+                    <div class="viewer3d-progress-track">
+                      <div id="studio3d-progress-bar" class="viewer3d-progress-bar"></div>
+                    </div>
+                    <p id="studio3d-fallback-note" class="viewer3d-fallback-note" hidden></p>
+                  </div>
+                  <span class="viewer3d-hint">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"></path><path d="M21 3v5h-5"></path></svg>
+                    Drag: Putar 360° · Scroll: Zoom · Klik Kanan: Geser
+                  </span>
+                </div>
+
+                <div class="studio3d-toolbar" role="toolbar" aria-label="Kontrol viewport 3D">
+                  <div class="studio3d-toolbar-group">
+                    <button type="button" id="studio3d-autorotate" class="filter-btn" aria-pressed="true">
+                      <span class="filter-hole" aria-hidden="true"></span>
+                      Auto-Putar
+                    </button>
+                    <button type="button" id="studio3d-wireframe" class="filter-btn" aria-pressed="false">
+                      <span class="filter-hole" aria-hidden="true"></span>
+                      Wireframe
+                    </button>
+                    <button type="button" id="studio3d-reset" class="btn-secondary">Reset Sudut</button>
+                  </div>
+                  <button type="button" id="studio3d-fullscreen" class="btn-secondary">
+                    Layar Penuh
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"></path><path d="M9 21H3v-6"></path><path d="M21 3l-7 7"></path><path d="M3 21l7-7"></path></svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="studio3d-panel">
+                <h3 class="sub-heading">Pilih Model Blender</h3>
+                <div class="model-selector-list" role="group" aria-label="Daftar model 3D interaktif">
+                  <button type="button" class="model-selector-btn" data-studio-model="temple-workshop" aria-pressed="true">
+                    <img class="model-selector-thumb" src="assets/media/3d-temple-workshop.webp" width="800" height="450" alt="" decoding="sync">
+                    <span class="model-selector-info">
+                      <span class="model-selector-name">Temple Workshop</span>
+                      <span class="model-selector-meta">3D-01 · Bangunan · 12.552 poly</span>
+                    </span>
+                    <span class="model-selector-dot" aria-hidden="true"></span>
+                  </button>
+
+                  <button type="button" class="model-selector-btn" data-studio-model="lspd-vinewood" aria-pressed="false">
+                    <img class="model-selector-thumb" src="assets/media/3d-lspd-vinewood.webp" width="1280" height="720" alt="" decoding="sync">
+                    <span class="model-selector-info">
+                      <span class="model-selector-name">LSPD Vinewood HQ</span>
+                      <span class="model-selector-meta">3D-02 · Arsitektur · 13.072 poly</span>
+                    </span>
+                    <span class="model-selector-dot" aria-hidden="true"></span>
+                  </button>
+
+                  <button type="button" class="model-selector-btn" data-studio-model="corporate-hq" aria-pressed="false">
+                    <img class="model-selector-thumb" src="assets/media/3d-corporate-hq.webp" width="1280" height="720" alt="" decoding="sync">
+                    <span class="model-selector-info">
+                      <span class="model-selector-name">Corporate HQ Atrium</span>
+                      <span class="model-selector-meta">3D-04 · Interior · 14.208 poly</span>
+                    </span>
+                    <span class="model-selector-dot" aria-hidden="true"></span>
+                  </button>
+
+                  <button type="button" class="model-selector-btn" data-studio-model="city-hall" aria-pressed="false">
+                    <img class="model-selector-thumb" src="assets/media/3d-city-hall.webp" width="1280" height="720" alt="" decoding="sync">
+                    <span class="model-selector-info">
+                      <span class="model-selector-name">Los Santos City Hall</span>
+                      <span class="model-selector-meta">3D-05 · Interior · 13.848 poly</span>
+                    </span>
+                    <span class="model-selector-dot" aria-hidden="true"></span>
+                  </button>
+
+                  <button type="button" class="model-selector-btn" data-studio-model="takeaway-bags" aria-pressed="false">
+                    <img class="model-selector-thumb" src="assets/media/3d-takeaway-bags.webp" width="1200" height="800" alt="" decoding="sync">
+                    <span class="model-selector-info">
+                      <span class="model-selector-name">Takeaway Packaging Bags</span>
+                      <span class="model-selector-meta">3D-06 · Produk F&amp;B · 928 poly</span>
+                    </span>
+                    <span class="model-selector-dot" aria-hidden="true"></span>
+                  </button>
+
+                  <button type="button" class="model-selector-btn" data-studio-model="street-ped" aria-pressed="false">
+                    <img class="model-selector-thumb" src="assets/media/3d-street-ped.webp" width="480" height="600" alt="" decoding="sync">
+                    <span class="model-selector-info">
+                      <span class="model-selector-name">Street Ped Character</span>
+                      <span class="model-selector-meta">3D-03 · Karakter · 2.712 poly</span>
+                    </span>
+                    <span class="model-selector-dot" aria-hidden="true"></span>
+                  </button>
+                </div>
+
+                <p id="studio3d-active-desc" class="studio3d-active-desc"></p>
+                <div id="studio3d-spec-ledger" class="spec-ledger"></div>
+              </div>
             </div>
           </div>
         </section>
@@ -504,7 +744,7 @@
                     Saya Raihan Alzahran, desainer grafis dan kreator visual berbasis di Bogor (SMK Wikrama) yang berfokus pada Desain Komunikasi Visual, pemodelan 3D Blender, motion graphics, dan penyuntingan video.
                   </p>
                   <p>
-                    Pengalaman Praktik Kerja Lapangan selama 6 bulan di PT Rumah Karya Kreasindo (NACO Indonesia), Jakarta membiasakan saya mengerjakan kampanye visual produk secara disiplin — mulai dari aset media sosial F&amp;B hingga pascaproduksi video yang terstruktur dan siap tayang.
+                    Pengalaman Praktik Kerja Lapangan selama 6 bulan di PT Rumah Karya Kreasindo (NACO Indonesia), Jakarta membiasakan saya mengerjakan kampanye visual produk secara disiplin — mulai dari aset media sosial F&amp;B, pemodelan arsitektur &amp; prop 3D game-ready, hingga pascaproduksi video siap tayang.
                   </p>
                 </div>
               </div>
@@ -518,7 +758,7 @@
                       <span class="software-name">3D Blender</span>
                       <span class="software-role">3D Modeling &amp; Render</span>
                     </div>
-                    <p class="software-detail">Pemodelan objek produk dan hard-surface, texturing material, penataan lighting studio, serta rendering visual.</p>
+                    <p class="software-detail">Pemodelan arsitektur eksterior/interior, karakter low-poly, kemasan produk, UV texturing, lighting studio, hingga export game-ready &amp; WebGL.</p>
                   </div>
 
                   <div class="software-row">
@@ -683,13 +923,13 @@
     </nav>
   </div>
 
-  <!-- Accessible Lightbox Specimen Viewer -->
+  <!-- Accessible Lightbox Specimen Viewer (Images, Video & Interactive 3D GLB) -->
   <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
     <div class="lightbox-dialog">
       <div id="lightbox-stage" class="lightbox-stage"></div>
       <div class="lightbox-sidebar">
         <div class="lightbox-top">
-          <span id="lightbox-counter" class="lightbox-counter">GR-01 · 01 / 10</span>
+          <span id="lightbox-counter" class="lightbox-counter">GR-01 · 01 / 16</span>
           <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Tutup tampilan penuh">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
               <path d="M18 6 6 18"></path>
@@ -699,6 +939,19 @@
         </div>
         <h3 id="lightbox-title" class="lightbox-title">Judul Karya</h3>
         <p id="lightbox-desc" class="lightbox-desc"></p>
+
+        <div id="lightbox-3d-controls" class="lightbox-3d-controls" hidden>
+          <button type="button" id="lb-3d-autorotate" class="filter-btn" aria-pressed="true">
+            <span class="filter-hole" aria-hidden="true"></span>
+            Auto-Putar
+          </button>
+          <button type="button" id="lb-3d-wireframe" class="filter-btn" aria-pressed="false">
+            <span class="filter-hole" aria-hidden="true"></span>
+            Wireframe
+          </button>
+          <button type="button" id="lb-3d-reset" class="btn-secondary">Reset</button>
+        </div>
+
         <div id="lightbox-specs" class="spec-ledger lightbox-specs"></div>
         <div class="lightbox-nav">
           <button type="button" id="lightbox-prev" class="btn-secondary" aria-label="Karya sebelumnya">
@@ -720,6 +973,6 @@
     </div>
   </div>
 
-  <script src="app.js" defer></script>
+  <script type="module" src="app.js"></script>
 </body>
 </html>

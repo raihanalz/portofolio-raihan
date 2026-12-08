@@ -22,6 +22,7 @@ colors:
   rule-strong: "rgba(22, 22, 20, 0.42)"
   plate-well: "#1D1E21"
   stage-obsidian: "#141517"
+  studio3d-stage: "#181A1E"
 typography:
   display:
     fontFamily: "Barlow Condensed, Archivo, sans-serif"
@@ -147,6 +148,11 @@ components:
     textColor: "{colors.ink}"
     rounded: "{rounded.lg}"
     width: "1160px"
+  studio3d-workbench:
+    backgroundColor: "{colors.studio3d-stage}"
+    textColor: "{colors.white}"
+    rounded: "{rounded.md}"
+    height: "480px"
 ---
 
 # Design System: Raihan Alzahran — Studio Spec Binder
@@ -196,7 +202,8 @@ A disciplined print-and-acetate palette separates structural chroma (the seven d
 - **Light Ledger Hairline** (`rgba(22, 22, 20, 0.18)`): 1px internal row separators inside spec ledgers, profile facts, software ledger, mobile drawer links, and lightbox top/bottom bars.
 - **Structural Hairline** (`rgba(22, 22, 20, 0.42)`): 1px section dividers, masthead bottom border, artwork frames, certificate plate borders, secondary button and filter outlines, and right binder-leaf cut edge.
 - **Dark Plate Mat** (`#1D1E21`): Neutral dark backdrop behind specimen shelf and archive artwork images.
-- **Lightbox Stage Black** (`#141517`): High-contrast dark viewing stage for full-resolution image zoom and on-demand video playback.
+- **Lightbox Stage Black** (`#141517`): High-contrast dark viewing stage for full-resolution image zoom, interactive 3D inspection, and on-demand video playback.
+- **Studio 3D Stage Charcoal** (`#181A1E`): Neutral studio charcoal canvas backing the interactive WebGL 3D turntable stage (`#studio-3d`) before and during model loading.
 
 *(Implementation note: `--errata-vermilion: #C9351E` is declared on `:root` as a reserved errata/alert slot with no rendered consumer on the current static site, so it is excluded from active tokens.)*
 
@@ -218,7 +225,7 @@ A disciplined print-and-acetate palette separates structural chroma (the seven d
 
 ### Hierarchy
 - **Display** (Barlow Condensed 700, `clamp(2.35rem, 3.2vw, 3.25rem)`, `line-height: 0.94`, `-0.015em`, uppercase; `1.55rem` single-line `≤640px`): Site masthead title (`h1`).
-- **Headline** (Barlow Condensed 700, `clamp(1.95rem, 2.6vw, 2.45rem)`, `line-height: 1`, `-0.01em`, uppercase): Major binder section titles (`h2`: `Karya Pilihan`, `Sertifikat & Pelatihan`, `Tentang & Keahlian`, `Hubungi Saya`).
+- **Headline** (Barlow Condensed 700, `clamp(1.95rem, 2.6vw, 2.45rem)`, `line-height: 1`, `-0.01em`, uppercase): Major binder section titles (`h2`: `Karya Pilihan`, `Studio 3D Interaktif`, `Sertifikat & Pelatihan`, `Tentang & Keahlian`, `Hubungi Saya`).
 - **Title** (Archivo 700, `1.375rem` / `22px`, `line-height: 1.22`–`1.25`): Archive plate titles, certificate headings, sub-headings, and lightbox titles (`h3`); compact specimen shelf titles step down to `1.02rem`, software titles to `1.0625rem`, and contact values to `1.125rem`.
 - **Body** (Source Serif 4 400, `1.0625rem` / `17px`, `line-height: 1.62`–`1.66`): Biography (`max-width: 62ch`) and contact intro (`max-width: 48ch`); secondary archive/lightbox descriptions sit at `0.96875rem` (`1.56`–`1.58`) and software details at `0.98rem` (`1.55`).
 - **Control** (Archivo 600–700, `0.8125rem`–`0.9375rem`, `+0.03em`–`+0.05em` on uppercase buttons/links): Primary and secondary buttons, discipline filter chips, masthead navigation links (`0.9375rem` sentence case), and inline work detail links.
@@ -232,11 +239,11 @@ A disciplined print-and-acetate palette separates structural chroma (the seven d
 
 Desktop frames the entire document inside a physical open-binder shell (`padding: 8px 48px 8px 0`) revealing an `8px` top/bottom color-board bleed and a `48px` right fore-edge tab rail (`--tab-rail-w: 48px`). Inside the milk-acetate leaf, a fixed `46px` left bound margin (`--spine-gutter-w: 46px`) houses two `20px` punched holes (`46vh` vertical span, `300px`–`460px` clamped) and a rotated vertical colophon, while page content centers inside a `1360px` maximum measure (`32px` desktop horizontal padding).
 
-Sections maintain a crisp `42px` top / `54px` bottom vertical rhythm (`84px` `scroll-margin-top` to clear the `72px` sticky masthead) separated by 1px structural hairlines. The opening first-viewport specimen shelf uses an aspect-proportional 5-column grid (`0.88fr 0.88fr 1.24fr 1.32fr 1.32fr`, `16px` gap, `244px` uniform plate height) so `4:5` posters sit natively beside `16:9` 3D renders and documentary plates without destructive cropping. Below, the 10-work archive uses a 6-column CSS grid (`30px` row / `24px` column gap) where vertical/square plates span 2 columns and `16:9` wide plates span 3 columns; discipline filters dynamically re-proportion the grid (`grafis`: 3-up + 2/4 asymmetric row; `3d`: symmetric 3-up at `4:3`; `video`: matched 2-up at `16:10`). Certificates arrange in a 2-column grid (`28px` gap), while Tentang and Kontak share an asymmetric `5fr / 7fr` editorial spread (`44px` gap).
+Sections maintain a crisp `42px` top / `54px` bottom vertical rhythm (`96px` `scroll-margin-top` to clear the `72px` sticky masthead cleanly) separated by 1px structural hairlines. The opening first-viewport specimen shelf uses an aspect-proportional 5-column grid (`0.88fr 0.88fr 1.24fr 1.32fr 1.32fr`, `16px` gap, `244px` uniform plate height) so `4:5` posters sit natively beside `16:9` interactive 3D architecture plates (`Temple Workshop`, `LSPD Vinewood HQ`) and documentary plates without destructive cropping. Below, the 16-work archive uses a 6-column CSS grid (`30px` row / `24px` column gap) where vertical/square plates span 2 columns and `16:9` wide plates span 3 columns; discipline filters dynamically re-proportion the grid (`grafis`: 3-up + 2/4 asymmetric row; `3d`: symmetric 3×3 9-item grid at `4:3`; `video`: matched 2-up at `16:10`). Directly below the archive sits the **Studio 3D Interaktif** workbench (`minmax(0, 1.45fr) minmax(300px, 0.85fr)`, `28px` gap) pairing a `480px` live Three.js WebGL turntable stage with a 6-model hairline selector and technical spec ledger. Certificates arrange in a 2-column grid (`28px` gap), while Tentang and Kontak share an asymmetric `5fr / 7fr` editorial spread (`44px` gap).
 
 **Responsive Breakpoints:**
 - **`≤1180px` (`lg`):** Specimen shelf reflows to 3 equal columns (`230px` media height); certificate plates stack thumbnail over metadata (`1fr`).
-- **`≤960px` (`md`):** Physical spine gutter and right tab rail collapse (`0px`, `display: none`); the leaf goes full-bleed with a `4px solid var(--board-active)` top band on the `60px` masthead; the horizontal `.mobile-tab-strip`, drawer toggle, and `.mobile-shelf-bar` activate; all archive filter views normalize to 2 columns; certificates, about spread, contact grid, and lightbox dialog stack to 1 column; inner horizontal padding tightens to `20px`.
+- **`≤960px` (`md`):** Physical spine gutter and right tab rail collapse (`0px`, `display: none`); the outer square `.binder-shell` carries a `4px solid var(--board-active)` top band above the `60px` masthead; the horizontal `.mobile-tab-strip`, drawer toggle, and `.mobile-shelf-bar` activate; all archive filter views normalize to 2 columns; the Studio 3D workbench, certificates, about spread, contact grid, and lightbox dialog stack to 1 column; inner horizontal padding tightens to `20px`.
 - **`≤640px` (`sm`):** Inner padding tightens to `16px`; masthead height drops to `56px` with a shortened `"WhatsApp"` CTA label; the specimen shelf converts into a horizontal `scroll-snap-type: x mandatory` rail (`84%` card width, `280px` tall); archive plates stack to 1 column (`24px` gap); software ledger condenses from 3 columns (`36px 195px 1fr`) to 2 (`32px 1fr`); section padding tightens to `32px 0 38px`.
 
 ### Named Rules
@@ -289,15 +296,16 @@ Every interactive surface feels tactile, crisp, and ink-bordered—closer to tab
 - **Credential Tags:** Inline verification links (`4px` radius, `6px 11px` padding, `rgba(255, 255, 255, 0.58)` fill, structural hairline border, JetBrains Mono `0.75rem`) linking directly to `#sertifikat`; hover crisps to `#FFFFFF` fill and `#161614` border.
 
 ### Cards / Containers
-- **Specimen Lead & Archive Plates:** Frameless editorial columns anchored by a top structural hairline (`14px` top padding on archive plates), containing a `6px`-rounded dark plate well (`#1D1E21`, `1px` border, `0 2px 6px` shadow), corner mono index badge (`GR-04`) or dark video duration badge (`06:32`), Archivo title, optional Source Serif 4 description, hairline `spec-ledger` rows, and an underlined uppercase trigger button (`Lihat detail` / `Putar video`). Plate containers nudge `-2px` to `-3px` on hover in `90ms steps(2, end)` while inner images scale smoothly (`1.025–1.03`, `240ms ease-out`).
+- **Specimen Lead & Archive Plates:** Frameless editorial columns anchored by a top structural hairline (`14px` top padding on archive plates), containing a `6px`-rounded dark plate well (`#1D1E21`, `1px` border, `0 2px 6px` shadow), corner mono index badge (`GR-04`, `3D-01`), Binder Grass `3D · 360°` / `3D · Putar 360°` interactive badge (`#3B7E3A`, white ink) or dark video duration badge (`06:32`), Archivo title, optional Source Serif 4 description, hairline `spec-ledger` rows, and an underlined uppercase trigger button (`Lihat detail` / `Putar 3D interaktif` / `Putar video`). Plate containers nudge `-2px` to `-3px` on hover in `90ms steps(2, end)` while inner images scale smoothly (`1.025–1.03`, `240ms ease-out`).
+- **Studio 3D Interaktif Workbench:** Two-column interactive inspection bench (`1.45fr / 0.85fr`) pairing a `480px` (`310px ≤640px`) Three.js WebGL turntable stage (`#181A1E`, `6px` radius, `1px` structural border, lazy-loaded via IntersectionObserver or click, with procedural `RoomEnvironment` IBL, ACESFilmic tone mapping, interior inside-atrium camera presets for `Corporate HQ Atrium` & `Los Santos City Hall`, and `Auto-Putar` / `Wireframe` / `Reset Sudut` / `Layar Penuh` controls) beside a 6-model hairline selector list with studio poster thumbnails, Binder Grass active indicator dot, editorial description, and technical spec ledger (`Tipe`, `Poligon`, `Dimensi`, `Ukuran GLB`, `Software`).
 - **Certificate Plates:** Enclosed 2-column horizontal plates (`230px` thumbnail column + flexible body, `18px` padding, `6px` radius, Vellum Lift fill, 1px structural border) framing a `4:3` white-matted document zoom trigger beside Archivo title, serif issuer, and a bottom-aligned hairline metadata ledger; stacks to 1 column below `1180px`.
 
 ### Navigation
-- **Sticky Binder Masthead:** Full-width `72px` (`60px ≤960px`, `56px ≤640px`) opaque solved-acetate bar (`--leaf-solid`) with 1px bottom structural border. Carries condensed uppercase `h1`, vertical-hairline-separated mono metadata (`DKV · Bogor · Ex-PKL NACO Jakarta`), four Archivo 600 section links (`Karya`, `Sertifikat`, `Tentang`, `Kontak`) with `2px solid #161614` active/hover bottom underlines, and the primary WhatsApp CTA. Below `960px`, collapses nav links into a flush expandable drawer (`38×38px` menu button) and adds a scrollable horizontal color tab strip.
+- **Sticky Binder Masthead:** Full-width `72px` (`60px ≤960px`, `56px ≤640px`) opaque solved-acetate bar (`--leaf-solid`) with 1px bottom structural border. Carries condensed uppercase `h1`, vertical-hairline-separated mono metadata (`DKV · Bogor · Ex-PKL NACO Jakarta`), five Archivo 600 section links (`Karya`, `Studio 3D`, `Sertifikat`, `Tentang`, `Kontak`) with `2px solid #161614` active/hover bottom underlines, and the primary WhatsApp CTA. Below `960px`, collapses nav links into a flush expandable drawer (`38×38px` menu button) and adds a scrollable horizontal color tab strip.
 - **Fore-Edge Spectral Divider Tabs:** Fixed `54px` right rail housing seven vertical-rl stepped buttons (`Karya`, `Grafis`, `3D`, `Video`, `Sertifikat`, `Tentang`, `Kontak`) weighted by `flex: 1.5 / 1.2 / 1` (`xl / lg / md`), `8px` right corners, colored by the seven-board spectral wheel. Inactive tabs tuck `6px` inward; hover nudges `4px` right; active tab extends flush (`margin-left: 0; margin-right: 0`) with boosted shadow and `aria-current="true"`.
 
 ### Accessible Binder Lightbox
-- **Layout & Behavior:** Fixed modal overlay (`rgba(20, 20, 18, 0.86)` scrim) housing a `1160px`-max 2-column dialog (`1fr / 316px`, `8px` radius, `1px solid #161614` border, `0 24px 60px` shadow): a dark obsidian media stage (`#141517`) displaying contained full-res images or on-demand `<video controls playsinline>` beside an opaque `--leaf-solid` metadata sidebar with mono counter (`GR-01 · 01 / 10`), `36×36px` close button (hover fills Chrome Yellow), title, serif description, dynamic hairline spec rows, and equal-width `Sebelumnya / Berikutnya` secondary buttons. Traps `Tab` focus, closes on `Escape` or backdrop click, navigates on `ArrowLeft` / `ArrowRight`, pauses/clears video on close, and restores focus to the opener.
+- **Layout & Behavior:** Fixed modal overlay (`rgba(20, 20, 18, 0.86)` scrim) housing a `1160px`-max 2-column dialog (`1fr / 316px`, `8px` radius, `1px solid #161614` border, `0 24px 60px` shadow): a dark obsidian media stage (`#141517`) displaying contained full-res images, live interactive WebGL 3D GLB viewports (with `Auto-Putar`, `Wireframe`, `Reset Sudut` controls and automatic background-stage pause/GPU disposal), or on-demand `<video controls playsinline>` beside an opaque `--leaf-solid` metadata sidebar with mono counter (`3D-01 · 04 / 16`), `36×36px` close button (hover fills Chrome Yellow), title, serif description, dynamic hairline spec rows, and equal-width `Sebelumnya / Berikutnya` secondary buttons. Traps `Tab` focus, closes on `Escape` or backdrop click, navigates on `ArrowLeft` / `ArrowRight`, disposes WebGL resources and pauses video on close, and restores focus to the opener.
 
 ## Do's and Don'ts
 
