@@ -1,869 +1,725 @@
 <!DOCTYPE html>
-<html lang="id" class="scroll-smooth">
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raihan Alzahran — Portofolio Desainer Grafis, 3D Blender &amp; Kreator Video</title>
+  <meta name="description" content="Portofolio visual Raihan Alzahran, desainer grafis, 3D Blender artist, dan kreator video asal Bogor dengan pengalaman PKL 6 bulan di PT Rumah Karya Kreasindo (NACO Jakarta).">
 
-    <meta property="og:title" content="Portofolio Raihan Alzahran | Desainer Grafis & Kreator Visual" />
-    <meta property="og:description" content="Portofolio visual Raihan Alzahran, desainer grafis dan kreator multimedia yang berfokus pada Desain Komunikasi Visual, animasi, dan pemodelan 3D." />
-    <meta property="og:url" content="https://portofolio.reyhanzz.xyz" />
-    <meta property="og:image" content="https://portofolio.reyhanzz.xyz/image/share-preview.jpg" />
-    <meta property="og:type" content="website" />
+  <meta property="og:title" content="Raihan Alzahran — Desainer Grafis, 3D &amp; Kreator Video">
+  <meta property="og:description" content="Karya desain kampanye media sosial, pemodelan 3D Blender, motion graphics, dan penyuntingan dokumenter oleh Raihan Alzahran.">
+  <meta property="og:url" content="https://portofolio.reyhanzz.xyz">
+  <meta property="og:image" content="https://portofolio.reyhanzz.xyz/image/share-preview.jpg">
+  <meta property="og:image:alt" content="Pratinjau portofolio Studio Spec Binder Raihan Alzahran">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#E6B830">
 
-    <title>Portofolio | Raihan Alzahran</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <!-- Font Space Grotesk sangat cocok untuk Neo-Brutalism -->
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700;900&display=swap" rel="stylesheet">
-    
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['"Space Grotesk"', 'sans-serif'],
-                    },
-                    colors: {
-                        neo: {
-                            bg: '#fdf3e7',     
-                            yellow: '#fde047',
-                            pink: '#f9a8d4',
-                            cyan: '#67e8f9',
-                            green: '#86efac',
-                            purple: '#d8b4fe',
-                            orange: '#fb923c',
-                            red: '#f87171'
-                        }
-                    },
-                    boxShadow: {
-                        'neo': '8px 8px 0px 0px rgba(0,0,0,1)',
-                        'neo-hover': '16px 16px 0px 0px rgba(0,0,0,1)',
-                        'neo-sm': '4px 4px 0px 0px rgba(0,0,0,1)',
-                        'neo-white': '8px 8px 0px 0px rgba(255,255,255,1)',
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        body {
-            color: #000000;
-            background-color: #fdf3e7;
-            /* Pola titik-titik retro */
-            background-image: radial-gradient(#000000 1.5px, transparent 1.5px);
-            background-size: 24px 24px;
-        }
-
-        /* Tekstur Noise ala Retro TV */
-        .bg-noise {
-            position: fixed;
-            top: 0; left: 0; width: 100vw; height: 100vh;
-            pointer-events: none;
-            z-index: 9999;
-            opacity: 0.04;
-            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
-        }
-
-        /* --- Transisi Bouncy (Membal/Pegas agar tidak kaku) --- */
-        .neo-transition {
-            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-        }
-
-        /* --- Kelas Dasar Neobrutalism --- */
-        .neo-card {
-            background-color: #ffffff;
-            border: 4px solid #000000;
-            box-shadow: 8px 8px 0px 0px #000000;
-        }
-        
-        .neo-card:hover {
-            transform: translate(-8px, -8px) rotate(-1deg);
-            box-shadow: 16px 16px 0px 0px #000000;
-        }
-
-        /* Efek goyang pada gambar di dalam kartu */
-        .neo-card img, .neo-card video {
-            transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
-        }
-        .neo-card:hover img, .neo-card:hover video {
-            transform: scale(1.05) rotate(2deg) !important;
-        }
-
-        /* Tombol Neo */
-        .neo-btn {
-            border: 4px solid #000000;
-            box-shadow: 6px 6px 0px 0px #000000;
-            font-weight: 900;
-            color: #000000;
-            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-        }
-        .neo-btn:hover {
-            transform: translate(-4px, -4px) scale(1.02);
-            box-shadow: 10px 10px 0px 0px #000000;
-        }
-        .neo-btn:active {
-            transform: translate(6px, 6px) scale(0.98) !important;
-            box-shadow: 0px 0px 0px 0px #000000 !important;
-        }
-
-        .nav-neo {
-            background-color: #ffffff;
-            border-bottom: 4px solid #000000;
-        }
-
-        /* --- Animasi Mengambang & Berputar --- */
-        @keyframes float-bounce {
-            0%, 100% { transform: translateY(0) rotate(-2deg); }
-            50% { transform: translateY(-20px) rotate(3deg); }
-        }
-        .hero-float {
-            animation: float-bounce 4s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
-        }
-
-        @keyframes spin-slow {
-            100% { transform: rotate(360deg); }
-        }
-        .spin-slow {
-            animation: spin-slow 10s linear infinite;
-        }
-
-        /* --- Running Text (Marquee) Khas Brutalism --- */
-        .marquee-wrapper {
-            background-color: #fde047;
-            border-top: 4px solid #000000;
-            border-bottom: 4px solid #000000;
-            padding: 12px 0;
-            overflow: hidden;
-            white-space: nowrap;
-            display: flex;
-            align-items: center;
-        }
-        .marquee-content {
-            display: inline-block;
-            font-size: 1.5rem;
-            font-weight: 900;
-            text-transform: uppercase;
-            animation: marquee 15s linear infinite;
-        }
-        .marquee-wrapper.reverse .marquee-content {
-            animation: marquee-reverse 15s linear infinite;
-            background-color: #f9a8d4;
-        }
-        @keyframes marquee {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-50%); }
-        }
-        @keyframes marquee-reverse {
-            0% { transform: translateX(-50%); }
-            100% { transform: translateX(0); }
-        }
-
-        /* Custom Scrollbar */
-        ::-webkit-scrollbar { width: 16px; }
-        ::-webkit-scrollbar-track { background: #fdf3e7; border-left: 4px solid #000; }
-        ::-webkit-scrollbar-thumb { background: #fb923c; border: 4px solid #000; border-right: none; border-top: none; border-bottom: none; }
-        ::-webkit-scrollbar-thumb:hover { background: #f9a8d4; }
-        
-        /* Proteksi Gambar */
-        img, video {
-            -webkit-user-drag: none;
-            -khtml-user-drag: none;
-            -moz-user-drag: none;
-            -o-user-drag: none;
-            user-select: none;
-            -moz-user-select: none;
-            -webkit-user-select: none;
-            -ms-user-select: none;
-        }
-
-        .zoom-cursor { cursor: zoom-in; }
-    </style>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body class="antialiased selection:bg-black selection:text-neo-yellow overflow-x-hidden">
+<body id="top">
+  <a href="#utama" class="skip-link">Langsung ke isi utama</a>
 
-    <!-- Efek Noise TV Vintage overlay -->
-    <div class="bg-noise"></div>
+  <div class="binder-shell">
+    <!-- Left Binder Margin: Two Physical Punch Holes & Spine Colophon -->
+    <aside class="binder-spine" aria-hidden="true">
+      <div class="punch-holes">
+        <span class="punch-hole"></span>
+        <span class="punch-hole"></span>
+      </div>
+      <span class="spine-colophon">RAIHAN ALZAHRAN · STUDIO SPEC 2026</span>
+    </aside>
 
-    <!-- Navigasi -->
-    <nav class="fixed w-full z-50 nav-neo transition-all duration-300">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-20">
-                <div class="flex-shrink-0 neo-transition hover:scale-110 hover:rotate-3">
-                    <a href="#beranda" class="text-3xl font-black tracking-tighter">Raihan.</a>
-                </div>
-                <div id="nav-menu" class="hidden md:flex space-x-4 lg:space-x-8">
-                    <a href="#beranda" class="text-black hover:bg-neo-pink px-4 py-1 transition-all duration-300 text-lg font-bold uppercase border-4 border-transparent hover:border-black hover:shadow-neo-sm hover:-translate-y-1">Beranda</a>
-                    <a href="#profil" class="text-black hover:bg-neo-cyan px-4 py-1 transition-all duration-300 text-lg font-bold uppercase border-4 border-transparent hover:border-black hover:shadow-neo-sm hover:-translate-y-1">Tentang</a>
-                    <a href="#keahlian" class="text-black hover:bg-neo-green px-4 py-1 transition-all duration-300 text-lg font-bold uppercase border-4 border-transparent hover:border-black hover:shadow-neo-sm hover:-translate-y-1">Keahlian</a>
-                    <a href="#karya" class="text-black hover:bg-neo-yellow px-4 py-1 transition-all duration-300 text-lg font-bold uppercase border-4 border-transparent hover:border-black hover:shadow-neo-sm hover:-translate-y-1">Karya</a>
-                    <a href="#sertifikat" class="text-black hover:bg-neo-purple px-4 py-1 transition-all duration-300 text-lg font-bold uppercase border-4 border-transparent hover:border-black hover:shadow-neo-sm hover:-translate-y-1">Sertif</a>
-                    <a href="#kontak" class="text-black hover:bg-neo-orange px-4 py-1 transition-all duration-300 text-lg font-bold uppercase border-4 border-transparent hover:border-black hover:shadow-neo-sm hover:-translate-y-1">Kontak</a>
-                </div>
-                <div class="md:hidden flex items-center">
-                    <button class="text-black bg-neo-yellow border-4 border-black p-1 shadow-[4px_4px_0_0_#000] active:translate-y-1 active:translate-x-1 active:shadow-none transition-all" id="mobile-menu-btn">
-                        <i data-lucide="menu" class="w-8 h-8 stroke-[3]"></i>
-                    </button>
-                </div>
+    <!-- Main Milk-Acetate Reading Leaf -->
+    <div class="binder-leaf">
+      <header class="masthead">
+        <div class="binder-inner">
+          <div class="masthead-bar">
+            <div class="identity-block">
+              <h1 class="site-title"><a href="#top">Raihan Alzahran</a></h1>
+              <p class="identity-meta">DKV · Bogor · Ex-PKL NACO Jakarta</p>
             </div>
-        </div>
-    </nav>
 
-    <!-- Hero Section -->
-    <section id="beranda" class="relative pt-32 pb-16 lg:pt-48 lg:pb-24">
-        <!-- Elemen Dekoratif Mengambang -->
-        <svg class="absolute top-40 left-10 w-20 h-20 text-neo-orange spin-slow z-0" viewBox="0 0 24 24" fill="currentColor" stroke="black" stroke-width="2">
-            <path d="M12 2L15 9L22 12L15 15L12 22L9 15L2 12L9 9L12 2Z"></path>
-        </svg>
-        <svg class="absolute bottom-10 right-20 w-24 h-24 text-neo-purple spin-slow z-0" style="animation-direction: reverse; animation-duration: 8s;" viewBox="0 0 24 24" fill="currentColor" stroke="black" stroke-width="2">
-            <path d="M12 2L15 9L22 12L15 15L12 22L9 15L2 12L9 9L12 2Z"></path>
-        </svg>
-        <div class="absolute top-20 right-1/4 w-12 h-12 bg-neo-cyan border-4 border-black rounded-full hero-float" style="animation-delay: 1s;"></div>
-
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-24">
-                
-                <!-- Kolom Teks (Dibalik posisinya agar lebih eye-catching) -->
-                <div class="flex-1 text-center lg:text-left relative order-2 lg:order-1">
-                    <div class="inline-flex items-center gap-2 px-4 py-2 bg-neo-green border-4 border-black text-sm font-black text-black mb-8 shadow-neo-sm -rotate-3 neo-transition hover:rotate-3 cursor-default" data-aos="zoom-in">
-                        <i data-lucide="zap" class="w-5 h-5 fill-yellow-400"></i>
-                        Kreator Visual & Desainer Grafis
-                    </div>
-                
-                    <h1 class="text-6xl md:text-8xl lg:text-[6rem] font-black tracking-tighter mb-6 leading-[0.9] uppercase text-black" data-aos="fade-up" data-aos-delay="100">
-                        Hai, Saya <br/>
-                        <span class="bg-neo-yellow px-4 py-1 border-4 border-black inline-block mt-4 shadow-neo -rotate-2 hover:rotate-2 neo-transition cursor-default text-black">Raihan<br>Alzahran</span>
-                    </h1>
-                
-                    <p class="text-xl font-bold mb-10 leading-relaxed max-w-2xl mx-auto lg:mx-0 bg-white p-5 border-4 border-black shadow-neo" data-aos="fade-up" data-aos-delay="200">
-                         Berfokus pada solusi <span class="bg-neo-pink px-2 border-2 border-black inline-block -rotate-2">Desain Komunikasi Visual</span>, karya desain modern, animasi, dan pemodelan 3D yang berani beda!
-                    </p>
-                
-                    <div class="flex flex-col sm:flex-row justify-center lg:justify-start items-center gap-6 w-full" data-aos="fade-up" data-aos-delay="300">
-                        <a href="#karya" class="w-full sm:w-auto px-10 py-5 bg-neo-cyan neo-btn flex items-center justify-center gap-3 text-xl uppercase">
-                            Lihat Portofolio
-                            <i data-lucide="arrow-right" class="w-6 h-6 stroke-[3]"></i>
-                        </a>
-                        <div class="flex gap-4">
-                            <a href="http://wa.me/+628816892530" target="_blank" class="p-4 bg-neo-green neo-btn flex items-center justify-center" title="WhatsApp">
-                                <i data-lucide="message-circle" class="w-8 h-8 stroke-[3]"></i>
-                            </a>
-                            <a href="https://www.instagram.com/rey.hanzz31/" target="_blank" class="p-4 bg-neo-pink neo-btn flex items-center justify-center" title="Instagram">
-                                <svg class="w-8 h-8 stroke-[3] stroke-black" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
-                                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
-                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Kolom Foto -->
-                <div class="flex-1 flex justify-center relative group order-1 lg:order-2" data-aos="zoom-in-left">
-                    <div class="relative w-72 h-72 md:w-[400px] md:h-[400px] lg:w-[480px] lg:h-[480px] hero-float">
-                        <!-- Tumpukan Kotak Warna-Warni ala Neo-Brutalism -->
-                        <div class="absolute inset-0 bg-neo-cyan border-4 border-black translate-x-8 translate-y-8 rounded-2xl neo-transition group-hover:translate-x-12 group-hover:translate-y-12"></div>
-                        <div class="absolute inset-0 bg-neo-pink border-4 border-black -translate-x-4 -translate-y-4 rounded-2xl neo-transition group-hover:-translate-x-8 group-hover:-translate-y-8"></div>
-                        <img src="image/foto_saya.jpg" alt="Foto Raihan Alzahran" draggable="false" class="relative z-10 w-full h-full object-cover border-4 border-black rounded-2xl bg-white shadow-neo select-none pointer-events-none neo-transition group-hover:scale-105 group-hover:-rotate-2">
-                        
-                        <!-- Badge melayang di atas foto -->
-                        <div class="absolute -bottom-6 -left-6 bg-neo-yellow border-4 border-black px-4 py-2 font-black text-xl shadow-neo rotate-6 z-20 neo-transition group-hover:rotate-12 group-hover:scale-110">
-                            * CREATIVE *
-                        </div>
-                    </div>
-                </div>
-
+            <div class="masthead-nav-group">
+              <nav class="masthead-nav" aria-label="Navigasi utama">
+                <a href="#karya" aria-current="location">Karya</a>
+                <a href="#sertifikat">Sertifikat</a>
+                <a href="#tentang">Tentang</a>
+                <a href="#kontak">Kontak</a>
+              </nav>
+              <div class="masthead-actions">
+                <a
+                  href="https://wa.me/628816892530"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-primary"
+                >
+                  <span class="btn-primary-label-full">Hubungi WhatsApp</span>
+                  <span class="btn-primary-label-short" aria-hidden="true">WhatsApp</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </a>
+                <button
+                  type="button"
+                  id="mobile-menu-toggle"
+                  class="mobile-menu-toggle"
+                  aria-expanded="false"
+                  aria-controls="mobile-drawer"
+                  aria-label="Buka menu navigasi"
+                >
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+                    <path d="M4 7h16"></path>
+                    <path d="M4 12h16"></path>
+                    <path d="M4 17h16"></path>
+                  </svg>
+                </button>
+              </div>
             </div>
+          </div>
         </div>
-    </section>
 
-    <!-- Marquee Running Text -->
-    <div class="marquee-wrapper">
-        <div class="marquee-content">
-            ✦ OPEN FOR COMMISSION ✦ GRAPHIC DESIGN ✦ 3D MODELING ✦ MOTION GRAPHICS ✦ VIDEO EDITING ✦ VISUAL COMMUNICATION ✦ BRANDING ✦ OPEN FOR COMMISSION ✦ GRAPHIC DESIGN ✦ 3D MODELING ✦ MOTION GRAPHICS ✦ VIDEO EDITING ✦ VISUAL COMMUNICATION ✦ BRANDING ✦
+        <!-- Mobile Flush Navigation Drawer -->
+        <div id="mobile-drawer" class="mobile-drawer">
+          <nav class="mobile-drawer-links" aria-label="Navigasi seluler">
+            <a href="#karya">Karya Pilihan <span>10</span></a>
+            <a href="#sertifikat">Sertifikat &amp; Pelatihan <span>04</span></a>
+            <a href="#tentang">Tentang &amp; Keahlian <span>05</span></a>
+            <a href="#kontak">Kontak &amp; Kolaborasi <span>03</span></a>
+          </nav>
+          <a
+            href="https://wa.me/628816892530"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-primary"
+            style="width: 100%;"
+          >
+            Hubungi via WhatsApp
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
         </div>
-    </div>
-    <div class="marquee-wrapper reverse" style="border-top: none; background-color: #67e8f9;">
-        <div class="marquee-content" style="animation-direction: reverse;">
-            CREATE BOLD SHIT ✦ NO BORING DESIGN ✦ BREAK THE RULES ✦ MAKE IT POP ✦ OUT OF THE BOX ✦ CREATE BOLD SHIT ✦ NO BORING DESIGN ✦ BREAK THE RULES ✦ MAKE IT POP ✦ OUT OF THE BOX ✦ CREATE BOLD SHIT ✦ NO BORING DESIGN ✦ BREAK THE RULES ✦
+
+        <!-- Mobile Stepped Color Divider Tabs (Spectral Progression) -->
+        <div class="mobile-tab-strip" role="region" aria-label="Tab indeks kategori">
+          <div class="mobile-tab-strip-inner">
+            <button type="button" class="mobile-tab is-active" data-tab="karya" aria-pressed="true">Karya</button>
+            <button type="button" class="mobile-tab" data-tab="grafis" aria-pressed="false">Grafis</button>
+            <button type="button" class="mobile-tab" data-tab="3d" aria-pressed="false">3D</button>
+            <button type="button" class="mobile-tab" data-tab="video" aria-pressed="false">Video</button>
+            <button type="button" class="mobile-tab" data-tab="sertifikat" aria-pressed="false">Sertifikat</button>
+            <button type="button" class="mobile-tab" data-tab="tentang" aria-pressed="false">Tentang</button>
+            <button type="button" class="mobile-tab" data-tab="kontak" aria-pressed="false">Kontak</button>
+          </div>
         </div>
-    </div>
+      </header>
 
-    <!-- Profil Section -->
-    <section id="profil" class="py-24 relative bg-white border-b-4 border-black">
-        <div class="absolute top-0 right-0 w-32 h-32 bg-neo-green border-b-4 border-l-4 border-black rounded-bl-full z-0"></div>
-
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-                <div class="bg-neo-purple p-8 md:p-10 border-4 border-black shadow-neo neo-transition hover:-translate-y-2 hover:rotate-1" data-aos="fade-right">
-                    <div class="flex items-center gap-4 mb-8">
-                        <div class="bg-neo-yellow p-3 border-4 border-black shadow-neo-sm rotate-6 neo-transition hover:-rotate-6">
-                            <i data-lucide="user" class="w-10 h-10 text-black stroke-[3]"></i>
-                        </div>
-                        <h2 class="text-5xl md:text-6xl font-black uppercase text-white drop-shadow-[3px_3px_0_rgba(0,0,0,1)]" style="-webkit-text-stroke: 2px black;">Tentang Saya</h2>
-                    </div>
-                    <p class="text-black font-bold leading-relaxed text-lg mb-6 bg-white p-5 border-4 border-black shadow-neo-sm neo-transition hover:translate-x-2">
-                        Halo! Saya Raihan Alzahran, desainer grafis dan kreator visual yang berfokus pada <span class="bg-neo-yellow px-2 border-2 border-black inline-block rotate-2">Desain Komunikasi Visual</span>. Saya memiliki antusiasme tinggi dalam mengeksplorasi dunia digital kreatif, mulai dari pengolahan citra hingga multimedia.
-                    </p>
-                    <p class="text-black font-bold leading-relaxed text-lg bg-white p-5 border-4 border-black shadow-neo-sm neo-transition hover:translate-x-2">
-                        Pengalaman dan pembelajaran yang saya jalani membekali saya dengan kedisiplinan serta kemampuan teknis untuk menghasilkan karya visual yang profesional, menarik, dan pastinya solutif.
-                    </p>
-                </div>
-
-                <div class="grid grid-cols-2 gap-6">
-                    <div class="p-8 bg-neo-yellow neo-card neo-transition text-center cursor-default hover:rotate-3" data-aos="zoom-in" data-aos-delay="100">
-                        <h4 class="text-black font-black uppercase text-2xl mb-4 border-b-4 border-black pb-2">Profesi</h4>
-                        <p class="text-xl font-bold mt-2">Desainer Grafis</p>
-                    </div>
-                    <div class="p-8 bg-neo-cyan neo-card neo-transition text-center cursor-default hover:-rotate-3" data-aos="zoom-in" data-aos-delay="200">
-                        <h4 class="text-black font-black uppercase text-2xl mb-4 border-b-4 border-black pb-2">Spesialisasi</h4>
-                        <p class="text-xl font-bold mt-2">Desain K.V.</p>
-                    </div>
-                    <div class="p-8 bg-neo-pink neo-card neo-transition text-center cursor-default hover:rotate-3" data-aos="zoom-in" data-aos-delay="300">
-                        <h4 class="text-black font-black uppercase text-2xl mb-4 border-b-4 border-black pb-2">Status</h4>
-                        <p class="text-xl font-bold mt-2">Aktif Berkarya</p>
-                    </div>
-                    <div class="p-8 bg-neo-green neo-card neo-transition text-center cursor-default hover:-rotate-3" data-aos="zoom-in" data-aos-delay="400">
-                        <h4 class="text-black font-black uppercase text-2xl mb-4 border-b-4 border-black pb-2">Lokasi</h4>
-                        <p class="text-xl font-bold mt-2">Bogor, ID</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Keahlian Section -->
-    <section id="keahlian" class="py-24 relative bg-neo-bg">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-20 relative" data-aos="fade-down">
-                <svg class="absolute -top-12 left-1/4 w-16 h-16 text-neo-pink spin-slow hidden md:block" viewBox="0 0 24 24" fill="currentColor" stroke="black" stroke-width="2">
-                    <path d="M12 2L15 9L22 12L15 15L12 22L9 15L2 12L9 9L12 2Z"></path>
+      <main id="utama">
+        <!-- Opening First-Viewport Specimen Shelf (Aspect-Proportional Uncropped Row) -->
+        <section class="featured-shelf" aria-label="Sorotan karya pilihan">
+          <div class="binder-inner">
+            <div class="mobile-shelf-bar">
+              <p class="mobile-subline">DKV · Bogor · Ex-PKL NACO</p>
+              <span class="mobile-scroll-cue" aria-hidden="true">
+                Geser 5 sorotan
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
                 </svg>
-                <span class="bg-neo-cyan border-4 border-black px-5 py-2 font-black text-xl uppercase inline-block mb-4 shadow-neo-sm rotate-2 neo-transition hover:-rotate-2">Tech Stack</span>
-                <br>
-                <h2 class="text-5xl md:text-7xl font-black uppercase bg-white inline-block px-8 py-3 border-4 border-black shadow-neo -rotate-2 neo-transition hover:rotate-0">Skill Software</h2>
+              </span>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
-                <div class="p-8 bg-neo-orange neo-card neo-transition flex flex-col cursor-default group" data-aos="zoom-in-up" data-aos-delay="100">
-                    <div class="w-20 h-20 bg-white border-4 border-black flex items-center justify-center mb-6 shadow-neo-sm rotate-3 neo-transition group-hover:-rotate-12 group-hover:scale-110">
-                        <i data-lucide="box" class="w-10 h-10 text-black stroke-[3]"></i>
-                    </div>
-                    <h3 class="text-3xl font-black mb-4 uppercase">3D Blender</h3>
-                    <p class="text-black font-bold text-lg leading-relaxed bg-white p-4 border-4 border-black mt-auto shadow-neo-sm">Pemodelan objek 3D, rendering, dan pengaturan environment visual.</p>
+            <div class="featured-grid">
+              <button type="button" class="specimen-lead" data-open-work="gofress-lite" aria-label="Buka detail karya Gofress Just Lite &amp; Lit!">
+                <div class="specimen-media">
+                  <span class="specimen-index">GR-04</span>
+                  <img src="assets/media/gofress-lite.webp" width="1080" height="1350" alt="Desain ilustrasi karakter dan promosi Gofress Just Lite &amp; Lit!" fetchpriority="high" decoding="sync">
                 </div>
+                <span class="specimen-title">Gofress Just Lite &amp; Lit!</span>
+                <div class="spec-ledger">
+                  <div class="spec-row"><span class="spec-key">Medium</span><span class="spec-val">Ilustrasi</span></div>
+                  <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Photoshop</span></div>
+                  <div class="spec-row"><span class="spec-key">Konteks</span><span class="spec-val">Gofress</span></div>
+                </div>
+              </button>
 
-                <div class="p-8 bg-neo-cyan neo-card neo-transition flex flex-col cursor-default group" data-aos="zoom-in-up" data-aos-delay="200">
-                    <div class="w-20 h-20 bg-white border-4 border-black flex items-center justify-center mb-6 shadow-neo-sm -rotate-3 neo-transition group-hover:rotate-12 group-hover:scale-110">
-                        <i data-lucide="image" class="w-10 h-10 text-black stroke-[3]"></i>
-                    </div>
-                    <h3 class="text-3xl font-black mb-4 uppercase">Photoshop</h3>
-                    <p class="text-black font-bold text-lg leading-relaxed bg-white p-4 border-4 border-black mt-auto shadow-neo-sm">Manipulasi foto tingkat lanjut, digital painting, dan desain aset raster.</p>
+              <button type="button" class="specimen-lead" data-open-work="quizpy-time" aria-label="Buka detail karya Quizpy Time!">
+                <div class="specimen-media">
+                  <span class="specimen-index">GR-05</span>
+                  <img src="assets/media/quizpy-time.webp" width="1080" height="1350" alt="Desain interaktif tebak gambar Quizpy Time Delicyo Gurizpy" fetchpriority="high" decoding="sync">
                 </div>
+                <span class="specimen-title">Quizpy Time!</span>
+                <div class="spec-ledger">
+                  <div class="spec-row"><span class="spec-key">Medium</span><span class="spec-val">Medsos</span></div>
+                  <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Photoshop</span></div>
+                  <div class="spec-row"><span class="spec-key">Konteks</span><span class="spec-val">Delicyo</span></div>
+                </div>
+              </button>
 
-                <div class="p-8 bg-neo-pink neo-card neo-transition flex flex-col cursor-default group" data-aos="zoom-in-up" data-aos-delay="300">
-                    <div class="w-20 h-20 bg-white border-4 border-black flex items-center justify-center mb-6 shadow-neo-sm rotate-3 neo-transition group-hover:-rotate-12 group-hover:scale-110">
-                        <i data-lucide="pen-tool" class="w-10 h-10 text-black stroke-[3]"></i>
-                    </div>
-                    <h3 class="text-3xl font-black mb-4 uppercase">Illustrator</h3>
-                    <p class="text-black font-bold text-lg leading-relaxed bg-white p-4 border-4 border-black mt-auto shadow-neo-sm">Pembuatan logo profesional, ilustrasi vektor, dan desain publikasi.</p>
+              <button type="button" class="specimen-lead" data-open-work="cupcake-3d" aria-label="Buka detail karya Cupcake 3D">
+                <div class="specimen-media">
+                  <span class="specimen-index">3D-02</span>
+                  <img src="assets/media/cupcake-3d.webp" width="1280" height="720" alt="Render 3D Blender objek cupcake merah muda di atas meja ungu" fetchpriority="high" decoding="sync">
                 </div>
+                <span class="specimen-title">Cupcake 3D</span>
+                <div class="spec-ledger">
+                  <div class="spec-row"><span class="spec-key">Medium</span><span class="spec-val">3D Render</span></div>
+                  <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Blender</span></div>
+                  <div class="spec-row"><span class="spec-key">Konteks</span><span class="spec-val">Produk 3D</span></div>
+                </div>
+              </button>
 
-                <div class="p-8 bg-neo-purple neo-card neo-transition flex flex-col cursor-default group" data-aos="zoom-in-up" data-aos-delay="400">
-                    <div class="w-20 h-20 bg-white border-4 border-black flex items-center justify-center mb-6 shadow-neo-sm rotate-3 neo-transition group-hover:rotate-12 group-hover:scale-110">
-                        <i data-lucide="layers" class="w-10 h-10 text-black stroke-[3]"></i>
-                    </div>
-                    <h3 class="text-3xl font-black mb-4 uppercase">After Effects</h3>
-                    <p class="text-black font-bold text-lg leading-relaxed bg-white p-4 border-4 border-black mt-auto shadow-neo-sm">Pembuatan motion graphics mulus dan visual efek (VFX) animasi.</p>
+              <button type="button" class="specimen-lead" data-open-work="sepeda-kota" aria-label="Buka detail karya Sepeda Kota">
+                <div class="specimen-media specimen-media--bike">
+                  <span class="specimen-index">3D-03</span>
+                  <img src="assets/media/sepeda-kota.webp" width="1280" height="720" alt="Render 3D Blender sepeda gunung merah di jalan raya aspal" fetchpriority="high" decoding="sync">
                 </div>
+                <span class="specimen-title">Sepeda Kota</span>
+                <div class="spec-ledger">
+                  <div class="spec-row"><span class="spec-key">Medium</span><span class="spec-val">Hard Surface</span></div>
+                  <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Blender</span></div>
+                  <div class="spec-row"><span class="spec-key">Konteks</span><span class="spec-val">Produk 3D</span></div>
+                </div>
+              </button>
 
-                <div class="p-8 bg-neo-green neo-card neo-transition flex flex-col cursor-default group" data-aos="zoom-in-up" data-aos-delay="500">
-                    <div class="w-20 h-20 bg-white border-4 border-black flex items-center justify-center mb-6 shadow-neo-sm -rotate-3 neo-transition group-hover:-rotate-12 group-hover:scale-110">
-                        <i data-lucide="video" class="w-10 h-10 text-black stroke-[3]"></i>
-                    </div>
-                    <h3 class="text-3xl font-black mb-4 uppercase">Premiere Pro</h3>
-                    <p class="text-black font-bold text-lg leading-relaxed bg-white p-4 border-4 border-black mt-auto shadow-neo-sm">Penyuntingan video profesional, color grading, dan pasca produksi.</p>
+              <button type="button" class="specimen-lead" data-open-work="surya-kencana" aria-label="Putar video dokumenter Gema Merah di Jantung Kota">
+                <div class="specimen-media">
+                  <span class="specimen-index">VD-02</span>
+                  <img src="assets/media/poster-surya-kencana.webp" width="1280" height="720" alt="Judul film dokumenter Gema Merah di Jantung Kota kawasan Surya Kencana" fetchpriority="high" decoding="sync">
+                  <span class="media-badge-play">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                    06:32
+                  </span>
                 </div>
+                <span class="specimen-title">Gema Merah di Jantung Kota</span>
+                <div class="spec-ledger">
+                  <div class="spec-row"><span class="spec-key">Medium</span><span class="spec-val">Dokumenter</span></div>
+                  <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Premiere Pro</span></div>
+                  <div class="spec-row"><span class="spec-key">Konteks</span><span class="spec-val">Surya Kencana</span></div>
+                </div>
+              </button>
             </div>
-        </div>
-    </section>
+          </div>
+        </section>
 
-    <!-- Karya Section -->
-    <section id="karya" class="py-24 relative bg-neo-yellow border-y-4 border-black">
-        <!-- Dekorasi Background -->
-        <div class="absolute top-10 left-10 w-full h-4 border-y-4 border-black bg-white opacity-20 -rotate-2"></div>
-        <div class="absolute bottom-10 left-0 w-full h-4 border-y-4 border-black bg-white opacity-20 rotate-1"></div>
+        <!-- Full 10-Work Filterable Archive (Sequential 01..10, Hairline Spec Ledgers) -->
+        <section id="karya" class="binder-section" aria-labelledby="heading-karya">
+          <div class="binder-inner">
+            <div class="section-bar">
+              <h2 id="heading-karya" class="section-heading">Karya Pilihan</h2>
 
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="text-center mb-20" data-aos="fade-down">
-                <span class="bg-black text-white px-5 py-2 font-black text-xl uppercase inline-block mb-4 -rotate-3 shadow-neo-white">Galeri Visual</span>
-                <br>
-                <h2 class="text-5xl md:text-7xl font-black mb-4 uppercase bg-white inline-block px-8 py-3 border-4 border-black shadow-neo rotate-2">Karya Pilihan</h2>
-            </div>
-
-            <div class="columns-1 md:columns-2 lg:columns-3 gap-8 pb-4">
-                
-                <!-- Karya 1: Quizpy Time -->
-                <div class="break-inside-avoid mb-8 w-full inline-block" data-aos="fade-up" data-aos-delay="100">
-                    <div class="neo-card neo-transition flex flex-col">
-                        <div class="w-full relative overflow-hidden bg-white border-b-4 border-black zoom-cursor portfolio-item group">
-                            <img src="image/Quizpy Time!.png" alt="Desain Interaktif Quizpy Time" draggable="false" class="w-full h-auto block select-none pointer-events-none">
-                            <div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300 pointer-events-none"></div>
-                        </div>
-                        <div class="p-6 flex-grow flex flex-col bg-neo-pink">
-                            <div class="flex flex-wrap gap-2 mb-4">
-                                <span class="px-3 py-1 text-xs font-black uppercase bg-white border-4 border-black shadow-[2px_2px_0_0_#000]">Photoshop</span>
-                                <span class="px-3 py-1 text-xs font-bold uppercase bg-white border-4 border-black shadow-[2px_2px_0_0_#000]">Medsos</span>
-                            </div>
-                            <h3 class="text-2xl font-black mb-3 uppercase">Quizpy Time!</h3>
-                            <p class="text-black font-bold text-sm leading-relaxed bg-white p-3 border-4 border-black shadow-neo-sm">Desain visual bergaya gamifikasi (tebak potongan gambar) untuk interaksi audiens promosi produk Delicyo.</p>
-                        </div>
-                    </div>
+              <div class="archive-controls">
+                <div class="filter-group" role="group" aria-label="Filter disiplin karya">
+                  <button type="button" class="filter-btn" data-filter="semua" aria-pressed="true">
+                    <span class="filter-hole" aria-hidden="true"></span>
+                    Semua <span class="filter-count">10</span>
+                  </button>
+                  <button type="button" class="filter-btn" data-filter="grafis" aria-pressed="false">
+                    <span class="filter-hole" aria-hidden="true"></span>
+                    Desain Grafis <span class="filter-count">05</span>
+                  </button>
+                  <button type="button" class="filter-btn" data-filter="3d" aria-pressed="false">
+                    <span class="filter-hole" aria-hidden="true"></span>
+                    3D Blender <span class="filter-count">03</span>
+                  </button>
+                  <button type="button" class="filter-btn" data-filter="video" aria-pressed="false">
+                    <span class="filter-hole" aria-hidden="true"></span>
+                    Video &amp; Motion <span class="filter-count">02</span>
+                  </button>
                 </div>
 
-                <!-- Karya 2: Gofress Lite -->
-                <div class="break-inside-avoid mb-8 w-full inline-block" data-aos="fade-up" data-aos-delay="200">
-                    <div class="neo-card neo-transition flex flex-col">
-                        <div class="w-full relative overflow-hidden bg-white border-b-4 border-black zoom-cursor portfolio-item group">
-                            <img src="image/Gofress Just Lite & Lit!.png" alt="Desain Promosi Gofress Lite" draggable="false" class="w-full h-auto block select-none pointer-events-none">
-                        </div>
-                        <div class="p-6 flex-grow flex flex-col bg-neo-cyan">
-                            <div class="flex flex-wrap gap-2 mb-4">
-                                <span class="px-3 py-1 text-xs font-black uppercase bg-white border-4 border-black shadow-[2px_2px_0_0_#000]">Photoshop</span>
-                                <span class="px-3 py-1 text-xs font-bold uppercase bg-white border-4 border-black shadow-[2px_2px_0_0_#000]">Ilustrasi</span>
-                            </div>
-                            <h3 class="text-2xl font-black mb-3 uppercase">Gofress Lite</h3>
-                            <p class="text-black font-bold text-sm leading-relaxed bg-white p-3 border-4 border-black shadow-neo-sm">Desain visual dan ilustrasi karakter bergaya trendi untuk materi promosi Gofress Just Lite & Lit!.</p>
-                        </div>
-                    </div>
+                <div class="credential-strip">
+                  <a href="#sertifikat" class="credential-tag">PKL 6 Bulan · NACO Indonesia</a>
+                  <a href="#sertifikat" class="credential-tag">Domestika 3D &amp; After Effects</a>
                 </div>
-
-                <!-- Karya 3: Gofress Confidence -->
-                <div class="break-inside-avoid mb-8 w-full inline-block" data-aos="fade-up" data-aos-delay="300">
-                    <div class="neo-card neo-transition flex flex-col">
-                        <div class="w-full relative overflow-hidden bg-white border-b-4 border-black zoom-cursor portfolio-item group">
-                            <img src="image/DON’T FORGET TO ALWAYS CONFIDENCE.png" alt="Desain Promosi Gofress Confidence" draggable="false" class="w-full h-auto block select-none pointer-events-none">
-                        </div>
-                        <div class="p-6 flex-grow flex flex-col bg-neo-green">
-                            <div class="flex flex-wrap gap-2 mb-4">
-                                <span class="px-3 py-1 text-xs font-black uppercase bg-white border-4 border-black shadow-[2px_2px_0_0_#000]">Photoshop</span>
-                                <span class="px-3 py-1 text-xs font-bold uppercase bg-white border-4 border-black shadow-[2px_2px_0_0_#000]">Medsos</span>
-                            </div>
-                            <h3 class="text-2xl font-black mb-3 uppercase">Gofress Confidence</h3>
-                            <p class="text-black font-bold text-sm leading-relaxed bg-white p-3 border-4 border-black shadow-neo-sm">Desain visual konten interaktif untuk media sosial Gofress yang mengusung tema self-confidence.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Karya 4: Pedezilla Hero -->
-                <div class="break-inside-avoid mb-8 w-full inline-block" data-aos="fade-up" data-aos-delay="100">
-                    <div class="neo-card neo-transition flex flex-col">
-                        <div class="w-full relative overflow-hidden bg-white border-b-4 border-black zoom-cursor portfolio-item group">
-                            <img src="image/Gofress - Meet Your Pedezilla Hero!.png" alt="Desain Promosi Gofress Pedezilla Hero" draggable="false" class="w-full h-auto block select-none pointer-events-none">
-                        </div>
-                        <div class="p-6 flex-grow flex flex-col bg-neo-purple">
-                            <div class="flex flex-wrap gap-2 mb-4">
-                                <span class="px-3 py-1 text-xs font-black uppercase bg-white border-4 border-black shadow-[2px_2px_0_0_#000]">Photoshop</span>
-                                <span class="px-3 py-1 text-xs font-bold uppercase bg-white border-4 border-black shadow-[2px_2px_0_0_#000]">Katalog</span>
-                            </div>
-                            <h3 class="text-2xl font-black mb-3 uppercase">Pedezilla Hero</h3>
-                            <p class="text-black font-bold text-sm leading-relaxed bg-white p-3 border-4 border-black shadow-neo-sm">Desain katalog produk Gofress Lite yang menampilkan varian rasa dengan pendekatan visual ceria.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Karya 5: Cake 3D -->
-                <div class="break-inside-avoid mb-8 w-full inline-block" data-aos="fade-up" data-aos-delay="200">
-                    <div class="neo-card neo-transition flex flex-col">
-                        <div class="w-full relative overflow-hidden bg-white border-b-4 border-black zoom-cursor portfolio-item group">
-                            <img src="image/cake.png" alt="Render 3D Modeling Cupcake" draggable="false" class="w-full h-auto block select-none pointer-events-none">
-                        </div>
-                        <div class="p-6 flex-grow flex flex-col bg-white">
-                            <div class="flex flex-wrap gap-2 mb-4">
-                                <span class="px-3 py-1 text-xs font-black uppercase bg-neo-orange border-4 border-black shadow-[2px_2px_0_0_#000]">Blender</span>
-                                <span class="px-3 py-1 text-xs font-bold uppercase bg-neo-yellow border-4 border-black shadow-[2px_2px_0_0_#000]">3D</span>
-                            </div>
-                            <h3 class="text-2xl font-black mb-3 uppercase">Cupcake 3D</h3>
-                            <p class="text-black font-bold text-sm leading-relaxed bg-neo-bg p-3 border-4 border-black shadow-neo-sm">Pembuatan model objek 3D, texturing, lighting, dan proses rendering produk makanan manis.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Karya 6: Remote Epson -->
-                <div class="break-inside-avoid mb-8 w-full inline-block" data-aos="fade-up" data-aos-delay="300">
-                    <div class="neo-card neo-transition flex flex-col">
-                        <div class="w-full relative overflow-hidden bg-white border-b-4 border-black zoom-cursor portfolio-item group">
-                            <img src="image/Remote Epson.png" alt="Render 3D Modeling Remote Epson" draggable="false" class="w-full h-auto block select-none pointer-events-none">
-                        </div>
-                        <div class="p-6 flex-grow flex flex-col bg-gray-200">
-                            <div class="flex flex-wrap gap-2 mb-4">
-                                <span class="px-3 py-1 text-xs font-black uppercase bg-white border-4 border-black shadow-[2px_2px_0_0_#000]">Blender</span>
-                                <span class="px-3 py-1 text-xs font-bold uppercase bg-white border-4 border-black shadow-[2px_2px_0_0_#000]">3D</span>
-                            </div>
-                            <h3 class="text-2xl font-black mb-3 uppercase">Remote Epson</h3>
-                            <p class="text-black font-bold text-sm leading-relaxed bg-white p-3 border-4 border-black shadow-neo-sm">Model 3D produk elektronik dengan fokus pada detail geometri tombol dan material plastik.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Karya 7: Sepeda -->
-                <div class="break-inside-avoid mb-8 w-full inline-block" data-aos="fade-up" data-aos-delay="100">
-                    <div class="neo-card neo-transition flex flex-col">
-                        <div class="w-full relative overflow-hidden bg-white border-b-4 border-black zoom-cursor portfolio-item group">
-                            <img src="image/sepeda.png" alt="Render 3D Modeling Sepeda" draggable="false" class="w-full h-auto block select-none pointer-events-none">
-                        </div>
-                        <div class="p-6 flex-grow flex flex-col bg-neo-orange">
-                            <div class="flex flex-wrap gap-2 mb-4">
-                                <span class="px-3 py-1 text-xs font-black uppercase bg-white border-4 border-black shadow-[2px_2px_0_0_#000]">Blender</span>
-                                <span class="px-3 py-1 text-xs font-bold uppercase bg-white border-4 border-black shadow-[2px_2px_0_0_#000]">3D</span>
-                            </div>
-                            <h3 class="text-2xl font-black mb-3 uppercase">Sepeda Kota</h3>
-                            <p class="text-black font-bold text-sm leading-relaxed bg-white p-3 border-4 border-black shadow-neo-sm">Pemodelan 3D hard-surface berupa sepeda lengkap dengan environment aspal jalan raya.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Karya 8: Delicyo -->
-                <div class="break-inside-avoid mb-8 w-full inline-block" data-aos="fade-up" data-aos-delay="200">
-                    <div class="neo-card neo-transition flex flex-col">
-                        <div class="w-full relative overflow-hidden bg-white border-b-4 border-black zoom-cursor portfolio-item group">
-                            <img src="image/UP YOUR MOOD!.png" alt="Desain Promosi Delicyo Up Your Mood" draggable="false" class="w-full h-auto block select-none pointer-events-none">
-                        </div>
-                        <div class="p-6 flex-grow flex flex-col bg-white">
-                            <div class="flex flex-wrap gap-2 mb-4">
-                                <span class="px-3 py-1 text-xs font-black uppercase bg-neo-cyan border-4 border-black shadow-[2px_2px_0_0_#000]">Photoshop</span>
-                                <span class="px-3 py-1 text-xs font-bold uppercase bg-neo-yellow border-4 border-black shadow-[2px_2px_0_0_#000]">Promosi</span>
-                            </div>
-                            <h3 class="text-2xl font-black mb-3 uppercase">Delicyo Banner</h3>
-                            <p class="text-black font-bold text-sm leading-relaxed bg-neo-bg p-3 border-4 border-black shadow-neo-sm">Desain visual poster promosi produk makanan ringan Delicyo French Fries dengan style playful.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Karya 9: Video Coyo -->
-                <div class="break-inside-avoid mb-8 w-full inline-block" data-aos="fade-up" data-aos-delay="300">
-                    <div class="neo-card neo-transition flex flex-col">
-                        <div class="w-full relative overflow-hidden bg-white border-b-4 border-black zoom-cursor portfolio-item group flex items-center justify-center">
-                            <video src="image/Eat Clean. Live Well..mp4" autoplay loop muted playsinline draggable="false" class="w-full h-auto block select-none pointer-events-none opacity-90 group-hover:opacity-100 transition-opacity"></video>
-                            
-                            <!-- Ikon Play Neobrutal -->
-                            <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
-                                <div class="bg-neo-yellow border-4 border-black p-4 shadow-[6px_6px_0_0_#000] neo-transition group-hover:scale-125 group-hover:rotate-6">
-                                    <i data-lucide="play" class="w-10 h-10 fill-black stroke-[3]"></i>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="p-6 flex-grow flex flex-col bg-neo-green">
-                            <div class="flex flex-wrap gap-2 mb-4">
-                                <span class="px-3 py-1 text-xs font-black uppercase bg-white border-4 border-black shadow-[2px_2px_0_0_#000]">After Effects</span>
-                                <span class="px-3 py-1 text-xs font-bold uppercase bg-white border-4 border-black shadow-[2px_2px_0_0_#000]">Video</span>
-                            </div>
-                            <h3 class="text-2xl font-black mb-3 uppercase">Coyo Dessert</h3>
-                            <p class="text-black font-bold text-sm leading-relaxed bg-white p-3 border-4 border-black shadow-neo-sm">Motion graphics dan penyuntingan video promosi vertikal untuk produk Coyo Coconut Dessert.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Karya 10: Surya Kencana -->
-                <div class="break-inside-avoid mb-8 w-full inline-block" data-aos="fade-up" data-aos-delay="100">
-                    <div class="neo-card neo-transition flex flex-col">
-                        <div class="w-full relative overflow-hidden bg-black border-b-4 border-black zoom-cursor portfolio-item group flex items-center justify-center min-h-[200px]">
-                            <video src="image/surya_kencana.mp4" autoplay loop muted playsinline draggable="false" class="w-full h-auto block select-none pointer-events-none opacity-80 group-hover:opacity-100 transition-opacity"></video>
-                            
-                            <!-- Ikon Play Neobrutal -->
-                            <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
-                                <div class="bg-neo-pink border-4 border-black p-4 shadow-[6px_6px_0_0_#000] neo-transition group-hover:scale-125 group-hover:-rotate-6">
-                                    <i data-lucide="play" class="w-10 h-10 fill-black stroke-[3]"></i>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="p-6 flex-grow flex flex-col bg-white">
-                            <div class="flex flex-wrap gap-2 mb-4">
-                                <span class="px-3 py-1 text-xs font-black uppercase bg-neo-cyan border-4 border-black shadow-[2px_2px_0_0_#000]">Premiere Pro</span>
-                                <span class="px-3 py-1 text-xs font-bold uppercase bg-neo-purple border-4 border-black shadow-[2px_2px_0_0_#000]">Doc</span>
-                            </div>
-                            <h3 class="text-2xl font-black mb-3 uppercase">Doc: Surya Kencana</h3>
-                            <p class="text-black font-bold text-sm leading-relaxed bg-neo-bg p-3 border-4 border-black shadow-neo-sm">Penyuntingan video dokumenter berjudul "Gema Merah di Jantung Kota" yang menyorot kekayaan budaya kawasan Surya Kencana.</p>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Sertifikat Section -->
-    <section id="sertifikat" class="py-24 relative bg-white border-b-4 border-black">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-20 relative" data-aos="fade-down">
-                <svg class="absolute top-0 right-1/4 w-16 h-16 text-neo-yellow spin-slow hidden md:block" viewBox="0 0 24 24" fill="currentColor" stroke="black" stroke-width="2">
-                    <path d="M12 2L15 9L22 12L15 15L12 22L9 15L2 12L9 9L12 2Z"></path>
-                </svg>
-                <h2 class="text-5xl md:text-7xl font-black mb-4 uppercase bg-neo-pink inline-block px-8 py-3 border-4 border-black shadow-neo -rotate-1">Sertifikat</h2>
-                <br>
-                <p class="text-black font-bold inline-block mx-auto text-lg mt-4 bg-neo-bg px-5 py-2 border-4 border-black shadow-neo-sm rotate-1">Pengakuan resmi atas dedikasi dan keahlian profesional.</p>
+              </div>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 max-w-5xl mx-auto gap-10">
-                
-                <div class="neo-card neo-transition flex flex-col group cursor-default" data-aos="zoom-in" data-aos-delay="100">
-                    <div class="h-64 bg-neo-bg border-b-4 border-black relative flex items-center justify-center overflow-hidden zoom-cursor portfolio-item bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMiIgZmlsbD0iIzAwMCIvPjwvc3ZnPg==')]">
-                        <img src="image/SERTIFIKAT PKL NACO.jpg" alt="Sertifikat PKL NACO" draggable="false" class="w-full h-full object-contain p-4 select-none pointer-events-none">
-                    </div>
-                    <div class="p-8 flex-grow flex flex-col bg-neo-yellow">
-                        <div class="mb-4">
-                            <span class="inline-block bg-white border-4 border-black text-black text-xs font-black px-3 py-1 uppercase tracking-wider mb-3 shadow-[2px_2px_0_0_#000] -rotate-2">Lulus PKL 6 Bulan</span>
-                            <h4 class="font-black text-3xl uppercase">PKL Lapangan</h4>
-                            <p class="text-xl font-bold mt-1">PT Rumah Karya Kreasindo (NACO)</p>
-                        </div>
-                        <div class="bg-white p-4 border-4 border-black font-bold mt-auto shadow-neo-sm text-lg neo-transition group-hover:translate-x-2">
-                            <p class="flex items-center gap-3 mb-2"><i data-lucide="calendar" class="w-6 h-6 stroke-[3]"></i> Desember 2025</p>
-                            <p class="flex items-center gap-3"><i data-lucide="map-pin" class="w-6 h-6 stroke-[3]"></i> Jakarta, Indonesia</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="neo-card neo-transition flex flex-col group cursor-default" data-aos="zoom-in" data-aos-delay="200">
-                    <div class="h-64 bg-neo-bg border-b-4 border-black relative flex items-center justify-center overflow-hidden zoom-cursor portfolio-item bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMiIgZmlsbD0iIzAwMCIvPjwvc3ZnPg==')]">
-                        <img src="image/Wadhwani Foundation Certificate.jpg" alt="Sertifikat Wadhwani Foundation" draggable="false" class="w-full h-full object-contain p-4 select-none pointer-events-none">
-                    </div>
-                    <div class="p-8 flex-grow flex flex-col bg-neo-cyan">
-                        <div class="mb-4">
-                            <span class="inline-block bg-white border-4 border-black text-black text-xs font-black px-3 py-1 uppercase tracking-wider mb-3 shadow-[2px_2px_0_0_#000] rotate-2">79 Jam Pelatihan</span>
-                            <h4 class="font-black text-3xl uppercase leading-tight">JobReady Skills</h4>
-                            <p class="text-xl font-bold mt-2">Wadhwani Foundation</p>
-                        </div>
-                        <div class="bg-white p-4 border-4 border-black font-bold mt-auto shadow-neo-sm text-lg neo-transition group-hover:translate-x-2">
-                            <p class="flex items-center gap-3 mb-2"><i data-lucide="calendar" class="w-6 h-6 stroke-[3]"></i> 30 Januari 2026</p>
-                            <p class="flex items-center gap-3"><i data-lucide="star" class="w-6 h-6 stroke-[3]"></i> Tingkat Dasar</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="neo-card neo-transition flex flex-col group cursor-default" data-aos="zoom-in" data-aos-delay="100">
-                    <div class="h-64 bg-neo-bg border-b-4 border-black relative flex items-center justify-center overflow-hidden zoom-cursor portfolio-item bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMiIgZmlsbD0iIzAwMCIvPjwvc3ZnPg==')]">
-                        <img src="image/Certificate_Fantastic 3D illustration with Blender_Raihan Alzahran.jpg" alt="Sertifikat Domestika Blender" draggable="false" class="w-full h-full object-contain p-4 select-none pointer-events-none">
-                    </div>
-                    <div class="p-8 flex-grow flex flex-col bg-neo-purple">
-                        <div class="mb-4">
-                            <span class="inline-block bg-white border-4 border-black text-black text-xs font-black px-3 py-1 uppercase tracking-wider mb-3 shadow-[2px_2px_0_0_#000] -rotate-1">Online Course</span>
-                            <h4 class="font-black text-3xl uppercase leading-tight">3D Illustration with Blender</h4>
-                            <p class="text-xl font-bold mt-2">Domestika</p>
-                        </div>
-                        <div class="bg-white p-4 border-4 border-black font-bold mt-auto shadow-neo-sm text-lg neo-transition group-hover:translate-x-2">
-                            <p class="flex items-center gap-3 mb-2"><i data-lucide="calendar" class="w-6 h-6 stroke-[3]"></i> 17 Maret 2026</p>
-                            <p class="flex items-center gap-3"><i data-lucide="award" class="w-6 h-6 stroke-[3]"></i> Completed</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="neo-card neo-transition flex flex-col group cursor-default" data-aos="zoom-in" data-aos-delay="200">
-                    <div class="h-64 bg-neo-bg border-b-4 border-black relative flex items-center justify-center overflow-hidden zoom-cursor portfolio-item bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMiIgZmlsbD0iIzAwMCIvPjwvc3ZnPg==')]">
-                        <img src="image/Certificate_Fundamentals of Animation in After Effects_Raihan Alzahran.jpg" alt="Sertifikat Domestika After Effects" draggable="false" class="w-full h-full object-contain p-4 select-none pointer-events-none">
-                    </div>
-                    <div class="p-8 flex-grow flex flex-col bg-neo-green">
-                        <div class="mb-4">
-                            <span class="inline-block bg-white border-4 border-black text-black text-xs font-black px-3 py-1 uppercase tracking-wider mb-3 shadow-[2px_2px_0_0_#000] rotate-1">Online Course</span>
-                            <h4 class="font-black text-3xl uppercase leading-tight">Animation in After Effects</h4>
-                            <p class="text-xl font-bold mt-2">Domestika</p>
-                        </div>
-                        <div class="bg-white p-4 border-4 border-black font-bold mt-auto shadow-neo-sm text-lg neo-transition group-hover:translate-x-2">
-                            <p class="flex items-center gap-3 mb-2"><i data-lucide="calendar" class="w-6 h-6 stroke-[3]"></i> 17 Maret 2026</p>
-                            <p class="flex items-center gap-3"><i data-lucide="award" class="w-6 h-6 stroke-[3]"></i> Completed</p>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Kontak Section -->
-    <section id="kontak" class="py-24 relative bg-neo-cyan border-b-4 border-black">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-            <h2 class="text-5xl md:text-7xl font-black mb-16 uppercase bg-white inline-block px-8 py-3 border-4 border-black shadow-neo rotate-2" data-aos="fade-down">Hubungi Saya</h2>
-            
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 mb-16">
-                <a href="mailto:raihanalzahran02@gmail.com" class="p-8 bg-white neo-card neo-transition flex flex-col items-center neo-btn" data-aos="zoom-in" data-aos-delay="100">
-                    <div class="bg-neo-purple p-4 border-4 border-black shadow-neo-sm mb-6 -rotate-6">
-                        <i data-lucide="mail" class="w-12 h-12 text-black stroke-[3]"></i>
-                    </div>
-                    <p class="text-xl font-black uppercase mb-2 border-b-4 border-black w-full pb-2">Email</p>
-                    <p class="text-base font-bold truncate w-full mt-2">raihanalzahran02@gmail.com</p>
-                </a>
-                <a href="http://wa.me/+628816892530" target="_blank" class="p-8 bg-white neo-card neo-transition flex flex-col items-center neo-btn hover:-translate-y-4" data-aos="zoom-in" data-aos-delay="200">
-                    <div class="bg-neo-green p-4 border-4 border-black shadow-neo-sm mb-6 rotate-6">
-                        <i data-lucide="message-circle" class="w-12 h-12 text-black stroke-[3]"></i>
-                    </div>
-                    <p class="text-xl font-black uppercase mb-2 border-b-4 border-black w-full pb-2">WhatsApp</p>
-                    <p class="text-base font-bold mt-2">+62 881-6892-530</p>
-                </a>
-                <a href="https://www.instagram.com/rey.hanzz31/" target="_blank" class="p-8 bg-white neo-card neo-transition flex flex-col items-center neo-btn" data-aos="zoom-in" data-aos-delay="300">
-                    <div class="bg-neo-pink p-4 border-4 border-black shadow-neo-sm mb-6 -rotate-3">
-                        <svg class="w-12 h-12 stroke-black stroke-[2.5]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
-                            <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
-                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
-                        </svg>
-                    </div>
-                    <p class="text-xl font-black uppercase mb-2 border-b-4 border-black w-full pb-2">Instagram</p>
-                    <p class="text-base font-bold mt-2">@rey.hanzz31</p>
-                </a>
-            </div>
-
-            <div data-aos="fade-up">
-                <p class="bg-neo-yellow inline-block px-8 py-4 border-4 border-black font-black text-2xl md:text-3xl shadow-neo -rotate-2 neo-transition hover:rotate-1 cursor-default">
-                    "SIAP UNTUK KOLABORASI KREATIF!"
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="py-12 bg-black text-center relative overflow-hidden">
-        <div class="absolute inset-0 bg-noise opacity-10"></div>
-        <div class="max-w-7xl mx-auto px-4 relative z-10">
-            <p class="text-neo-yellow font-black text-lg md:text-xl uppercase tracking-widest">
-                &copy; 2026 RAIHAN ALZAHRAN. DIBUAT DENGAN PENUH DEDIKASI.
+            <p id="archive-status" class="archive-status" aria-live="polite">
+              Menampilkan seluruh 10 karya lintas disiplin
             </p>
-        </div>
-    </footer>
 
-    <!-- STRUKTUR LIGHTBOX -->
-    <div id="lightbox" class="fixed inset-0 z-[100] hidden bg-neo-bg/95 flex items-center justify-center p-4 transition-opacity duration-300 opacity-0">
-        <!-- Latar belakang pola grid -->
-        <div class="absolute inset-0 z-[-1] bg-grid opacity-50 pointer-events-none" style="background-image: radial-gradient(#000000 2px, transparent 2px);"></div>
-        
-        <button id="lightbox-close" class="absolute top-6 right-6 md:top-10 md:right-10 bg-neo-yellow text-black border-4 border-black p-3 hover:bg-neo-pink shadow-[8px_8px_0_0_#000] transition-all active:translate-y-2 active:translate-x-2 active:shadow-none z-[110]">
-            <i data-lucide="x" class="w-8 h-8 stroke-[4]"></i>
-        </button>
-        <div id="lightbox-content" class="relative max-w-6xl w-full h-full max-h-[90vh] flex items-center justify-center neo-transition scale-75">
+            <div class="works-grid" data-filter-view="semua">
+              <!-- 01 -->
+              <article class="work-plate" data-category="grafis">
+                <button type="button" class="work-trigger" data-open-work="delicyo-banner" aria-label="Perbesar karya 01 Delicyo Banner">
+                  <img src="assets/media/delicyo-banner.webp" width="1080" height="1350" alt="Poster promosi Delicyo French Fries Cheddar Cheese Up Your Mood" decoding="sync">
+                </button>
+                <h3 class="work-title">Delicyo Banner</h3>
+                <p class="work-desc">Desain poster promosi makanan ringan Delicyo French Fries Cheddar Cheese bergaya playful untuk kanal e-commerce.</p>
+                <div class="spec-ledger work-ledger">
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">01 / 10 · GR-01</span></div>
+                  <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Photoshop · Promosi</span></div>
+                </div>
+                <button type="button" class="work-open-link" data-open-work="delicyo-banner">Lihat detail</button>
+              </article>
+
+              <!-- 02 -->
+              <article class="work-plate" data-category="grafis">
+                <button type="button" class="work-trigger" data-open-work="gofress-confidence" aria-label="Perbesar karya 02 Gofress Confidence">
+                  <img src="assets/media/gofress-confidence.webp" width="1080" height="1350" alt="Desain konten media sosial Gofress bertema self-confidence" decoding="sync">
+                </button>
+                <h3 class="work-title">Gofress Confidence</h3>
+                <p class="work-desc">Desain visual konten interaktif untuk media sosial Gofress yang mengusung tema percaya diri dalam keseharian.</p>
+                <div class="spec-ledger work-ledger">
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">02 / 10 · GR-02</span></div>
+                  <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Photoshop · Medsos</span></div>
+                </div>
+                <button type="button" class="work-open-link" data-open-work="gofress-confidence">Lihat detail</button>
+              </article>
+
+              <!-- 03 -->
+              <article class="work-plate" data-category="video">
+                <button type="button" class="work-trigger work-trigger--coyo" data-open-work="coyo-dessert" aria-label="Putar video motion graphics 03 Coyo Dessert">
+                  <img src="assets/media/poster-coyo.webp" width="900" height="1600" alt="Poster video promosi vertikal Eat Clean Live Well Coyo Coconut Dessert" decoding="sync">
+                  <span class="media-badge-play">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                    Putar · 00:10
+                  </span>
+                </button>
+                <h3 class="work-title">Coyo Dessert</h3>
+                <p class="work-desc">Motion graphics dan penyuntingan video promosi vertikal bertajuk 'Eat Clean. Live Well.' untuk produk Coyo Coconut Dessert.</p>
+                <div class="spec-ledger work-ledger">
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">03 / 10 · VD-01</span></div>
+                  <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">After Effects · Motion 9:16</span></div>
+                </div>
+                <button type="button" class="work-open-link" data-open-work="coyo-dessert">Putar video</button>
+              </article>
+
+              <!-- 04 -->
+              <article class="work-plate work-plate--wide" data-category="grafis">
+                <button type="button" class="work-trigger" data-open-work="pedezilla-hero" aria-label="Perbesar karya 04 Pedezilla Hero">
+                  <img src="assets/media/pedezilla-hero.webp" width="1280" height="720" alt="Desain katalog varian rasa Gofress Lite Meet Your Pedezilla Hero" decoding="sync">
+                </button>
+                <h3 class="work-title">Pedezilla Hero</h3>
+                <p class="work-desc">Desain katalog produk Gofress Lite yang menampilkan tiga varian rasa dengan pendekatan visual yang ceria.</p>
+                <div class="spec-ledger work-ledger">
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">04 / 10 · GR-03</span></div>
+                  <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Photoshop · Katalog</span></div>
+                </div>
+                <button type="button" class="work-open-link" data-open-work="pedezilla-hero">Lihat detail</button>
+              </article>
+
+              <!-- 05 -->
+              <article class="work-plate work-plate--wide" data-category="video">
+                <button type="button" class="work-trigger" data-open-work="surya-kencana" aria-label="Putar video dokumenter 05 Doc: Surya Kencana">
+                  <img src="assets/media/poster-surya-kencana.webp" width="1280" height="720" alt="Judul film dokumenter Gema Merah di Jantung Kota kawasan Surya Kencana" decoding="sync">
+                  <span class="media-badge-play">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                    Putar · 06:32
+                  </span>
+                </button>
+                <h3 class="work-title">Doc: Surya Kencana</h3>
+                <p class="work-desc">Penyuntingan video dokumenter berjudul 'Gema Merah di Jantung Kota' yang menyorot kekayaan budaya kawasan Surya Kencana.</p>
+                <div class="spec-ledger work-ledger">
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">05 / 10 · VD-02</span></div>
+                  <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Premiere Pro · Dokumenter</span></div>
+                </div>
+                <button type="button" class="work-open-link" data-open-work="surya-kencana">Putar video</button>
+              </article>
+
+              <!-- 06 -->
+              <article class="work-plate" data-category="grafis">
+                <button type="button" class="work-trigger" data-open-work="gofress-lite" aria-label="Perbesar karya 06 Gofress Just Lite &amp; Lit!">
+                  <img src="assets/media/gofress-lite.webp" width="1080" height="1350" alt="Desain ilustrasi karakter dan promosi Gofress Just Lite &amp; Lit!" decoding="sync">
+                </button>
+                <h3 class="work-title">Gofress Just Lite &amp; Lit!</h3>
+                <p class="work-desc">Desain visual dan ilustrasi karakter bergaya trendi untuk materi promosi produk Gofress Just Lite &amp; Lit!.</p>
+                <div class="spec-ledger work-ledger">
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">06 / 10 · GR-04</span></div>
+                  <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Photoshop · Ilustrasi</span></div>
+                </div>
+                <button type="button" class="work-open-link" data-open-work="gofress-lite">Lihat detail</button>
+              </article>
+
+              <!-- 07 -->
+              <article class="work-plate" data-category="grafis">
+                <button type="button" class="work-trigger" data-open-work="quizpy-time" aria-label="Perbesar karya 07 Quizpy Time!">
+                  <img src="assets/media/quizpy-time.webp" width="1080" height="1350" alt="Desain interaktif tebak gambar Quizpy Time untuk Delicyo Gurizpy" decoding="sync">
+                </button>
+                <h3 class="work-title">Quizpy Time!</h3>
+                <p class="work-desc">Desain visual bergaya gamifikasi tebak potongan gambar untuk interaksi audiens promosi produk Delicyo Gurizpy.</p>
+                <div class="spec-ledger work-ledger">
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">07 / 10 · GR-05</span></div>
+                  <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Photoshop · Medsos</span></div>
+                </div>
+                <button type="button" class="work-open-link" data-open-work="quizpy-time">Lihat detail</button>
+              </article>
+
+              <!-- 08 -->
+              <article class="work-plate" data-category="3d">
+                <button type="button" class="work-trigger work-trigger--remote" data-open-work="remote-epson" aria-label="Perbesar karya 08 Remote Epson">
+                  <img src="assets/media/remote-epson.webp" width="1080" height="1080" alt="Render 3D Blender produk remote proyektor Epson" decoding="sync">
+                </button>
+                <h3 class="work-title">Remote Epson</h3>
+                <p class="work-desc">Model 3D produk elektronik dengan fokus pada presisi geometri tombol, proporsi bodi, dan material plastik matte.</p>
+                <div class="spec-ledger work-ledger">
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">08 / 10 · 3D-01</span></div>
+                  <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Blender · Produk 3D</span></div>
+                </div>
+                <button type="button" class="work-open-link" data-open-work="remote-epson">Lihat detail</button>
+              </article>
+
+              <!-- 09 -->
+              <article class="work-plate work-plate--wide" data-category="3d">
+                <button type="button" class="work-trigger" data-open-work="cupcake-3d" aria-label="Perbesar karya 09 Cupcake 3D">
+                  <img src="assets/media/cupcake-3d.webp" width="1280" height="720" alt="Render 3D Blender objek cupcake merah muda di atas meja ungu" decoding="sync">
+                </button>
+                <h3 class="work-title">Cupcake 3D</h3>
+                <p class="work-desc">Pembuatan model objek 3D, texturing, pengaturan lighting studio, dan proses rendering produk makanan manis.</p>
+                <div class="spec-ledger work-ledger">
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">09 / 10 · 3D-02</span></div>
+                  <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Blender · 3D Render</span></div>
+                </div>
+                <button type="button" class="work-open-link" data-open-work="cupcake-3d">Lihat detail</button>
+              </article>
+
+              <!-- 10 -->
+              <article class="work-plate work-plate--wide" data-category="3d">
+                <button type="button" class="work-trigger" data-open-work="sepeda-kota" aria-label="Perbesar karya 10 Sepeda Kota">
+                  <img src="assets/media/sepeda-kota.webp" width="1280" height="720" alt="Render 3D Blender sepeda gunung merah di atas jalan aspal" decoding="sync">
+                </button>
+                <h3 class="work-title">Sepeda Kota</h3>
+                <p class="work-desc">Pemodelan 3D hard-surface berupa sepeda gunung lengkap dengan detail komponen mekanis dan environment aspal.</p>
+                <div class="spec-ledger work-ledger">
+                  <div class="spec-row"><span class="spec-key">Indeks</span><span class="spec-val">10 / 10 · 3D-03</span></div>
+                  <div class="spec-row"><span class="spec-key">Software</span><span class="spec-val">Blender · Hard Surface</span></div>
+                </div>
+                <button type="button" class="work-open-link" data-open-work="sepeda-kota">Lihat detail</button>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Sertifikat & Pelatihan (4 Verified Credentials — Spectral Tab: Ultramarine) -->
+        <section id="sertifikat" class="binder-section" aria-labelledby="heading-sertifikat">
+          <div class="binder-inner">
+            <div class="section-bar">
+              <h2 id="heading-sertifikat" class="section-heading">Sertifikat &amp; Pelatihan</h2>
+            </div>
+
+            <div class="certs-grid">
+              <article class="cert-plate">
+                <button type="button" class="cert-thumb-btn" data-open-cert="cert-pkl-naco" aria-label="Perbesar sertifikat PKL NACO Indonesia">
+                  <img src="assets/media/cert-pkl-naco.webp" width="1280" height="905" alt="Sertifikat PKL 6 bulan PT Rumah Karya Kreasindo NACO Indonesia" decoding="sync">
+                </button>
+                <div class="cert-body">
+                  <h3 class="cert-title">Praktik Kerja Lapangan (PKL)</h3>
+                  <p class="cert-issuer">PT Rumah Karya Kreasindo (NACO Indonesia)</p>
+                  <div class="cert-ledger">
+                    <div class="spec-row"><span class="spec-key">Durasi</span><span class="spec-val">6 Bulan</span></div>
+                    <div class="spec-row"><span class="spec-key">Tanggal</span><span class="spec-val">24 Des 2025</span></div>
+                    <div class="spec-row"><span class="spec-key">Lokasi</span><span class="spec-val">Jakarta, ID</span></div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="cert-plate">
+                <button type="button" class="cert-thumb-btn" data-open-cert="cert-wadhwani" aria-label="Perbesar sertifikat Wadhwani Foundation JobReady">
+                  <img src="assets/media/cert-wadhwani.webp" width="1280" height="905" alt="Sertifikat Wadhwani Foundation JobReady Employability Skills" decoding="sync">
+                </button>
+                <div class="cert-body">
+                  <h3 class="cert-title">JobReady: Employability Skills</h3>
+                  <p class="cert-issuer">Wadhwani Foundation · SMK Wikrama</p>
+                  <div class="cert-ledger">
+                    <div class="spec-row"><span class="spec-key">Skala</span><span class="spec-val">79 Jam Pelatihan</span></div>
+                    <div class="spec-row"><span class="spec-key">Tanggal</span><span class="spec-val">30 Jan 2026</span></div>
+                    <div class="spec-row"><span class="spec-key">Tingkat</span><span class="spec-val">Basic Level</span></div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="cert-plate">
+                <button type="button" class="cert-thumb-btn" data-open-cert="cert-domestika-blender" aria-label="Perbesar sertifikat Domestika 3D Illustration with Blender">
+                  <img src="assets/media/cert-domestika-blender.webp" width="1280" height="904" alt="Sertifikat Domestika Fantastic 3D Illustration with Blender" decoding="sync">
+                </button>
+                <div class="cert-body">
+                  <h3 class="cert-title">3D Illustration with Blender</h3>
+                  <p class="cert-issuer">Domestika · Matías Vivanco Brellenthin</p>
+                  <div class="cert-ledger">
+                    <div class="spec-row"><span class="spec-key">Format</span><span class="spec-val">Online Course</span></div>
+                    <div class="spec-row"><span class="spec-key">Tanggal</span><span class="spec-val">17 Mar 2026</span></div>
+                    <div class="spec-row"><span class="spec-key">Status</span><span class="spec-val">Selesai</span></div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="cert-plate">
+                <button type="button" class="cert-thumb-btn" data-open-cert="cert-domestika-ae" aria-label="Perbesar sertifikat Domestika Animation in After Effects">
+                  <img src="assets/media/cert-domestika-ae.webp" width="1280" height="904" alt="Sertifikat Domestika Fundamentals of Animation in After Effects" decoding="sync">
+                </button>
+                <div class="cert-body">
+                  <h3 class="cert-title">Animation in After Effects</h3>
+                  <p class="cert-issuer">Domestika · Michael Tierney</p>
+                  <div class="cert-ledger">
+                    <div class="spec-row"><span class="spec-key">Format</span><span class="spec-val">Online Course</span></div>
+                    <div class="spec-row"><span class="spec-key">Tanggal</span><span class="spec-val">17 Mar 2026</span></div>
+                    <div class="spec-row"><span class="spec-key">Status</span><span class="spec-val">Selesai</span></div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tentang & Keahlian (Editorial Binder Spread — Spectral Tab: Violet) -->
+        <section id="tentang" class="binder-section" aria-labelledby="heading-tentang">
+          <div class="binder-inner">
+            <div class="section-bar">
+              <h2 id="heading-tentang" class="section-heading">Tentang &amp; Keahlian</h2>
+            </div>
+
+            <div class="about-spread">
+              <div class="portrait-column">
+                <div class="portrait-plate">
+                  <div class="portrait-frame">
+                    <img src="assets/media/portrait-raihan.webp" width="900" height="1125" alt="Potret Raihan Alzahran" decoding="sync">
+                  </div>
+                  <div class="profile-facts">
+                    <div class="profile-fact-row">
+                      <span class="profile-fact-label">Profesi</span>
+                      <span class="profile-fact-value">Desainer Grafis</span>
+                    </div>
+                    <div class="profile-fact-row">
+                      <span class="profile-fact-label">Bidang</span>
+                      <span class="profile-fact-value">Desain Komunikasi Visual</span>
+                    </div>
+                    <div class="profile-fact-row">
+                      <span class="profile-fact-label">Pengalaman</span>
+                      <span class="profile-fact-value">PKL 6 Bln · NACO Jakarta</span>
+                    </div>
+                    <div class="profile-fact-row">
+                      <span class="profile-fact-label">Lokasi</span>
+                      <span class="profile-fact-value">Bogor, Indonesia</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bio-copy">
+                  <p>
+                    Saya Raihan Alzahran, desainer grafis dan kreator visual berbasis di Bogor (SMK Wikrama) yang berfokus pada Desain Komunikasi Visual, pemodelan 3D Blender, motion graphics, dan penyuntingan video.
+                  </p>
+                  <p>
+                    Pengalaman Praktik Kerja Lapangan selama 6 bulan di PT Rumah Karya Kreasindo (NACO Indonesia), Jakarta membiasakan saya mengerjakan kampanye visual produk secara disiplin — mulai dari aset media sosial F&amp;B hingga pascaproduksi video yang terstruktur dan siap tayang.
+                  </p>
+                </div>
+              </div>
+
+              <div class="skills-column">
+                <h3 class="sub-heading">Perangkat Lunak &amp; Disiplin Utama</h3>
+                <div class="software-ledger">
+                  <div class="software-row">
+                    <span class="software-num">01</span>
+                    <div class="software-name-group">
+                      <span class="software-name">3D Blender</span>
+                      <span class="software-role">3D Modeling &amp; Render</span>
+                    </div>
+                    <p class="software-detail">Pemodelan objek produk dan hard-surface, texturing material, penataan lighting studio, serta rendering visual.</p>
+                  </div>
+
+                  <div class="software-row">
+                    <span class="software-num">02</span>
+                    <div class="software-name-group">
+                      <span class="software-name">Adobe Photoshop</span>
+                      <span class="software-role">Grafis &amp; Kampanye</span>
+                    </div>
+                    <p class="software-detail">Desain kampanye media sosial, katalog produk, manipulasi foto, dan aset promosi digital untuk brand F&amp;B/FMCG.</p>
+                  </div>
+
+                  <div class="software-row">
+                    <span class="software-num">03</span>
+                    <div class="software-name-group">
+                      <span class="software-name">Adobe Illustrator</span>
+                      <span class="software-role">Vektor &amp; Identitas</span>
+                    </div>
+                    <p class="software-detail">Pembuatan logo, ilustrasi karakter vektor, elemen grafis promosi, dan tata letak materi publikasi.</p>
+                  </div>
+
+                  <div class="software-row">
+                    <span class="software-num">04</span>
+                    <div class="software-name-group">
+                      <span class="software-name">Adobe After Effects</span>
+                      <span class="software-role">Motion Graphics</span>
+                    </div>
+                    <p class="software-detail">Animasi konten promosi vertikal, kinetic typography, dan efek visual untuk kebutuhan media sosial.</p>
+                  </div>
+
+                  <div class="software-row">
+                    <span class="software-num">05</span>
+                    <div class="software-name-group">
+                      <span class="software-name">Adobe Premiere Pro</span>
+                      <span class="software-role">Video Editing</span>
+                    </div>
+                    <p class="software-detail">Penyuntingan video dokumenter dan komersial, penyusunan ritme cerita, color grading, serta pascaproduksi.</p>
+                  </div>
+                </div>
+
+                <div class="availability-note">
+                  <p>Terbuka untuk posisi Junior Designer / Magang Agensi dan komisi proyek freelance.</p>
+                  <a href="#kontak" class="btn-secondary">Diskusi Proyek</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Kontak & Kolaborasi (Spectral Tab: Sienna) -->
+        <section id="kontak" class="binder-section" aria-labelledby="heading-kontak">
+          <div class="binder-inner">
+            <div class="contact-grid">
+              <div class="contact-intro">
+                <h2 id="heading-kontak" class="section-heading">Hubungi Saya</h2>
+                <p>
+                  Sedang mencari desainer grafis junior, kreator konten visual untuk tim agensi, atau butuh bantuan desain kampanye, pemodelan 3D Blender, dan penyuntingan video? Kirim detail singkat lewat kanal yang paling nyaman.
+                </p>
+              </div>
+
+              <div class="contact-channels">
+                <div class="contact-row">
+                  <div class="contact-row-main">
+                    <span class="contact-icon contact-icon--wa" aria-hidden="true">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path>
+                      </svg>
+                    </span>
+                    <div>
+                      <p class="contact-label">WhatsApp · Respon Tercepat</p>
+                      <p class="contact-value">+62 881-6892-530</p>
+                    </div>
+                  </div>
+                  <div class="contact-actions">
+                    <a
+                      href="https://wa.me/628816892530"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn-primary"
+                    >
+                      Kirim Pesan
+                    </a>
+                  </div>
+                </div>
+
+                <div class="contact-row">
+                  <div class="contact-row-main">
+                    <span class="contact-icon" aria-hidden="true">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                      </svg>
+                    </span>
+                    <div>
+                      <p class="contact-label">Email · Lamaran &amp; Brief</p>
+                      <p class="contact-value">raihanalzahran02@gmail.com</p>
+                    </div>
+                  </div>
+                  <div class="contact-actions">
+                    <button type="button" id="copy-email-btn" class="btn-secondary" aria-label="Salin alamat email">
+                      <span data-copy-label>Salin</span>
+                    </button>
+                    <a href="mailto:raihanalzahran02@gmail.com" class="btn-secondary">Buka Email</a>
+                  </div>
+                </div>
+
+                <div class="contact-row">
+                  <div class="contact-row-main">
+                    <span class="contact-icon" aria-hidden="true">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                      </svg>
+                    </span>
+                    <div>
+                      <p class="contact-label">Instagram · Karya &amp; DM</p>
+                      <p class="contact-value">@rey.hanzz31</p>
+                    </div>
+                  </div>
+                  <div class="contact-actions">
+                    <a
+                      href="https://www.instagram.com/rey.hanzz31/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn-secondary"
+                    >
+                      Buka Profil
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="binder-footer">
+        <div class="binder-inner">
+          <div class="footer-inner">
+            <p>&copy; 2026 Raihan Alzahran · Desain Komunikasi Visual, 3D Blender &amp; Video · Bogor, Indonesia.</p>
+            <a href="#top" class="footer-top-link">
+              Ke Atas
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 19V5"></path>
+                <path d="m5 12 7-7 7 7"></path>
+              </svg>
+            </a>
+          </div>
         </div>
+      </footer>
     </div>
 
-    <script>
-        // Inisialisasi Ikon Lucide
-        lucide.createIcons();
+    <!-- Desktop Right Fore-Edge Stepped Color Divider Tabs (Spectral Progression) -->
+    <nav class="fore-edge-tabs" aria-label="Tab indeks binder">
+      <button type="button" class="edge-tab is-active" data-tab="karya" data-weight="xl" aria-current="true">Karya</button>
+      <button type="button" class="edge-tab" data-tab="grafis" data-weight="lg">Grafis</button>
+      <button type="button" class="edge-tab" data-tab="3d" data-weight="md">3D</button>
+      <button type="button" class="edge-tab" data-tab="video" data-weight="md">Video</button>
+      <button type="button" class="edge-tab" data-tab="sertifikat" data-weight="lg">Sertifikat</button>
+      <button type="button" class="edge-tab" data-tab="tentang" data-weight="lg">Tentang</button>
+      <button type="button" class="edge-tab" data-tab="kontak" data-weight="md">Kontak</button>
+    </nav>
+  </div>
 
-        // Navigasi bayangan saat Scroll
-        window.addEventListener('scroll', () => {
-            const nav = document.querySelector('nav');
-            if (window.scrollY > 50) {
-                nav.classList.add('shadow-neo');
-            } else {
-                nav.classList.remove('shadow-neo');
-            }
-        });
+  <!-- Accessible Lightbox Specimen Viewer -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-dialog">
+      <div id="lightbox-stage" class="lightbox-stage"></div>
+      <div class="lightbox-sidebar">
+        <div class="lightbox-top">
+          <span id="lightbox-counter" class="lightbox-counter">GR-01 · 01 / 10</span>
+          <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Tutup tampilan penuh">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+              <path d="M18 6 6 18"></path>
+              <path d="m6 6 12 12"></path>
+            </svg>
+          </button>
+        </div>
+        <h3 id="lightbox-title" class="lightbox-title">Judul Karya</h3>
+        <p id="lightbox-desc" class="lightbox-desc"></p>
+        <div id="lightbox-specs" class="spec-ledger lightbox-specs"></div>
+        <div class="lightbox-nav">
+          <button type="button" id="lightbox-prev" class="btn-secondary" aria-label="Karya sebelumnya">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 12H5"></path>
+              <path d="m12 19-7-7 7-7"></path>
+            </svg>
+            Sebelumnya
+          </button>
+          <button type="button" id="lightbox-next" class="btn-secondary" aria-label="Karya berikutnya">
+            Berikutnya
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
 
-        // Mobile Menu Logic
-        const menuBtn = document.getElementById('mobile-menu-btn');
-        const navMenu = document.getElementById('nav-menu');
-
-        menuBtn.addEventListener('click', () => {
-            navMenu.classList.toggle('hidden');
-            navMenu.classList.toggle('flex');
-            navMenu.classList.toggle('flex-col');
-            navMenu.classList.toggle('absolute');
-            navMenu.classList.toggle('top-24');
-            navMenu.classList.toggle('left-0');
-            navMenu.classList.toggle('w-full');
-            navMenu.classList.toggle('bg-white'); 
-            navMenu.classList.toggle('p-6');
-            navMenu.classList.toggle('border-b-4');
-            navMenu.classList.toggle('border-black');
-            navMenu.classList.toggle('shadow-neo');
-        });
-
-        document.querySelectorAll('#nav-menu a').forEach(link => {
-            link.addEventListener('click', () => {
-                if (window.innerWidth < 768) {
-                    navMenu.classList.add('hidden');
-                    navMenu.classList.remove('flex', 'flex-col', 'absolute', 'top-24', 'left-0', 'w-full', 'bg-white', 'p-6', 'border-b-4', 'border-black', 'shadow-neo');
-                }
-            });
-        });
-
-        // Proteksi Tambahan: Mencegah Klik Kanan dan Drag via JavaScript
-        document.addEventListener('contextmenu', function(e) {
-            if (e.target.tagName === 'IMG' || e.target.tagName === 'VIDEO') {
-                e.preventDefault();
-            }
-        });
-        document.addEventListener('dragstart', function(e) {
-            if (e.target.tagName === 'IMG' || e.target.tagName === 'VIDEO') {
-                e.preventDefault();
-            }
-        });
-
-        // --- SISTEM LIGHTBOX (Animasi lebih "membal") ---
-        const lightbox = document.getElementById('lightbox');
-        const lightboxContent = document.getElementById('lightbox-content');
-        const lightboxClose = document.getElementById('lightbox-close');
-        const portfolioItems = document.querySelectorAll('.portfolio-item'); 
-
-        portfolioItems.forEach(item => {
-            item.addEventListener('click', () => {
-                const mediaNode = item.querySelector('img, video');
-                if (mediaNode) {
-                    document.querySelectorAll('video').forEach(vid => vid.pause());
-
-                    const clone = mediaNode.cloneNode(true);
-                    
-                    // Style khusus Neo-Brutalism saat di zoom
-                    clone.className = "max-w-full max-h-[85vh] object-contain border-8 border-black bg-white shadow-[20px_20px_0_0_#000]";
-                    
-                    if (clone.tagName === 'VIDEO') {
-                        clone.controls = true; 
-                        clone.muted = false;   
-                        clone.classList.remove('pointer-events-none', 'opacity-80'); 
-                        clone.setAttribute('controlsList', 'nodownload'); 
-                        
-                        clone.play().catch(e => console.log("Auto-play diblokir browser."));
-                    }
-
-                    lightboxContent.innerHTML = '';
-                    lightboxContent.appendChild(clone);
-                    lightbox.classList.remove('hidden');
-                    
-                    setTimeout(() => {
-                        lightbox.classList.remove('opacity-0');
-                        lightboxContent.classList.remove('scale-75');
-                        lightboxContent.classList.add('scale-100', 'rotate-1'); // Muncul dengan efek putar sedikit
-                    }, 10);
-                }
-            });
-        });
-
-        const closeLightbox = () => {
-            lightbox.classList.add('opacity-0'); 
-            lightboxContent.classList.remove('scale-100', 'rotate-1');
-            lightboxContent.classList.add('scale-75');
-            setTimeout(() => {
-                lightbox.classList.add('hidden');
-                lightboxContent.innerHTML = ''; 
-            }, 400); 
-        };
-
-        lightboxClose.addEventListener('click', closeLightbox);
-        
-        lightbox.addEventListener('click', (e) => {
-            if (e.target === lightbox || e.target === lightboxContent) {
-                closeLightbox();
-            }
-        });
-    </script>
-
-    <!-- Library AOS untuk Animasi Scroll -->
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        // Animasi "Jangan Kaku" menggunakan ease-out-back (efek pegas)
-        AOS.init({
-            once: true,       
-            offset: 80,       
-            duration: 900,  
-            easing: 'ease-out-back' 
-        });
-    </script>
+  <script src="app.js" defer></script>
 </body>
 </html>

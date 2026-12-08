@@ -1,0 +1,559 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T12:25:00Z",
+  "title": "Design System: Raihan Alzahran — Studio Spec Binder",
+  "extensions": {
+    "colorMeta": {
+      "board-yellow": {
+        "role": "primary",
+        "displayName": "Chrome Yellow",
+        "canonical": "#E6B830",
+        "tonalRamp": [
+          "#332707",
+          "#59440D",
+          "#856614",
+          "#B58D1D",
+          "#E6B830",
+          "#EECA63",
+          "#F6DE9B",
+          "#FCF4DC"
+        ]
+      },
+      "board-yellow-hover": {
+        "role": "primary",
+        "displayName": "Burnished Chrome",
+        "canonical": "#D7A820",
+        "tonalRamp": [
+          "#2F2406",
+          "#54400B",
+          "#7E6011",
+          "#AB8418",
+          "#D7A820",
+          "#E4BE52",
+          "#F1D78D",
+          "#FAF1D6"
+        ]
+      },
+      "board-orange": {
+        "role": "secondary",
+        "displayName": "Oxide Orange",
+        "canonical": "#E27532",
+        "tonalRamp": [
+          "#341808",
+          "#5E2B0E",
+          "#8A4117",
+          "#B65922",
+          "#E27532",
+          "#EB9864",
+          "#F4BE9A",
+          "#FBE7D9"
+        ]
+      },
+      "board-grass": {
+        "role": "secondary",
+        "displayName": "Binder Grass",
+        "canonical": "#3B7E3A",
+        "tonalRamp": [
+          "#112611",
+          "#1E421E",
+          "#2C602C",
+          "#3B7E3A",
+          "#5A9B59",
+          "#84B983",
+          "#B5D6B4",
+          "#E2F0E2"
+        ]
+      },
+      "board-teal": {
+        "role": "secondary",
+        "displayName": "Deep Teal",
+        "canonical": "#0F7B82",
+        "tonalRamp": [
+          "#062427",
+          "#0A4044",
+          "#0C5D62",
+          "#0F7B82",
+          "#35989E",
+          "#6BB7BC",
+          "#A6D6D9",
+          "#DFF1F2"
+        ]
+      },
+      "board-ultramarine": {
+        "role": "tertiary",
+        "displayName": "Studio Ultramarine",
+        "canonical": "#234DA0",
+        "tonalRamp": [
+          "#0C1936",
+          "#142B5C",
+          "#1B3C7F",
+          "#234DA0",
+          "#4A6FB8",
+          "#7C98CE",
+          "#B2C3E4",
+          "#E2E9F6"
+        ]
+      },
+      "board-violet": {
+        "role": "tertiary",
+        "displayName": "Archive Violet",
+        "canonical": "#6143A0",
+        "tonalRamp": [
+          "#1E1433",
+          "#342458",
+          "#4A337C",
+          "#6143A0",
+          "#8166BA",
+          "#A48FD0",
+          "#C9BCE4",
+          "#ECE7F6"
+        ]
+      },
+      "board-sienna": {
+        "role": "tertiary",
+        "displayName": "Burnt Sienna",
+        "canonical": "#8C472B",
+        "tonalRamp": [
+          "#2A140C",
+          "#492416",
+          "#6A3520",
+          "#8C472B",
+          "#AA6A4F",
+          "#C5927D",
+          "#DFBEB0",
+          "#F3E6E0"
+        ]
+      },
+      "leaf-surface": {
+        "role": "neutral",
+        "displayName": "Milk-Acetate Translucent Leaf",
+        "canonical": "rgba(241, 241, 237, 0.915)",
+        "tonalRamp": [
+          "#262624",
+          "#474743",
+          "#6B6B65",
+          "#91918A",
+          "#B7B7B0",
+          "#D6D6CF",
+          "#ECECE6",
+          "#F7F7F4"
+        ]
+      },
+      "leaf-solid": {
+        "role": "neutral",
+        "displayName": "Composited Acetate Sheet",
+        "canonical": "#EEEDE6",
+        "tonalRamp": [
+          "#262622",
+          "#47463F",
+          "#6B6A61",
+          "#918F85",
+          "#B6B4AA",
+          "#D5D4CA",
+          "#EEEDE6",
+          "#F8F8F4"
+        ]
+      },
+      "leaf-elevated": {
+        "role": "neutral",
+        "displayName": "Vellum Lift",
+        "canonical": "rgba(255, 255, 255, 0.72)",
+        "tonalRamp": [
+          "#262626",
+          "#4A4A4A",
+          "#707070",
+          "#969696",
+          "#BABABA",
+          "#D9D9D9",
+          "#F0F0F0",
+          "#FAFAFA"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Paper White",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#242424",
+          "#484848",
+          "#6E6E6E",
+          "#949494",
+          "#B8B8B8",
+          "#D8D8D8",
+          "#F0F0F0",
+          "#FFFFFF"
+        ]
+      },
+      "desk-ground": {
+        "role": "neutral",
+        "displayName": "Studio Desk Ground",
+        "canonical": "#D2CFC6",
+        "tonalRamp": [
+          "#262521",
+          "#46443E",
+          "#69665E",
+          "#8E8B82",
+          "#B2AFA5",
+          "#D2CFC6",
+          "#E7E5DF",
+          "#F5F4F1"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Print Charcoal Ink",
+        "canonical": "#161614",
+        "tonalRamp": [
+          "#161614",
+          "#2E2E2A",
+          "#4D4D47",
+          "#707069",
+          "#94948C",
+          "#B8B8B0",
+          "#DADAD4",
+          "#F2F2EE"
+        ]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Graphite Body Ink",
+        "canonical": "#373732",
+        "tonalRamp": [
+          "#1C1C19",
+          "#373732",
+          "#55554E",
+          "#76766E",
+          "#999990",
+          "#BCBCB4",
+          "#DCDCD6",
+          "#F3F3EF"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Ledger Slate Ink",
+        "canonical": "#4A4A43",
+        "tonalRamp": [
+          "#20201D",
+          "#3B3B35",
+          "#4A4A43",
+          "#707067",
+          "#95958C",
+          "#B9B9B0",
+          "#DADAD3",
+          "#F2F2EE"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Light Ledger Hairline",
+        "canonical": "rgba(22, 22, 20, 0.18)",
+        "tonalRamp": [
+          "#1F1F1D",
+          "#3E3E3A",
+          "#61615B",
+          "#85857E",
+          "#A9A9A1",
+          "#CACAC3",
+          "#E3E3DE",
+          "#F4F4F1"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Structural Hairline",
+        "canonical": "rgba(22, 22, 20, 0.42)",
+        "tonalRamp": [
+          "#1B1B19",
+          "#383834",
+          "#595953",
+          "#7C7C75",
+          "#A0A098",
+          "#C2C2BA",
+          "#DFDFD9",
+          "#F3F3EF"
+        ]
+      },
+      "plate-well": {
+        "role": "neutral",
+        "displayName": "Dark Plate Mat",
+        "canonical": "#1D1E21",
+        "tonalRamp": [
+          "#131416",
+          "#1D1E21",
+          "#3B3D42",
+          "#5E6169",
+          "#838790",
+          "#A9ADB5",
+          "#CFD2D8",
+          "#EDEEF1"
+        ]
+      },
+      "stage-obsidian": {
+        "role": "neutral",
+        "displayName": "Lightbox Stage Black",
+        "canonical": "#141517",
+        "tonalRamp": [
+          "#141517",
+          "#2B2D31",
+          "#4A4D54",
+          "#6C7078",
+          "#90949D",
+          "#B4B8BF",
+          "#D6D9DE",
+          "#EFF0F3"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Uppercase site masthead identity (h1); locks to 1.55rem single-line on phones."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Uppercase binder section landmarks (h2: Karya Pilihan, Sertifikat & Pelatihan, Tentang & Keahlian, Hubungi Saya)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Work plate titles, certificate headings, sub-headings, and modal lightbox titles (h3)."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Editorial biography (max 62ch), contact intro (max 48ch), and archive descriptions."
+      },
+      "control": {
+        "displayName": "Control",
+        "purpose": "Buttons, discipline filter chips, masthead navigation links, and inline action triggers."
+      },
+      "label": {
+        "displayName": "Spec Mono Label",
+        "purpose": "Tabular-numeral specimen indices, spec-ledger rows, filter counts, durations, credential tags, and lightbox counters."
+      },
+      "tab": {
+        "displayName": "Divider Tab",
+        "purpose": "Vertical-rl right fore-edge tabs and horizontal mobile tab strip labels."
+      }
+    },
+    "shadows": [
+      {
+        "name": "leaf-edge",
+        "value": "inset -2px 0 0 rgba(255, 255, 255, 0.52), 4px 0 10px rgba(22, 22, 20, 0.16)",
+        "purpose": "Cut right edge highlight and paper cast shadow on the main milk-acetate binder leaf."
+      },
+      {
+        "name": "leaf-hinge-peak",
+        "value": "inset -2px 0 0 rgba(255, 255, 255, 0.7), 8px 0 16px rgba(22, 22, 20, 0.22)",
+        "purpose": "0% keyframe shadow during the 90ms steps(2) binder-leaf hinge kick."
+      },
+      {
+        "name": "punch-well",
+        "value": "inset 2px 2px 4px rgba(22, 22, 20, 0.44), 0 1px 0 rgba(255, 255, 255, 0.65)",
+        "purpose": "Recessed circular die-cut shadow and rim highlight on left spine punch holes."
+      },
+      {
+        "name": "tab-rest",
+        "value": "inset 4px 0 6px rgba(22, 22, 20, 0.18), 0 1px 2px rgba(22, 22, 20, 0.14)",
+        "purpose": "Resting fore-edge tab shadow suggesting depth tucked beneath the reading leaf."
+      },
+      {
+        "name": "tab-active",
+        "value": "inset 0 1px 0 rgba(255, 255, 255, 0.28), 2px 2px 8px rgba(22, 22, 20, 0.22)",
+        "purpose": "Extended active fore-edge tab joined flush with the divider board."
+      },
+      {
+        "name": "button-rest",
+        "value": "0 1px 2px rgba(22, 22, 20, 0.14)",
+        "purpose": "Subtle tactile lift beneath Chrome Yellow primary CTA buttons."
+      },
+      {
+        "name": "plate-rest",
+        "value": "0 2px 6px rgba(22, 22, 20, 0.08)",
+        "purpose": "Mounted print contact shadow under specimen shelf and archive artwork plates."
+      },
+      {
+        "name": "lightbox-modal",
+        "value": "0 24px 60px rgba(0, 0, 0, 0.45)",
+        "purpose": "Elevated modal specimen viewer floating above the dark studio overlay."
+      }
+    ],
+    "motion": [
+      {
+        "name": "step-duration",
+        "value": "90ms",
+        "purpose": "Uniform mechanical switch duration (--step-dur) for binder chrome, boards, and buttons."
+      },
+      {
+        "name": "step-easing",
+        "value": "steps(2, end)",
+        "purpose": "Two-frame stepped easing (--step-ease) evoking physical cardstock tabs turning on rings."
+      },
+      {
+        "name": "leaf-hinge",
+        "value": "leaf-hinge 90ms steps(2, end)",
+        "purpose": "Horizontal -3px -> +1px -> 0 hinge kick on .binder-leaf when switching tabs or filters."
+      },
+      {
+        "name": "plate-zoom",
+        "value": "240ms ease-out",
+        "purpose": "Smooth subtle hover zoom (scale 1.025–1.03) reserved exclusively for artwork images."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms !important",
+        "purpose": "Respects prefers-reduced-motion: reduce across all transitions, animations, and scroll-behavior."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "lg",
+        "value": "1180px"
+      },
+      {
+        "name": "md",
+        "value": "960px"
+      },
+      {
+        "name": "sm",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "High-contrast Chrome Yellow CTA used for primary WhatsApp contact actions.",
+      "html": "<a href=\"#kontak\" class=\"ds-btn-primary\">Hubungi WhatsApp <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"></path><path d=\"m12 5 7 7-7 7\"></path></svg></a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 18px; background-color: var(--board-yellow, #E6B830); color: var(--ink, #161614); border: 1px solid var(--ink, #161614); border-radius: 4px; font-family: var(--font-sans, \"Archivo\", sans-serif); font-size: 0.875rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; text-decoration: none; cursor: pointer; white-space: nowrap; box-shadow: 0 1px 2px rgba(22, 22, 20, 0.14); transition: background-color var(--step-dur, 90ms) var(--step-ease, steps(2, end)), transform var(--step-dur, 90ms) var(--step-ease, steps(2, end)); } .ds-btn-primary:hover { background-color: #D7A820; transform: translateY(-1px); } .ds-btn-primary:active { transform: translateY(1px); } .ds-btn-primary:focus-visible { outline: 2px solid var(--board-ultramarine, #234DA0); outline-offset: 3px; }"
+    },
+    {
+      "name": "Secondary Action Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Vellum-surface utility button for copying email, opening external links, and stepping through the lightbox.",
+      "html": "<button type=\"button\" class=\"ds-btn-secondary\">Salin Email</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 9px 14px; background-color: var(--leaf-elevated, rgba(255, 255, 255, 0.72)); color: var(--ink, #161614); border: 1px solid var(--rule-strong, rgba(22, 22, 20, 0.42)); border-radius: 4px; font-family: var(--font-sans, \"Archivo\", sans-serif); font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.03em; text-transform: uppercase; cursor: pointer; white-space: nowrap; transition: background-color var(--step-dur, 90ms) var(--step-ease, steps(2, end)), color var(--step-dur, 90ms) var(--step-ease, steps(2, end)), border-color var(--step-dur, 90ms) var(--step-ease, steps(2, end)); } .ds-btn-secondary:hover { background-color: #FFFFFF; border-color: var(--ink, #161614); } .ds-btn-secondary:active { background-color: var(--ink, #161614); color: #FFFFFF; border-color: var(--ink, #161614); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--board-ultramarine, #234DA0); outline-offset: 3px; }"
+    },
+    {
+      "name": "Discipline Filter Chip",
+      "kind": "chip",
+      "refersTo": "filter-chip",
+      "description": "Archive category toggle with circular punch-dot indicator and tabular item count.",
+      "html": "<div class=\"ds-filter-group\"><button type=\"button\" class=\"ds-filter-btn\" aria-pressed=\"true\"><span class=\"ds-filter-hole\" aria-hidden=\"true\"></span>Semua <span class=\"ds-filter-count\">10</span></button><button type=\"button\" class=\"ds-filter-btn\" aria-pressed=\"false\"><span class=\"ds-filter-hole\" aria-hidden=\"true\"></span>Desain Grafis <span class=\"ds-filter-count\">05</span></button></div>",
+      "css": ".ds-filter-group { display: inline-flex; flex-wrap: wrap; gap: 6px; } .ds-filter-btn { display: inline-flex; align-items: center; gap: 7px; padding: 7px 12px; border: 1px solid var(--rule-strong, rgba(22, 22, 20, 0.42)); border-radius: 4px; background-color: var(--leaf-elevated, rgba(255, 255, 255, 0.72)); font-family: var(--font-sans, \"Archivo\", sans-serif); font-size: 0.8125rem; font-weight: 600; color: var(--ink, #161614); cursor: pointer; transition: background-color var(--step-dur, 90ms) var(--step-ease, steps(2, end)), border-color var(--step-dur, 90ms) var(--step-ease, steps(2, end)); } .ds-filter-btn:hover { background-color: #FFFFFF; border-color: var(--ink, #161614); } .ds-filter-btn[aria-pressed=\"true\"] { background-color: var(--ink, #161614); color: #FFFFFF; border-color: var(--ink, #161614); } .ds-filter-hole { width: 7px; height: 7px; border-radius: 50%; border: 1.5px solid currentColor; flex-shrink: 0; } .ds-filter-btn[aria-pressed=\"true\"] .ds-filter-hole { background-color: var(--board-active, #E6B830); border-color: var(--board-active, #E6B830); } .ds-filter-count { font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-size: 0.75rem; opacity: 0.82; font-variant-numeric: tabular-nums; } .ds-filter-btn:focus-visible { outline: 2px solid var(--board-ultramarine, #234DA0); outline-offset: 3px; }"
+    },
+    {
+      "name": "Credential Verification Tag",
+      "kind": "chip",
+      "refersTo": "credential-tag",
+      "description": "Monospace inline verification anchor linking directly from the archive controls to the certificate section.",
+      "html": "<a href=\"#sertifikat\" class=\"ds-credential-tag\">PKL 6 Bulan · NACO Indonesia</a>",
+      "css": ".ds-credential-tag { display: inline-flex; align-items: center; gap: 6px; padding: 6px 11px; border: 1px solid var(--rule-strong, rgba(22, 22, 20, 0.42)); border-radius: 4px; background-color: rgba(255, 255, 255, 0.58); font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-size: 0.75rem; font-weight: 500; color: var(--ink, #161614); text-decoration: none; font-variant-numeric: tabular-nums; } .ds-credential-tag:hover { border-color: var(--ink, #161614); background-color: #FFFFFF; } .ds-credential-tag:focus-visible { outline: 2px solid var(--board-ultramarine, #234DA0); outline-offset: 3px; }"
+    },
+    {
+      "name": "Fore-Edge Spectral Divider Tabs",
+      "kind": "nav",
+      "refersTo": "edge-tab",
+      "description": "Signature right-margin vertical stepped tabs cycling across the seven spectral binder boards.",
+      "html": "<nav class=\"ds-tab-rail\" aria-label=\"Tab indeks binder\"><button type=\"button\" class=\"ds-edge-tab ds-edge-tab--karya ds-is-active\" aria-current=\"true\">Karya</button><button type=\"button\" class=\"ds-edge-tab ds-edge-tab--grafis\">Grafis</button><button type=\"button\" class=\"ds-edge-tab ds-edge-tab--3d\">3D</button><button type=\"button\" class=\"ds-edge-tab ds-edge-tab--video\">Video</button><button type=\"button\" class=\"ds-edge-tab ds-edge-tab--sertifikat\">Sertifikat</button><button type=\"button\" class=\"ds-edge-tab ds-edge-tab--tentang\">Tentang</button><button type=\"button\" class=\"ds-edge-tab ds-edge-tab--kontak\">Kontak</button></nav>",
+      "css": ".ds-tab-rail { display: flex; flex-direction: column; width: 54px; height: 420px; padding: 6px 0; background: var(--board-yellow, #E6B830); } .ds-edge-tab { flex: 1; border: 1px solid rgba(22, 22, 20, 0.38); border-left: none; border-top-right-radius: 8px; border-bottom-right-radius: 8px; margin: 2px 6px 2px 6px; padding: 8px 4px 8px 8px; cursor: pointer; display: flex; align-items: center; justify-content: center; font-family: var(--font-display, \"Barlow Condensed\", sans-serif); font-size: 0.9rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; writing-mode: vertical-rl; text-orientation: mixed; box-shadow: inset 4px 0 6px rgba(22, 22, 20, 0.18), 0 1px 2px rgba(22, 22, 20, 0.14); transition: transform var(--step-dur, 90ms) var(--step-ease, steps(2, end)), margin var(--step-dur, 90ms) var(--step-ease, steps(2, end)); } .ds-edge-tab:hover { margin-right: 2px; } .ds-edge-tab.ds-is-active { margin-left: 0; margin-right: 0; border-color: rgba(22, 22, 20, 0.55); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), 2px 2px 8px rgba(22, 22, 20, 0.22); } .ds-edge-tab:focus-visible { outline: 2px solid var(--board-ultramarine, #234DA0); outline-offset: 2px; } .ds-edge-tab--karya { background: var(--board-yellow, #E6B830); color: #161614; flex: 1.5; } .ds-edge-tab--grafis { background: var(--board-orange, #E27532); color: #161614; flex: 1.2; } .ds-edge-tab--3d { background: var(--board-grass, #3B7E3A); color: #FFFFFF; } .ds-edge-tab--video { background: var(--board-teal, #0F7B82); color: #FFFFFF; } .ds-edge-tab--sertifikat { background: var(--board-ultramarine, #234DA0); color: #FFFFFF; flex: 1.2; } .ds-edge-tab--tentang { background: var(--board-violet, #6143A0); color: #FFFFFF; flex: 1.2; } .ds-edge-tab--kontak { background: var(--board-sienna, #8C472B); color: #FFFFFF; }"
+    },
+    {
+      "name": "Sticky Binder Masthead",
+      "kind": "nav",
+      "refersTo": "masthead",
+      "description": "Single-row solved-acetate header combining condensed identity title, mono credential meta, underline nav, and primary CTA.",
+      "html": "<header class=\"ds-masthead\"><div class=\"ds-identity\"><span class=\"ds-site-title\">Raihan Alzahran</span><span class=\"ds-identity-meta\">DKV · Bogor · Ex-PKL NACO Jakarta</span></div><div class=\"ds-nav-group\"><nav class=\"ds-nav\" aria-label=\"Navigasi utama\"><a href=\"#karya\" aria-current=\"location\">Karya</a><a href=\"#sertifikat\">Sertifikat</a><a href=\"#tentang\">Tentang</a><a href=\"#kontak\">Kontak</a></nav><a href=\"#kontak\" class=\"ds-masthead-cta\">Hubungi WhatsApp</a></div></header>",
+      "css": ".ds-masthead { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 72px; padding: 0 24px; background-color: var(--leaf-solid, #EEEDE6); border-bottom: 1px solid var(--rule-strong, rgba(22, 22, 20, 0.42)); border-top-right-radius: 9px; } .ds-identity { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; } .ds-site-title { font-family: var(--font-display, \"Barlow Condensed\", sans-serif); font-size: 2.35rem; font-weight: 700; line-height: 0.94; letter-spacing: -0.015em; text-transform: uppercase; color: var(--ink, #161614); } .ds-identity-meta { font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-size: 0.78rem; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-secondary, #373732); padding-left: 16px; border-left: 1px solid var(--rule-strong, rgba(22, 22, 20, 0.42)); font-variant-numeric: tabular-nums; } .ds-nav-group { display: flex; align-items: center; gap: 20px; } .ds-nav { display: flex; align-items: center; gap: 20px; } .ds-nav a { font-family: var(--font-sans, \"Archivo\", sans-serif); font-size: 0.9375rem; font-weight: 600; color: var(--ink-secondary, #373732); text-decoration: none; padding: 6px 2px; border-bottom: 2px solid transparent; transition: color var(--step-dur, 90ms) var(--step-ease, steps(2, end)), border-color var(--step-dur, 90ms) var(--step-ease, steps(2, end)); } .ds-nav a:hover, .ds-nav a[aria-current=\"location\"] { color: var(--ink, #161614); border-bottom-color: var(--ink, #161614); } .ds-masthead-cta { padding: 10px 16px; background: var(--board-yellow, #E6B830); color: var(--ink, #161614); border: 1px solid var(--ink, #161614); border-radius: 4px; font-family: var(--font-sans, \"Archivo\", sans-serif); font-size: 0.875rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; text-decoration: none; } .ds-masthead-cta:hover { background: #D7A820; }"
+    },
+    {
+      "name": "Verified Certificate Plate",
+      "kind": "card",
+      "refersTo": "card-cert",
+      "description": "Two-column credential container pairing a white-matted document zoom button with an issuer summary and hairline spec ledger.",
+      "html": "<article class=\"ds-cert-plate\"><button type=\"button\" class=\"ds-cert-thumb\" aria-label=\"Perbesar sertifikat PKL NACO Indonesia\"><span class=\"ds-cert-doc\">PKL · NACO</span></button><div class=\"ds-cert-body\"><h3 class=\"ds-cert-title\">Praktik Kerja Lapangan (PKL)</h3><p class=\"ds-cert-issuer\">PT Rumah Karya Kreasindo (NACO Indonesia)</p><div class=\"ds-cert-ledger\"><div class=\"ds-spec-row\"><span class=\"ds-spec-key\">Durasi</span><span class=\"ds-spec-val\">6 Bulan</span></div><div class=\"ds-spec-row\"><span class=\"ds-spec-key\">Tanggal</span><span class=\"ds-spec-val\">24 Des 2025</span></div><div class=\"ds-spec-row\"><span class=\"ds-spec-key\">Lokasi</span><span class=\"ds-spec-val\">Jakarta, ID</span></div></div></div></article>",
+      "css": ".ds-cert-plate { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 20px; padding: 18px; border: 1px solid var(--rule-strong, rgba(22, 22, 20, 0.42)); border-radius: 6px; background-color: var(--leaf-elevated, rgba(255, 255, 255, 0.72)); align-items: stretch; } .ds-cert-thumb { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 4 / 3; border: 1px solid var(--rule-strong, rgba(22, 22, 20, 0.42)); border-radius: 4px; background-color: #FFFFFF; padding: 6px; cursor: zoom-in; align-self: center; transition: border-color var(--step-dur, 90ms) var(--step-ease, steps(2, end)); } .ds-cert-thumb:hover { border-color: var(--ink, #161614); } .ds-cert-thumb:focus-visible { outline: 2px solid var(--board-ultramarine, #234DA0); outline-offset: 3px; } .ds-cert-doc { font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-size: 0.75rem; color: var(--ink-muted, #4A4A43); } .ds-cert-body { display: flex; flex-direction: column; } .ds-cert-title { font-family: var(--font-sans, \"Archivo\", sans-serif); font-size: 1.25rem; font-weight: 700; line-height: 1.22; color: var(--ink, #161614); margin: 0 0 4px; } .ds-cert-issuer { font-family: var(--font-serif, \"Source Serif 4\", Georgia, serif); font-size: 0.95rem; color: var(--ink-secondary, #373732); margin: 0 0 12px; } .ds-cert-ledger { margin-top: auto; border-top: 1px solid var(--rule, rgba(22, 22, 20, 0.18)); } .ds-spec-row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding: 4px 0; border-bottom: 1px solid var(--rule, rgba(22, 22, 20, 0.18)); } .ds-spec-key { font-family: var(--font-sans, \"Archivo\", sans-serif); font-size: 0.75rem; color: var(--ink-muted, #4A4A43); } .ds-spec-val { font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-size: 0.75rem; font-weight: 500; color: var(--ink, #161614); font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Specimen Plate & Spec Ledger",
+      "kind": "custom",
+      "refersTo": "specimen-media",
+      "description": "Mounted portfolio specimen combining dark plate well, mono index tag, video duration badge, title, and hairline ledger rows.",
+      "html": "<button type=\"button\" class=\"ds-specimen-lead\"><div class=\"ds-specimen-media\"><span class=\"ds-specimen-index\">VD-02</span><span class=\"ds-media-play\"><svg width=\"11\" height=\"11\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><polygon points=\"6 4 20 12 6 20 6 4\"></polygon></svg>06:32</span></div><span class=\"ds-specimen-title\">Gema Merah di Jantung Kota</span><div class=\"ds-ledger\"><div class=\"ds-ledger-row\"><span class=\"ds-ledger-k\">Medium</span><span class=\"ds-ledger-v\">Dokumenter</span></div><div class=\"ds-ledger-row\"><span class=\"ds-ledger-k\">Software</span><span class=\"ds-ledger-v\">Premiere Pro</span></div><div class=\"ds-ledger-row\"><span class=\"ds-ledger-k\">Konteks</span><span class=\"ds-ledger-v\">Surya Kencana</span></div></div></button>",
+      "css": ".ds-specimen-lead { display: flex; flex-direction: column; width: 260px; text-align: left; background: transparent; border: none; padding: 0; cursor: pointer; transition: transform var(--step-dur, 90ms) var(--step-ease, steps(2, end)); } .ds-specimen-lead:hover { transform: translateY(-3px); } .ds-specimen-lead:focus-visible { outline: 2px solid var(--board-ultramarine, #234DA0); outline-offset: 4px; } .ds-specimen-media { position: relative; width: 100%; height: 170px; border-radius: 6px; overflow: hidden; border: 1px solid var(--rule-strong, rgba(22, 22, 20, 0.42)); background-color: #1D1E21; margin-bottom: 11px; box-shadow: 0 2px 6px rgba(22, 22, 20, 0.08); } .ds-specimen-index { position: absolute; top: 8px; left: 8px; padding: 2px 7px; border-radius: 3px; background-color: rgba(241, 241, 237, 0.94); border: 1px solid rgba(22, 22, 20, 0.34); font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-size: 0.75rem; font-weight: 700; color: var(--ink, #161614); font-variant-numeric: tabular-nums; } .ds-media-play { position: absolute; right: 8px; bottom: 8px; display: inline-flex; align-items: center; gap: 5px; padding: 4px 8px; border-radius: 3px; background-color: rgba(22, 22, 20, 0.9); color: #FFFFFF; font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-size: 0.75rem; font-weight: 600; font-variant-numeric: tabular-nums; } .ds-specimen-title { font-family: var(--font-sans, \"Archivo\", sans-serif); font-size: 1.02rem; font-weight: 700; line-height: 1.25; color: var(--ink, #161614); margin-bottom: 7px; } .ds-ledger { width: 100%; border-top: 1px solid var(--rule, rgba(22, 22, 20, 0.18)); } .ds-ledger-row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding: 4px 0; border-bottom: 1px solid var(--rule, rgba(22, 22, 20, 0.18)); } .ds-ledger-k { font-family: var(--font-sans, \"Archivo\", sans-serif); font-size: 0.75rem; color: var(--ink-muted, #4A4A43); } .ds-ledger-v { font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-size: 0.75rem; font-weight: 500; color: var(--ink, #161614); font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Accessible Binder Lightbox",
+      "kind": "custom",
+      "refersTo": "lightbox-dialog",
+      "description": "Two-column full-resolution specimen viewer pairing an obsidian media stage with a solved-acetate metadata sidebar.",
+      "html": "<div class=\"ds-lightbox-dialog\" role=\"dialog\" aria-label=\"Pratinjau karya\"><div class=\"ds-lightbox-stage\"><span class=\"ds-stage-label\">Specimen Plate · 1280 × 720</span></div><div class=\"ds-lightbox-sidebar\"><div class=\"ds-lightbox-top\"><span class=\"ds-lightbox-counter\">3D-03 · 10 / 10</span><button type=\"button\" class=\"ds-lightbox-close\" aria-label=\"Tutup tampilan penuh\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M18 6 6 18\"></path><path d=\"m6 6 12 12\"></path></svg></button></div><h3 class=\"ds-lightbox-title\">Sepeda Kota</h3><p class=\"ds-lightbox-desc\">Pemodelan 3D hard-surface berupa sepeda gunung dengan detail rangka, suspensi, dan environment aspal.</p><div class=\"ds-lightbox-nav\"><button type=\"button\" class=\"ds-lb-btn\">Sebelumnya</button><button type=\"button\" class=\"ds-lb-btn\">Berikutnya</button></div></div></div>",
+      "css": ".ds-lightbox-dialog { display: grid; grid-template-columns: minmax(0, 1fr) 290px; max-width: 760px; background-color: var(--leaf-solid, #EEEDE6); color: var(--ink, #161614); border: 1px solid var(--ink, #161614); border-radius: 8px; overflow: hidden; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45); } .ds-lightbox-stage { background-color: #141517; display: flex; align-items: center; justify-content: center; min-height: 280px; padding: 18px; } .ds-stage-label { font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-size: 0.78rem; color: rgba(255, 255, 255, 0.72); } .ds-lightbox-sidebar { display: flex; flex-direction: column; padding: 20px; border-left: 1px solid var(--rule-strong, rgba(22, 22, 20, 0.42)); background-color: var(--leaf-solid, #EEEDE6); } .ds-lightbox-top { display: flex; align-items: center; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid var(--rule, rgba(22, 22, 20, 0.18)); margin-bottom: 14px; } .ds-lightbox-counter { font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-size: 0.78rem; font-weight: 700; color: var(--ink-muted, #4A4A43); font-variant-numeric: tabular-nums; } .ds-lightbox-close { width: 36px; height: 36px; border-radius: 4px; border: 1px solid var(--rule-strong, rgba(22, 22, 20, 0.42)); background: #FFFFFF; color: var(--ink, #161614); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; } .ds-lightbox-close:hover { border-color: var(--ink, #161614); background: var(--board-yellow, #E6B830); } .ds-lightbox-close:focus-visible { outline: 2px solid var(--board-ultramarine, #234DA0); outline-offset: 2px; } .ds-lightbox-title { font-family: var(--font-sans, \"Archivo\", sans-serif); font-size: 1.25rem; font-weight: 700; line-height: 1.24; margin: 0 0 8px; } .ds-lightbox-desc { font-family: var(--font-serif, \"Source Serif 4\", Georgia, serif); font-size: 0.9375rem; line-height: 1.56; color: var(--ink-secondary, #373732); margin: 0 0 18px; } .ds-lightbox-nav { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--rule, rgba(22, 22, 20, 0.18)); display: grid; grid-template-columns: 1fr 1fr; gap: 10px; } .ds-lb-btn { padding: 8px 10px; border-radius: 4px; border: 1px solid var(--rule-strong, rgba(22, 22, 20, 0.42)); background: var(--leaf-elevated, rgba(255, 255, 255, 0.72)); color: var(--ink, #161614); font-family: var(--font-sans, \"Archivo\", sans-serif); font-size: 0.78rem; font-weight: 600; text-transform: uppercase; cursor: pointer; } .ds-lb-btn:hover { background: #FFFFFF; border-color: var(--ink, #161614); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Studio Spec Binder",
+    "overview": "This design system models a physical visual-designer's specification binder resting open on a studio desk. A translucent milk-acetate reading leaf—textured with faint micro-grain and edge sheen—lies over a stack of seven solid color divider boards bound along a left two-hole punch spine and indexed by stepped vertical fore-edge tabs along the right margin. The interface recedes into crisp charcoal ink and 1px hairline tables so commercial F&B posters, 3D Blender renders, documentary film stills, and verified certificates carry full visual authority from the opening viewport.\n\nBuilt as a replacement visual world (`rw-manual-acetate-tab-board`) for a zero-build static portfolio, the system rejects both dark neon gradient templates and noisy Neo-Brutalist rainbow card stacks with hard offset shadows. Instead of painting cards with loud fills, color lives structurally in the active divider board beneath the sheet, the stepped fore-edge tab rail, and the single Chrome Yellow primary contact action. Switching sections or discipline filters triggers a mechanical two-frame hinge transition (`90ms steps(2, end)`) while a runtime sRGB compositor dynamically solves the milk-acetate alpha to keep reading contrast locked across every board hue.",
+    "keyCharacteristics": [
+      "Luminance-locked translucent milk-acetate reading leaf (`Y ≈ 0.845`) composited dynamically over seven active divider-board hues.",
+      "Seven-step spectral progression (`Yellow → Orange → Grass → Teal → Ultramarine → Violet → Sienna`) expressed through physical fore-edge tabs on desktop and a horizontal color tab strip below `960px`.",
+      "Four-font print-studio hierarchy pairing condensed grotesque headings, grotesque UI controls, book serif prose, and tabular monospace spec ledgers.",
+      "1px charcoal hairline ledgers (`0.18` internal, `0.42` structural) replacing floating card nests and decorative eyebrow kickers.",
+      "Mechanical two-frame stepped chrome motion (`90ms steps(2, end)`) paired with calm `240ms ease-out` hover zoom strictly on artwork plates."
+    ],
+    "rules": [
+      {
+        "name": "The Spectral Partition Rule",
+        "body": "Only one divider board is active behind the milk-acetate reading leaf at a time, stepping cleanly along the seven-board wheel (Yellow → Orange → Grass → Teal → Ultramarine → Violet → Sienna) as the visitor switches disciplines or scrolls sections.",
+        "section": "colors"
+      },
+      {
+        "name": "The Luminance-Locked Acetate Rule",
+        "body": "Reading surfaces never tint directly to raw board colors; `solveMilkAcetate()` solves sheet alpha in `0.78–0.96` so composited luminance remains locked near `Y = 0.845`, keeping charcoal print ink above WCAG AAA/AA on every board.",
+        "section": "colors"
+      },
+      {
+        "name": "The Paired Tab Ink Rule",
+        "body": "Warm high-luminance boards (Chrome Yellow `#E6B830`, Oxide Orange `#E27532`) carry Print Charcoal Ink (`#161614`); cool and deep boards (Binder Grass `#3B7E3A`, Deep Teal `#0F7B82`, Studio Ultramarine `#234DA0`, Archive Violet `#6143A0`, Burnt Sienna `#8C472B`) carry Paper White (`#FFFFFF`).",
+        "section": "colors"
+      },
+      {
+        "name": "The Four-Voice Register Rule",
+        "body": "Each typeface owns a single semantic job—Barlow Condensed for uppercase structural landmarks and fore-edge tabs, Archivo for titles and interactive controls, Source Serif 4 for editorial descriptions and biography, and JetBrains Mono with tabular numerals for indices, counts, and hairline spec ledgers.",
+        "section": "typography"
+      },
+      {
+        "name": "The Uncropped Aspect Rule",
+        "body": "Artwork containers match or contain the piece's natural proportion (0.88fr portrait posters alongside 1.24fr–1.32fr widescreen renders in the opening shelf; 4:5 portraits, 16:9 widescreen plates, and `object-fit: contain` wells for square 3D electronics and 9:16 vertical video) rather than forcing uniform square crops.",
+        "section": "layout"
+      },
+      {
+        "name": "The Stepped Mechanical Hinge Rule",
+        "body": "Interface chrome (board color swaps, binder-leaf hinge kick, tab extensions, button presses, filter toggles) transitions in two crisp frames (`90ms steps(2, end)`) like cardstock turning on metal rings; smooth easing (`240ms ease-out`) is reserved exclusively for subtle hover zoom on photographic plates.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Hairline Ledger Rule",
+        "body": "Structured metadata—specimen specs, archive indices, certificate details, profile facts, software disciplines, and contact rows—is separated by 1px charcoal hairlines (`rgba(22, 22, 20, 0.18)` internal, `0.42` structural) rather than nested floating cards or pill clusters.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do keep the milk-acetate reading leaf locked to the `Y ≈ 0.845` luminance band via `solveMilkAcetate()` whenever a divider board changes, and mirror the solved opaque hex to `--leaf-solid` on the sticky masthead, mobile drawer, and lightbox sidebar.",
+      "Do pair every spectral divider tab with its contrast-verified ink (`#161614` on Chrome Yellow and Oxide Orange; `#FFFFFF` on Binder Grass, Deep Teal, Studio Ultramarine, Archive Violet, and Burnt Sienna).",
+      "Do route all binder chrome transitions (board swaps, leaf hinge kick, tab extensions, buttons, filters) through `90ms steps(2, end)` and collapse durations to `0.01ms` under `prefers-reduced-motion: reduce`.",
+      "Do preserve `font-variant-numeric: tabular-nums` on all JetBrains Mono indices (`GR-04`, `01 / 10`), filter counts, durations (`06:32`), and hairline spec ledger values.",
+      "Do open sections and specimen plates directly on their headings (`h2`, `h3`) and artwork without decorative eyebrow kickers above titles.",
+      "Do frame all interactive focus targets with the global `2px solid #234DA0` (`--board-ultramarine`) ring at `3px` offset and preserve keyboard focus trapping in modal dialogs."
+    ],
+    "donts": [
+      "Don't place raw saturated divider-board fills directly behind long-form serif copy or hairline spec tables; saturated colors belong on the outer board, fore-edge tabs, mobile tab strip, primary CTA fill, and active filter punch-dot.",
+      "Don't apply Neo-Brutalist hard offset shadows, multi-colored card borders, or glowing gradients; elevation in this binder is soft paper contact (`0 2px 6px`, `4px 0 10px`) and 1px charcoal hairlines.",
+      "Don't substitute smooth ease or spring curves on tab switches, filter toggles, or board changes—keep `240ms ease-out` strictly on artwork image hover zoom.",
+      "Don't add invented eyebrow kickers above section headings, emoji/glyph icons in place of `stroke=\"currentColor\"` inline SVGs, or system display faces on page surfaces.",
+      "Don't crop square (`Remote Epson`) or vertical `9:16` (`Coyo Dessert`) works into mismatched fill frames; use `object-fit: contain` matting or proportional aspect containers (`4:5`, `16:9`)."
+    ]
+  }
+}
