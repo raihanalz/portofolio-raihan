@@ -15,7 +15,7 @@ web
 
 Personal visual portfolio website (`https://portofolio.reyhanzz.xyz`) for **Raihan Alzahran**, a Graphic Designer and Visual Creator from Bogor, Indonesia (SMK Wikrama Bogor; 6-month PKL internship at PT Rumah Karya Kreasindo / NACO Indonesia in Jakarta).
 
-Success means a first-time visitor immediately sees the breadth and craft of Raihan's actual graphic design, 3D Blender, motion graphics, and documentary video work—not generic template decoration—trusts his credentials, and can open a commission inquiry or hiring conversation via WhatsApp, Email, or Instagram in one click.
+Success means a first-time visitor immediately sees the breadth and craft of Raihan's actual graphic design, 3D Blender, motion graphics, and documentary video work—not generic template decoration—trusts his credentials, and can open a commission inquiry or hiring conversation via WhatsApp, Email, Instagram, or TikTok in one click.
 
 ## Positioning
 
@@ -24,7 +24,7 @@ A multi-disciplinary young Indonesian visual creator who bridges commercial F&B/
 ## Operating Context
 
 - Single-page static website hosted directly from the GitHub repository (`raihanalz/portofolio-raihan`) at `https://portofolio.reyhanzz.xyz` with zero build step (plain static HTML, CSS, and JavaScript).
-- Visitors arrive from CVs, job portals, Instagram bio (`@rey.hanzz31`), and WhatsApp links—heavily split between mobile phones and desktop monitors, often on mobile Indonesian cellular connections where a 43 MB initial load breaks first impression.
+- Visitors arrive from CVs, job portals, Instagram/TikTok bio (`@rey.hanzz31`), and WhatsApp links—heavily split between mobile phones and desktop monitors, often on mobile Indonesian cellular connections where a 43 MB initial load breaks first impression.
 - Primary language is Indonesian (`lang="id"`), using natural Indonesian creative-industry terminology (Desain Komunikasi Visual / DKV, 3D Modeling, Motion Graphics, Video Editing).
 
 ## Capabilities and Constraints
@@ -43,6 +43,7 @@ A multi-disciplinary young Indonesian visual creator who bridges commercial F&B/
   - Email: `raihanalzahran02@gmail.com`
   - WhatsApp: `https://wa.me/628816892530` (`+62 881-6892-530`)
   - Instagram: `https://www.instagram.com/rey.hanzz31/` (`@rey.hanzz31`)
+  - TikTok: `https://www.tiktok.com/@rey.hanzz31` (`@rey.hanzz31`)
 - **Scope:** Full visual redesign replacing the incumbent Neo-Brutalist aesthetic while keeping all real content and assets.
 
 ## Evidence on Hand
